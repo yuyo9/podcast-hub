@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T15:42:39.735301+00:00",
-  "total_items": 42,
-  "ok_sources": 14,
-  "total_sources": 26,
+  "generated_at": "2026-12-13T17:43:06.965124+00:00",
+  "total_items": 81,
+  "ok_sources": 27,
+  "total_sources": 45,
   "shows": [
     {
       "show": "声动早咖啡",
@@ -46,19 +46,179 @@
     },
     {
       "show": "忽左忽右",
-      "ok": true,
-      "count": 3,
-      "feed": "https://www.ximalaya.com/album/12817863.xml",
-      "error": "",
+      "ok": false,
+      "count": 0,
+      "feed": "https://justpodmedia.com/rss/left-right.xml",
+      "error": "抓取失败：HTTPError",
       "author": "JustPod"
     },
     {
       "show": "声东击西",
       "ok": true,
       "count": 3,
-      "feed": "https://feeds.fireside.fm/shengdongjixi/rss",
+      "feed": "https://etw.fm/rss",
       "error": "",
       "author": "声动活泼"
+    },
+    {
+      "show": "故事FM",
+      "ok": true,
+      "count": 3,
+      "feed": "https://storyfm.cn/feed/episodes",
+      "error": "",
+      "author": "故事FM"
+    },
+    {
+      "show": "跳岛FM",
+      "ok": false,
+      "count": 0,
+      "feed": "https://tiaodao.typlog.io/feed/audio.xml",
+      "error": "抓取失败：HTTPError",
+      "author": "理想国"
+    },
+    {
+      "show": "八分",
+      "ok": true,
+      "count": 3,
+      "feed": "https://api.vistopia.com.cn/rss/program/11.xml",
+      "error": "",
+      "author": "看理想"
+    },
+    {
+      "show": "看理想电台",
+      "ok": true,
+      "count": 3,
+      "feed": "https://api.vistopia.com.cn/rss/program/13.xml",
+      "error": "",
+      "author": "看理想"
+    },
+    {
+      "show": "疯投圈",
+      "ok": true,
+      "count": 3,
+      "feed": "https://crazy.capital/feed",
+      "error": "",
+      "author": "疯投圈"
+    },
+    {
+      "show": "机核网 GADIO",
+      "ok": false,
+      "count": 0,
+      "feed": "http://feed.tangsuanradio.com/gadio.xml",
+      "error": "feed 里没有可播放的音频",
+      "author": "机核网"
+    },
+    {
+      "show": "字谈字畅",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.thetype.com/typechat/feed/",
+      "error": "",
+      "author": "The Type"
+    },
+    {
+      "show": "掘火电台",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.digforfire.net/digforfire_radio_feed.xml",
+      "error": "",
+      "author": "掘火"
+    },
+    {
+      "show": "Steve说",
+      "ok": true,
+      "count": 3,
+      "feed": "http://steveshuo.com/rss",
+      "error": "",
+      "author": "Steve说"
+    },
+    {
+      "show": "捕蛇者说",
+      "ok": true,
+      "count": 3,
+      "feed": "https://pythonhunter.org/feed/audio.xml",
+      "error": "",
+      "author": "捕蛇者说"
+    },
+    {
+      "show": "Go 夜聊",
+      "ok": true,
+      "count": 3,
+      "feed": "https://talkgo.fm/index.xml",
+      "error": "",
+      "author": "Go 夜聊"
+    },
+    {
+      "show": "ggtalk",
+      "ok": false,
+      "count": 0,
+      "feed": "https://talkcdn.swift.gg/static/rss.xml",
+      "error": "抓取失败：HTTPError",
+      "author": "SwiftGG"
+    },
+    {
+      "show": "UX Coffee 设计咖",
+      "ok": true,
+      "count": 3,
+      "feed": "https://uxcoffee.com/feed/audio.xml",
+      "error": "",
+      "author": "UX Coffee"
+    },
+    {
+      "show": "Anyway.FM 设计杂谈",
+      "ok": false,
+      "count": 0,
+      "feed": "https://anyway.fm/rss.xml",
+      "error": "抓取失败：HTTPError",
+      "author": "Anyway.FM"
+    },
+    {
+      "show": "内核恐慌",
+      "ok": true,
+      "count": 3,
+      "feed": "https://pan.icu/feed",
+      "error": "",
+      "author": "内核恐慌"
+    },
+    {
+      "show": "没理想编辑部",
+      "ok": true,
+      "count": 3,
+      "feed": "https://api.vistopia.com.cn/rss/program/116.xml",
+      "error": "",
+      "author": "理想国"
+    },
+    {
+      "show": "疲惫娇娃 CyberPink",
+      "ok": true,
+      "count": 3,
+      "feed": "https://cyberpinkfm.xyz/feed.xml",
+      "error": "",
+      "author": "疲惫娇娃"
+    },
+    {
+      "show": "博物志",
+      "ok": false,
+      "count": 0,
+      "feed": "http://bowuzhi.fm/feed/audio.xml",
+      "error": "源地址已失效（404）",
+      "author": "博物志"
+    },
+    {
+      "show": "海螺电台",
+      "ok": false,
+      "count": 0,
+      "feed": "https://thespiral.fm/feed/audio.xml",
+      "error": "抓取失败：HTTPError",
+      "author": "海螺电台"
+    },
+    {
+      "show": "比特新声",
+      "ok": true,
+      "count": 3,
+      "feed": "https://bitvoice.banlan.show/feed/audio.xml",
+      "error": "",
+      "author": "比特新声"
     },
     {
       "show": "知行小酒馆",
@@ -181,14 +341,6 @@
       "author": "文化有限"
     },
     {
-      "show": "姜思达",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/tdjvf7vfnbqq",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "姜思达"
-    },
-    {
       "show": "来都来了 | 听了再走",
       "ok": true,
       "count": 3,
@@ -197,12 +349,12 @@
       "author": "来都来了_"
     },
     {
-      "show": "独树不成林",
+      "show": "姜思达",
       "ok": false,
       "count": 0,
-      "feed": "https://feed.xyzfm.space/y9qnpfdrctnx",
+      "feed": "https://feed.xyzfm.space/tdjvf7vfnbqq",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "鬼鬼祟祟的树"
+      "author": "姜思达"
     },
     {
       "show": "TSP怪奇档案",

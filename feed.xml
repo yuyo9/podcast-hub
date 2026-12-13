@@ -6,10 +6,10 @@
 <atom:link href="https://example.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 13 Dec 2026 15:42:39 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 17:43:06 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：来都来了 | 听了再走、All Ears English Podcast、不开玩笑 Jokes Aside、忽左忽右、声动早咖啡、TSP怪奇档案、黑猫侦探社、搞钱女孩、半拿铁 | 商业沉浮录、文化有限、凹凸电波、肥话连篇</itunes:summary>
+<itunes:summary>聚合节目：来都来了 | 听了再走、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、黑猫侦探社、搞钱女孩、半拿铁 | 商业沉浮录、Steve说、文化有限、凹凸电波</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://example.github.io/podcast-hub/</link></image>
@@ -47,17 +47,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【忽左忽右】523 考古学家刘歆益谈青铜时代大崩溃与「第一地中海」的覆亡</title>
-<link>https://www.ximalaya.com/sound/1040296035</link>
-<guid isPermaLink="false">忽左忽右::xmly_track_1040296035</guid>
-<pubDate>Fri, 11 Dec 2026 08:42:09 +0000</pubDate>
-<description><![CDATA[- 导语 - 电影《奥德赛》中反复出现的「海上民族」，曾被认为是摧毁青铜时代地中海文明的罪魁祸首。公元前1177年前后，曾经通过贸易、联姻与外交紧密相连的东地中海八大强权纷纷走向毁灭或衰落。近年来的环境史研究发现的「3.2千纪气候事件」则为这场崩溃提供了新的视角。长期被视为文明毁灭者的海上民族，究竟是外来的入侵者，还是动荡年代的流民？在青铜时代向铁器时代转型的过程中，腓尼基、塞浦路斯和新亚述为何能够逆势兴起？考古材料如何改写我们对特洛伊、迈锡尼和早期地中海世界的认识？请听本期嘉宾刘歆益老师带来的精彩分享！ - 本期话题成员 - 程衍樑（微博@GrenadierGuard2） 刘歆益，考古学家，美国圣路易斯华盛顿大学人类学教授，副系主任。 - 时间轴 - 06:41 阿玛纳文书中的青铜时代地中海「八大强权」 13:20 卡迭石大战：古埃及法老与赫梯帝国的两强争霸 18:00 埃及铭文中初次出]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO8XrWAeOntwULf5OM.m4a?channel=rss&amp;album_id=12817863&amp;track_id=1040296035&amp;uid=104088857&amp;jt=https://podcast.xmcdn.com/storages/a1a3-audiofreehighqps/01/C0/GKwRIDoO8XrWAeOntwULf5OM.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:05:15</itunes:duration>
-<itunes:author>忽左忽右</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【声动早咖啡】咖啡豆｜「杨国福们」在东京大阪排起长队，麻辣烫为什么在日本火了起来？</title>
 <link>https://www.ximalaya.com/sound/1040083272</link>
 <guid isPermaLink="false">声动早咖啡::xmly_track_1040083272</guid>
@@ -66,6 +55,16 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO8H3SAHjBuAULBDlA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1040083272&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/d8d7-audiofreehighqps/88/E1/GKwRIMAO8H3SAHjBuAULBDlA.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>16:17</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【故事FM】E920.为了给儿子找工作，我跑遍了整个县城的工厂</title>
+<guid isPermaLink="false">故事FM::56b140c6-0497-4c61-b9f3-8ce2cac83ea4</guid>
+<pubDate>Thu, 10 Dec 2026 20:51:13 +0800</pubDate>
+<description><![CDATA[故事FM ❜ 第 920 期 爱哲按： 前阵子，故事 FM 发起了一个故事征集，主题是 我被喜悦暴击的时刻 。 老听众都知道，我们之前做过几期这个主题，非常受大家的喜欢，所以我们打算重启。结果在这一次的来稿当中，有一个故事立刻抓住了我的注意力。 投稿人是一位妈妈，她给我们投稿的标题是。残疾的儿子终于找到了热爱的工作。 其实被喜悦暴击的时刻这个节目一般是一组故事，很多位讲述者，每一位讲述的朋友只要讲一个瞬间就可以了。但看到这个投稿之后，我们决定先联系这位妈妈，单独为她和她的儿子制作一期节目。以下就是她的讲述。 时间轴： 03:05 生完孩子没多久，报名参加了非典抗疫 04:42 医院确诊，孩子脑部发育不足 07:41 独自开车，闯雾送儿子上学 10:03 初中儿子被霸凌，妈妈陪孩子上学 13:33 毕业典礼，成了妈妈永远的痛 17:19 从儿子24岁，妈妈开始帮他找工作 19:56 保安真不]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>3138</itunes:duration>
+<itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -134,6 +133,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【Steve说】史蒂夫说481期 - 咨询师回信：传统家庭为什么会限制天赋发挥</title>
+<link>https://steveshuo.com/483</link>
+<guid isPermaLink="false">Steve说::f93b1012-e78f-4421-8cc5-fe6a798d7cc2</guid>
+<pubDate>Wed, 09 Dec 2026 15:00:00 +0800</pubDate>
+<description><![CDATA[本期节目是咨询师回听众来信，话题包括： 0:32 减肥、体重和情绪性进食的执念漩涡 13:40 面对不顺，自责只会让你更加盲目和狭隘 22:47 泪失禁体质是怎么回事？ 27:15 年轻时期的恋情有没有结果不重要，你有没有成长最重要 34:24 传统家庭弱化人的思考感知，限制天赋发挥 44:39 容易深陷情绪漩涡的人，需要内建心理安全港 听众来信请发送到： asksteve@126.com 来信字数请勿超800字，另外由于来信较多，回复无法保证时效性。 “史蒂夫说”是创办于2015年的知名泛心理学播客，曾被评为2019苹果最佳播客，2022年CPA中文播客奖年度成长类播客。这是一个通过深度交流理解人与世界复杂性，拓展意识边界，提炼个人成长之道的节目，节目形式包括对谈、听众来信和独白。主播Steve是一位资深心理咨询师和心理科普作家。微博/小红书/即刻：@史蒂夫说，B站/Youtube：@播]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/f93b1012-e78f-4421-8cc5-fe6a798d7cc2.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>53:53</itunes:duration>
+<itunes:author>Steve说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【All Ears English Podcast】AEE 2736: Are You Diving Into English or Just Scratching the Surface?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
 <guid isPermaLink="false">All Ears English Podcast::c6ee7ec4-e2e5-11f1-8c5b-4b700f8bde84</guid>
@@ -153,17 +163,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O7cQFAIInBQUJXvbU.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1039447476&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/37be-audiofreehighqps/9D/F2/GKwRIW4O7cQFAIInBQUJXvbU.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>17:33</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【忽左忽右】特辑｜群岛永不停息：许振华漫谈印尼与东南亚的音乐政治</title>
-<link>https://www.ximalaya.com/sound/1039383353</link>
-<guid isPermaLink="false">忽左忽右::xmly_track_1039383353</guid>
-<pubDate>Tue, 08 Dec 2026 08:28:43 +0000</pubDate>
-<description><![CDATA[- 导语 - 许振华在印尼随本地乐人开启了一次采风之旅，从雅加达的独立音乐节到加里曼丹矿业城市的朋克演出，接触了许多当地音乐人与乐迷。印尼音乐人如何回应不同时期的社会与政治议题？曾经反对西方摇滚乐的苏加诺，如何意外促成了本土摇滚乐的发展？低廉的演出成本、民间互助传统与经久不衰的磁带文化，又如何支撑起印尼活跃的独立音乐生态？请听本期嘉宾许振华带来的精彩分享！ - 本期话题成员 - 程衍樑（微博@GrenadierGuard2） 许振华，关注东南亚和华南的撰稿人（播客@Tropikara热带广播，小红书@Lim Poor Guy） - 时间轴 - 07:57 东南亚摇滚乐不只有柬埔寨 12:37 泰国「生活之歌」运动：从「毛派」到保皇党 17:10 雅加达音乐节与婆罗洲矿业城市的朋克现场 26:23 摇滚乐对东南亚雾霾与经济下行的回应 37:57 一个加里曼丹摇滚乐队在中国互联网的意外走红 4]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIO7YOLApiH3AUJHAs2.m4a?channel=rss&amp;album_id=12817863&amp;track_id=1039383353&amp;uid=104088857&amp;jt=https://podcast.xmcdn.com/storages/0156-audiofreehighqps/36/14/GKwRIJIO7YOLApiH3AUJHAs2.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:29:39</itunes:duration>
-<itunes:author>忽左忽右</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -232,14 +231,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【忽左忽右】522 曲柄睿谈班固家族的两汉沉浮：外戚、《汉书》与东汉豪族生态</title>
-<link>https://www.ximalaya.com/sound/1038233607</link>
-<guid isPermaLink="false">忽左忽右::xmly_track_1038233607</guid>
-<pubDate>Fri, 04 Dec 2026 08:21:20 +0000</pubDate>
-<description><![CDATA[- 导语 - 从秦末「以财雄边」的代北豪强，到西汉外戚，再到以史学、文学闻名的东汉家族，班氏几代人的身份变化与两汉政局的变迁密切相关。《汉书》何以成为后世正史写作的范本？更始政权覆灭后，班彪为何没有投奔刘秀，反而辗转于卢芳、隗嚣之间？深受汉章帝赏识的班固，为何仍不满足于近臣身份，最终投身外戚窦宪的幕府？相比于汝南袁氏、弘农杨氏等经学世家，人才辈出的班氏家族又为何未能成为影响汉末格局的世家大族？请听本期嘉宾曲柄睿老师带来的精彩分享！ - 本期话题成员 - 程衍樑（微博@GrenadierGuard2） 曲柄睿，北京师范大学历史学院副教授，新书《岁以百年：班固的家族史与生命史》 - 时间轴 - 04:04 「班马异同」：《史记》与《汉书》的继承与分野 10:08 《汉书》在中古时代被当作士大夫家学和政治教科书 16:50 班家往事：从「以财雄边」的代北豪强到西汉外戚 18:18 班婕妤丧子之后]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO6DvKAwY6NwUG0AiY.m4a?channel=rss&amp;album_id=12817863&amp;track_id=1038233607&amp;uid=104088857&amp;jt=https://podcast.xmcdn.com/storages/e86b-audiofreehighqps/13/A0/GKwRIUEO6DvKAwY6NwUG0AiY.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:44:28</itunes:duration>
-<itunes:author>忽左忽右</itunes:author>
+<title>【看理想电台】463. 鸟鸟×杨芮：这几年我才学会，把烦恼说给朋友听</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1050375</link>
+<guid isPermaLink="false">看理想电台::https://shop.vistopia.com.cn/program/13/ee3e70b2830f3d48c3fd8331329401a9907d310c</guid>
+<pubDate>Thu, 03 Dec 2026 21:59:13 +0800</pubDate>
+<description><![CDATA[圆桌的听众朋友，你好，祝你早安、午安、晚安。 这期节目是编剧、脱口秀演员 鸟鸟 与西交利物浦大学助理教授 杨芮 的对谈。 节目录制这天是11月2日，算是广州的“夏末”天，芮姐和鸟鸟在线下录制了这场对话。它温暖、它蕴含过往、它承载友情、它藏着情感，希望你听完，还能感受到它有力量。 这场对话，聊了各自是怎么走到麦克风前；聊流量和数据怎么悄悄影响创作；聊脱口秀为什么既“刺激”又需要一点“相对安全”；聊一个话多、一个话少的人怎么和朋友相处；聊发展心理学里，孩子哭闹的时候，我们可以怎么陪着TA；最后，聊到怎么理解“爱”的。 也许你是话多的那个，也许你是话少的那个。希望听完以后，你能想起一个愿意把烦恼说给TA听的人。 此刻，祝你冬日温暖。 收听提示 02:44 一只迷你鸟笼、一个羊毛毡娃娃 04:51 生活里什么像“笼子”？基本上每件事情。 07:35 “梦里，给王菲唱歌” 14:48 数据、流量与创]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/e457c168-304a-490b-9914-632144e7f4f5.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:11:13</itunes:duration>
+<itunes:author>看理想电台</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -298,6 +297,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【字谈字畅】#296：都来中东了为啥还要美式</title>
+<link>https://www.thetype.com/typechat/ep-296/</link>
+<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat296.mp3</guid>
+<pubDate>Tue, 01 Dec 2026 04:03:42 +0000</pubDate>
+<description><![CDATA[ATypI 2026 Sharjah 顺利落幕。今天，我们有幸邀请来自方正字库的汪文、何诗旸，为大家分享在大会上的演讲内容以及参会见闻。 参考链接 ATypI 2026 Sharjah ，于 10 月 28 至 31 日在阿联酋沙迦艺术大学举办 “Scenarios Lacking Typographic Solutions in China: Research and Design Responses” ，汪文在 ATypI 2026 Sharja 的演讲，何诗旸翻译 阿里健康体 ，阿里健设计与方正字库联合出品的中文盲文注音定制字体 GF 0019—2018 《 国家通用盲文方案 》 方正潘虎包装体 ，潘虎与方正字库联合出品的包装信息字体 中国新版《 食品标识监督管理办法 》已于2025年3月发布，将于2027年3月16日起施行。其中第十三条规定「预包装食品标签强制标示事项应当使用高度不]]></description>
+<enclosure url="https://static.thetype.cloud/typechat/typechat296.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:14:44</itunes:duration>
+<itunes:author>字谈字畅</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【文化有限】Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？</title>
 <link>https://www.ximalaya.com/sound/1036733802</link>
 <guid isPermaLink="false">文化有限::8768f431-fbf0-4c7b-87aa-53c921f10dfa</guid>
@@ -306,6 +316,16 @@
 <enclosure url="https://tk.wavpub.com/WPTK_pigJeSeXmwAtyGig.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6009</itunes:duration>
 <itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【故事FM】E919.原来，那时候你喜欢我</title>
+<guid isPermaLink="false">故事FM::06ef7bf8-b7bf-40cd-be93-8f6c26f5cb68</guid>
+<pubDate>Mon, 30 Nov 2026 22:14:17 +0800</pubDate>
+<description><![CDATA[故事FM ❜ 第 919 期 在岩井俊二电影《情书》的最后一幕，几个初中生敲开成年藤井树的家门，递给她一张泛黄的图书馆借书卡。藤井树把卡片翻过来，发现借书卡的背面，画着一张十几岁少女的素描画像。直到那一刻，已经长大成人的藤井树才突然明白，那个当年总在图书馆窗边看书、看起来有些冷淡的少年，曾用那样安静、笨拙、甚至从没打算被发现的方式，喜欢过她。 很多人的青春里，其实都有这样一张「没来得及翻到背面」的借书卡。 十几岁的年纪里，我们青涩，羞怯，那些忽然靠近的目光、那些欲言又止、模棱两可的示意，我们常常来不及确认，就已经被时间推着往前走了。 但这些发生过的事情——一个眼神、一个瞬间、一句话，却真真切切留在了我们的记忆里。它们在记忆里活着，一直发酵，在我们成年后的日子里，汇成了一曲叫做 青春 的旋律。 今天这期节目，我们便收集了三个关于青春的故事， 它们是别人的故事，但也可能就是你的故事 。在寒冷的]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_e0hVOX9Q1feGvI64.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>5017</itunes:duration>
+<itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -342,6 +362,39 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【没理想编辑部】Vol.246 退出优绩竞争，畅享废物人生</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1048925</link>
+<guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/6347ec818fbc5b82d85d8bdc1273e842b6ff4a04</guid>
+<pubDate>Sat, 28 Nov 2026 21:59:11 +0800</pubDate>
+<description><![CDATA[🍈你听过优绩主义，但你听过卢瑟主义（loser）吗？最近在小红书刷到博主@南臣页 的帖子大受启发，不想竞争，不想比赛，只想在自己的世界里散步。 如何当好一个卢瑟，是我们将全职研究的课题。 📒收听指北👆 02:13 上完小学就想退休了 07:52 我的爱好没有大结果，我没有爱好 17:58 害怕一切莫名其妙的竞争 28:58 太受结果论影响，导致放弃了很多体验 34:02 人需要早早意识到自己没有天赋 41:03 无法成为“无用之人”的我们 50:16 我们不是竞争对手，我们是狱友 52:12 如何显化？🙏🏻 提及的🍠笔记：https://xhslink.cn/o/VmU0AF2uOD 🛏️你或许还想听的gap大师往期精选： 《Vol.243 gap是为了赎回自己》 《Vol.231 我最擅长的事是放过自己》 《Vol.214 活着就是要无所事事》 🎤本期主播：荞木、Purple、蓝 ✂️剪]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/cd4693ee-cabb-46ce-b20c-6bd088a1b701.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>57:02</itunes:duration>
+<itunes:author>没理想编辑部</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Steve说】史蒂夫说480期 - 咨询师回信：怎样才算是和原生家庭和解了？</title>
+<link>https://steveshuo.com/482</link>
+<guid isPermaLink="false">Steve说::ce21d9e6-4f56-432b-b31f-ba37cb538e25</guid>
+<pubDate>Sat, 28 Nov 2026 10:00:00 +0800</pubDate>
+<description><![CDATA[本期节目是心理咨询师回听众来信节目，话题包括： 0:23 达到什么样的状态才算是和原生家庭和解了？ 10:58 有心理问题的人可以去做心理咨询师帮助别人吗？ 21:06 自卑和依赖玄学是继承了父母的认知局限 32:23 什么样的生活经历，会让人对渴望亲密的欲望感到羞耻？ 43:22 遭受创伤后，人为什么会怀疑自己的现实感知？ 听众来信请发送到： asksteve@126.com 来信字数请勿超800字，另外由于来信较多，回复无法保证时效性。 “史蒂夫说”是创办于2015年的知名泛心理学播客，曾被评为2019苹果最佳播客，2022年CPA中文播客奖年度成长类播客。这是一个通过深度交流理解人与世界复杂性，拓展意识边界，提炼个人成长之道的节目，节目形式包括对谈、听众来信和独白。主播Steve是一位资深心理咨询师和心理科普作家。微博/小红书/即刻：@史蒂夫说，B站/Youtube：@播客史蒂夫说，]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/ce21d9e6-4f56-432b-b31f-ba37cb538e25.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>54:29</itunes:duration>
+<itunes:author>Steve说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【疯投圈】153 ✪ 轻医美是暴利生意吗？</title>
+<link>https://crazy.capital/153</link>
+<guid isPermaLink="false">疯投圈::https://crazy.capital/153</guid>
+<pubDate>Fri, 27 Nov 2026 22:00:00 +0000</pubDate>
+<description><![CDATA[本期节目我们对话「新氧」创始人金星，分享一家互联网平台模式的公司重新塑造自身商业模式的全过程。新氧原本是互联网医美信息平台，上市后却转型自营轻医美连锁门店，亲自下场提供服务。 互联网平台试图让信息更透明，消费者为什么仍然觉得医美服务「水很深」？ 从互联网转型复杂线下服务，新氧为什么选择走一条更重的路？ 医美到底是不是暴利生意？为什么人工成本更高的韩国，医美收费能更便宜？ 医美规模化开店，如何解决医疗服务对医生个人能力的依赖？ 如何克制过度销售的同时，赢得用户信任从而长期复购？ 围绕这些问题，我们深入讨论新氧青春诊所的门店选址、品类选择、医生培养、销售考核与AI应用，以及同店增长背后的商业逻辑，看看新氧这家纳斯达克上市的中概股在线下连锁业务快速发展的背景下实现公司整体盈利还需要跨过哪些门槛。 本期嘉宾：金星，新氧集团创始人。 疯投圈韩国考察 疯投圈第二期韩国考察计划于2027年春季进行，感兴]]></description>
+<enclosure url="https://rio.xyzcdn.net/crazycapital/ep153.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>5990</itunes:duration>
+<itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【不开玩笑 Jokes Aside】273.聚是一团火、散是满天星：聊聊组团、组队</title>
 <link>https://www.ximalaya.com/sound/1035981804</link>
 <guid isPermaLink="false">不开玩笑 Jokes Aside::a4bbd4be-62cf-4cb1-8d96-5093e66d4e65</guid>
@@ -350,6 +403,16 @@
 <enclosure url="https://tk.wavpub.com/WPTK_eMtpoV4FKiFxQej6.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6950</itunes:duration>
 <itunes:author>不开玩笑 Jokes Aside</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【故事FM】我们开始和AI谈论爱</title>
+<guid isPermaLink="false">故事FM::58475600-5cb8-46fa-9b6a-af16ff67344a</guid>
+<pubDate>Fri, 27 Nov 2026 17:49:14 +0800</pubDate>
+<description><![CDATA[故事FM ❜ 第 918 期 我们会把很多心事告诉亲近的人，但有些话，可能连最亲近的人都难以开口。如果倾听者不是人类，而是 AI，事情又会变得怎样？ 故事FM 之前做过一期节目，叫做《我把父亲复活了》。讲述者薛瀚霖在父亲突然离世后，借助 AI 和父亲生前的聊天记录，创造出一个数字版的父亲。当熟悉的声音和语气再次出现，一句「你咋了？有事啊？」让他忍不住流下眼泪，也终于有机会说出那些没来得及表达的思念。 我们一直在收集人与人之间复杂的情感故事，但如今，AI 也开始走进人们最私密的生活。 10 月 31 日，故事FM 与 腾讯研究院 在深圳共同举办了一场主题为「 我和 AI，有些私事 」的故事开放麦。四位讲述者来到现场，分享了他们与 AI 之间那些特别的经历。 从亲情到爱情，从陪伴到告别，AI 正在以不同的方式走进我们的私人生活。它让一些原本难以实现的事情成为可能，也让人与人之间的关系出现了新的]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_DJUjN6rKrMDTdgz3.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>4519</itunes:duration>
+<itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -430,6 +493,28 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【疲惫娇娃 CyberPink】093｜「社交清算」但无人被清算 Social Reckoning with no reckoning</title>
+<link>https://cyberpinkfm.xyz/episodes/socialreckoning</link>
+<guid isPermaLink="false">疲惫娇娃 CyberPink::https://cyberpinkfm.xyz/episodes/socialreckoning</guid>
+<pubDate>Fri, 20 Nov 2026 18:09:30 +0000</pubDate>
+<description><![CDATA[【聊了什么 The What】 剧透预警：Meta没有被清算。好了，现在你可以放心地往下听了。 今年十月，Aaron Sorkin交出了《The Social Network》的“续集”《The Social Reckoning》，讲的是《华尔街日报》根据Facebook内部泄露文件做出的Facebook Files系列报道。这一期，小杨请来了隔壁友台美轮美换的主播小华，以及新朋友Meta前老员工August，一起聊聊这部片子，也聊聊它没拍出来的东西。 我们聊了聊真实的Frances Haugen：一个理想主义的大厂老油条如何收集证据，又怎样保护自己。我们也回顾了她所在的Civic Integrity团队的来龙去脉、2020年Meta内部的“黑色拳头”抗议、MSI如何奖励愤怒，以及为什么平台算法总能从花椰菜里提纯出让我们上瘾的东西。 Spoiler alert: Meta did not ]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo5MDYwOSwidCI6MX0.tjnV5MhPd_SGvWN54cl3kdE3Uds/cyberpinkfm/8205925024_092629.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:06:00</itunes:duration>
+<itunes:author>疲惫娇娃 CyberPink</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【看理想电台】461. 天天说柴米油盐，为什么“柴”排在“米”前面？</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1046425</link>
+<guid isPermaLink="false">看理想电台::https://shop.vistopia.com.cn/program/13/ce687867723d928a3b3f3c3e1e98afe24ffb2cf5</guid>
+<pubDate>Thu, 19 Nov 2026 21:59:12 +0800</pubDate>
+<description><![CDATA[🌱 做饭、洗澡、开灯，我们每天都在用能源，却很少需要想起它。 在城市里，一个开关就能解决的事，换个地方，可能就需要一番安排：捡什么柴，才能让火慢慢烧；种什么庄稼，才能既够吃又够烧；今天的阳光够不够，能不能洗上热水澡。那些已经不用操心的便利，背后有一段精打细算的生活史，也连接着许多人的劳动与生计。 本期节目请来了历史学者段志强、在绿色和平工作的王珏，从种菜、烧柴的日常聊起，走进靠风与阳光供电的草原牧场，回看燃料怎样塑造饮食与生活，也尝试理解能源变化背后，人们的工作、故乡与身份认同。 当社会能够提供更丰裕的生活条件，我们又该去哪里寻找自己的满足？也许，段志强老师亲手种出来的那颗西瓜，能给我们一点启发。 💬 本期话题 【搬到乡下，重新认识生活的条件】 02:16 电器自己修、种菜自己搭架：生活本身有多复杂？ 08:18 捡柴之后，才读懂陆游的“溪柴火软” 11:57 柴火灶的余温，怎样照顾一天的]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/05dad0dc-313b-4cf2-8ce0-4bf66fea8712.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:10:35</itunes:duration>
+<itunes:author>看理想电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【声东击西】#410 赵玉顺、袁贞贞：两个没能留在大城市的年轻人，开始记录时代的另一面丨十周年特别节目</title>
 <link>https://etw.fm/2231</link>
 <guid isPermaLink="false">声东击西::98b809db-0025-4671-9ca4-195f6e0c722f</guid>
@@ -438,6 +523,28 @@
 <enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/98b809db-0025-4671-9ca4-195f6e0c722f.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:24:22</itunes:duration>
 <itunes:author>声东击西</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【疯投圈】152 ✪ 韩国考察回顾：文化乘数赋能消费品牌</title>
+<link>https://crazy.capital/152</link>
+<guid isPermaLink="false">疯投圈::https://crazy.capital/152</guid>
+<pubDate>Tue, 17 Nov 2026 22:00:00 +0000</pubDate>
+<description><![CDATA[疯投圈首期韩国游学考察归来，我们分享下感受与收获，特别是和之前五次日本考察的对比。日韩商业气质差异鲜明：日本企业重视产品和长期主义；韩国商业更像一个巨大的秀场，重视表达、包装、流量。韩流的「文化乘数」效应让韩国消费品牌获得了极大助益。 文化影响力为什么是一门好生意？如何溢出到其他产业？ 中国企业从韩流的影响力中，可以借用什么能力？ 韩流四大娱乐公司营收加起来不如腾讯音乐，为何其影响力远超自身体量？ 圣水洞月租百万的沿街店铺，竟然不是零售而是传播？ K-Beauty风靡全球：中国品牌虽然产品和运营都很强，但在海外业绩远逊于韩国品牌，差在哪？ 霸王茶姬在韩国走红：弱化中国元素反而可能是国际化的有效方法？ 「产品学日本、营销学韩国」，那成长期企业应该先学谁？ 疯投圈韩国考察 疯投圈第二期韩国考察计划于2027年春季进行，感兴趣的朋友请微信搜索「疯投圈」服务号，发送关键词「韩国」预约了解。 疯投圈]]></description>
+<enclosure url="https://rio.xyzcdn.net/crazycapital/ep152.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>4315</itunes:duration>
+<itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【字谈字畅】#295：那些年我们错过的旧闻</title>
+<link>https://www.thetype.com/typechat/ep-295/</link>
+<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat295.mp3</guid>
+<pubDate>Tue, 17 Nov 2026 05:38:21 +0000</pubDate>
+<description><![CDATA[听众朋友好，今天是 11 月 17 日又一个星期二，欢迎收听全球字体新闻联播。 本期节目，我们回顾了近期字体排印领域值得关注的变化，涵盖技术规范、书写文化以及字体的设计与应用。下面请听详细报道。 参考链接 字谈字畅 040：全球字体新闻联播之新年新字 字谈字畅 176：茉莉芬芳沁锦华 ⁣ oooooohmygosh 制作的视频 《一件吵了100多年的小事……》 Unicode 18.0⁣ 已于 9 月 16 日 发布 女真文⁣ 网友 feisan 撰文解释 Unicode 收录小篆的原因 篆书⁣ 《说文解字》 ，东汉时期由许慎编纂的字典 马尔代夫拉菲亚（ Maldivian rufiyaa ，U+20C2），马尔代夫货币符号 阿联酋迪拉姆（ Emirati dirham ，U+20C3），阿联酋货币符号 阿曼里亚尔（ Omani rial ，U+20C4），阿曼货币符号 日本「书道」被 提]]></description>
+<enclosure url="https://static.thetype.cloud/typechat/typechat295.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:16:53</itunes:duration>
+<itunes:author>字谈字畅</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -452,6 +559,39 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【Steve说】史蒂夫说479期 - 我们都可能被PUA，或者PUA别人 | 反情感操纵心理科普</title>
+<link>https://steveshuo.com/481</link>
+<guid isPermaLink="false">Steve说::e27c0946-5db3-4ed4-bf07-bc9b60604499</guid>
+<pubDate>Sun, 15 Nov 2026 22:00:00 +0800</pubDate>
+<description><![CDATA[本期节目是我的单口，是对情感操纵行为的心理学科普。有别于大部分的防PUA科普，我的着眼点不在那些最严重的典型案例上，而是回到日常生活里，去和你一起看见所有关系里都有可能散布着难以识别的情感操纵行为。在绝大部分情况下，操纵者不一定有明确的恶意，但有没有恶意和有没有操纵是两回事，因此搞清楚情感操纵的细节，尤其是看清这是一件我们每个人都有可能去做的事情，是有效应对情感操纵的重要步骤。 本期节目具体话题包括： 0:30 当前反情感操纵科普的漏洞：只看最严重案例 6:28 一个暴论：每个人都有可能被PUA，也有可能PUA别人 10:09 所有关系里都有权力博弈，但博弈方式有健康与不健康之分 14:01 情感操纵的本质：抢夺对现实的解释权 17:20 情感操纵的六大常见行为 27:11 什么样的人容易在关系博弈里失权？ 31:32 如何判断自己被情感操纵了？ 46:18 中式批判式教育为我们被操纵打下]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/e27c0946-5db3-4ed4-bf07-bc9b60604499.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:24:01</itunes:duration>
+<itunes:author>Steve说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【没理想编辑部】Vol.245 提前焦虑，是在救我还是害我？</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1044075</link>
+<guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/9931a078cb76d5e0e9710cb7a70f89d2c5d89e58</guid>
+<pubDate>Sat, 14 Nov 2026 21:59:12 +0800</pubDate>
+<description><![CDATA[🦉啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊————焦虑型人格聚会be like。 身为J人，好像就是更容易想胜天半子，对超出自己控制范围的事物天然抗拒，于是时常焦虑。如果焦虑是我们的生活底色，可以怎么与它好好相处呢？ ⤴️收听指北🍵 00:51 jiarui崴脚事件始末 03:47 J人都很容易焦虑吗？ 10:36 我可能比想象中更有控制欲 18:44 不是非得崩溃了，才能求助 29:54 提前焦虑是种能力代偿 38:21 如何面对无法控制的伤害？ 44:11 焦虑是因为能力和资源不足，但这些都会增长 50:00 攀岩教我如何与不确定性共处 👆吴师傅一顿狂用AI做日本旅行计划后，AI对她的辣评 👆但提前焦虑也带来了好风景 🎤本期主播：Jiarui（崴脚版）、荞木、林蓝 ✂️剪辑：天真 🎵BGM：Nice To Each Other-Olivia Dean]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/32b0029c-2f2e-4833-b51f-1110ee638a45.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>54:04</itunes:duration>
+<itunes:author>没理想编辑部</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【看理想电台】459. 周思成×张向荣：历史与现实的相似，不一定是真的相似</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1042375</link>
+<guid isPermaLink="false">看理想电台::https://shop.vistopia.com.cn/program/13/ce2ebbdb89812ea1ba3bf175f44f37c74a1dac0f</guid>
+<pubDate>Tue, 10 Nov 2026 19:59:15 +0800</pubDate>
+<description><![CDATA[✏️编辑按 今天这期圆桌，是“十年书单”系列节目第四季《历史的新知与批判》的一期衍生对谈，继续以十年为尺度，去回看不同领域里的书籍、观念和变化，反思我们当下的困惑与迷茫。 从《万历十五年》到《明朝那些事儿》，从《长安的荔枝》到《漫长的余生》，过去十年间，越来越多的历史写作者在尝试走出专业学术著作与历史小说之间的地带，以新的叙事方式讲述过去。与此同时，历史这门学科本身也在发生变化：新的研究视角不断出现，曾经被忽略的人物、群体与经验，个体的恐惧、野心与弱点，开始获得更多关注，被看见，被讨论。 本次对谈邀请历史写作者张向荣与历史学者周思成，从各自过去十年的工作转变、阅读经验与写作实践出发，回望中国历史写作的发展，以及历史与当下之间复杂的关系。为什么过去十年，历史非虚构逐渐受到关注？当我们试图从历史中寻找现实的启示时，又该如何避免简单地将古今相类比？从王莽到金朝，从被忽视的战争史到被遮蔽的边缘经验]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/e7d18510-8308-41e5-9a97-a8b5c2ce06cc.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:40:05</itunes:duration>
+<itunes:author>看理想电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【黑猫侦探社】反转和反转的尽头：北卡州军事法庭三尸命案（S4E25）</title>
 <guid isPermaLink="false">黑猫侦探社::ba2d4f1b-8c07-4c8e-af5b-ddf8ac57e169</guid>
 <pubDate>Tue, 10 Nov 2026 18:07:45 +0800</pubDate>
@@ -459,6 +599,61 @@
 <enclosure url="https://tk.wavpub.com/WPTK_xs32AFEOzIDJEKBB.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>4434</itunes:duration>
 <itunes:author>黑猫侦探社</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【疯投圈】151 ✪ 从「需要」到「想要」：中国时尚品牌集体向上</title>
+<link>https://crazy.capital/151</link>
+<guid isPermaLink="false">疯投圈::https://crazy.capital/151</guid>
+<pubDate>Mon, 09 Nov 2026 22:00:00 +0000</pubDate>
+<description><![CDATA[当所有人都在讨论消费降级，一批国产时尚品牌却在电商平台呈现量价齐升的趋势。这是一个反常识的现象，值得展开聊聊。 国货时尚品牌要和欧美竞争，比其他消费行业更加困难：时尚卖的是向往感，中国供应链的功能性优势帮不上忙。千元以上轻奢国货衣服鞋包，凭什么让消费者持续买单？ 让人惊喜的是，一批国货品牌的集体升级浪潮，正在真实发生。山下有松、之禾在双十一首阶段迎来翻倍增长，江南布衣、比音勒芬这些线下起家的上市公司，也在天猫找到全新的增长空间。 本期疯投圈节目，我们邀请时尚商业研究者冷芸博士加入讨论，试图找到这轮时尚品牌升级趋势背后的发展脉络。我们从比音勒芬如何抓住国际品牌难以理解的本土客群，聊到设计师品牌在电商如何跨过获客、展示、复购三道难关，探讨天猫为代表的平台基础设施，如何助推品牌高端化。 高端时尚品牌不再是欧美发达国家的专利，中国品牌也开始享受到审美与文化的溢价。这是长期的趋势，2026年只是开端]]></description>
+<enclosure url="https://rio.xyzcdn.net/crazycapital/ep151.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>5620</itunes:duration>
+<itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【UX Coffee 设计咖】101. 离开职场快车道，我决定重新设计一间教室：一个设计师的职业转向（重访 Joyce 刘珺婕）</title>
+<link>https://uxcoffee.com/episodes/101</link>
+<guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/101</guid>
+<pubDate>Thu, 05 Nov 2026 07:21:23 +0000</pubDate>
+<description><![CDATA[UX Coffee 是一档和设计师、创作者聊天的播客节目。这档节目做了十年，也就是在这十年时间，我们这个世界发生了巨大的变化，而来过节目的很多嘉宾们，他们的人生，也随着时代的浪潮而或主动或被动地发生了很多改变。我们想和他们聊聊这些年的变化，所以从两个月前的第100期节目开始，我们正式开启了回访系列，这是这个系列的第二期。 今天的嘉宾是 Joyce 刘珺婕，我们上次在节目里跟她聊天还是在 2019年年初。那一年，她还在 frog 做设计，那一年的行业热词是“新零售”，珺婕正忙着帮助互联网公司把版图扩展到实体店里。 那次聊天之后，珺婕的职业发展进入了快车道，她的职称和薪水都一路高涨。2022年，她进入了一家明星车企，负责整个座舱空间的体验设计。那一年在公司的管理层会议里，她看看周围的管理者，发现自己好像是整个会议室里最年轻的面孔。 然而仅仅一年后，她被迫在这条快车道上按下了暂停键。但也正是这一]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjkwNTUyLCJ0IjoxfQ.pMBOhx_BlNkJhS4Z2vpb0gqvkfA/uxcoffee/8206136788_578796.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:11:00</itunes:duration>
+<itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【疲惫娇娃 CyberPink】092 | You can see everything：看着看着又被骗了 And we fell for it anyway</title>
+<link>https://cyberpinkfm.xyz/episodes/youcanseeeverything</link>
+<guid isPermaLink="false">疲惫娇娃 CyberPink::https://cyberpinkfm.xyz/episodes/youcanseeeverything</guid>
+<pubDate>Wed, 04 Nov 2026 15:56:06 +0000</pubDate>
+<description><![CDATA[【聊了什么 The What】 本期全程剧透！如果你还没看《You Can See Everything》，现在就可以先关掉，看完了一定要回来听。 如果你只是听说过Elizabeth Holmes，没有亲自被她骗过，走过路过不要错过这个千载难逢的被很多大忽悠夹着忽悠的机会！！这一期我们聊的是Nathan Fielder和Lance Oppenheim联合执导、A24出品的“打引号”纪录片《You Can See Everything》。入狱前的最后一个月，Theranos创始人Elizabeth Holmes和伴侣Billy Evans邀请摄制组住进他们在圣地亚哥的海边别墅，全天候拍摄。 从Theranos的创立、《华尔街日报》的调查、吹哨人付出的代价，以及Holmes和Sunny Balwani的关系。接着讨论看完电影后两种截然不同的解读：她是一再被亲密关系控制的受害者，还是连Natha]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo5MDU0NiwidCI6MX0.AUc1sj9ufw8vw0wGqMWG0GAq210/cyberpinkfm/8206192788_018857.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:15:15</itunes:duration>
+<itunes:author>疲惫娇娃 CyberPink</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【字谈字畅】#294：你考过普通话吗</title>
+<link>https://www.thetype.com/typechat/ep-294/</link>
+<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat294.mp3</guid>
+<pubDate>Tue, 03 Nov 2026 06:08:11 +0000</pubDate>
+<description><![CDATA[本期节目是久违的听众来信分享环节，关于桌面出版的软件工具，关于直角引号的使用方法，关于旅途中的杂碎字体，关于普通话发音以及表达技巧…… 参考链接 ATypI 2026 Sharjah ，于 10 月 28 至 31 日在阿联酋沙加举办；ATypI 2027 计划在中国北京举办 约斯特·霍胡利（Jost Hochuli） 于 2026 年 10 月 18 日逝世 ，享年 93 岁 字谈字畅 235 ：一起为偶像做书？ 字谈字畅 269 ：从杭州到圣加仑 字谈字畅 293 ：从千梯之城攀登字体排印之路 桌面出版 （DTP， desktop publishing ） QuarkXPress ，DTP 软件之一 ArtCraft ，一个开源软件项目，为创意工作者开发专业工具 Knuth–Plass 算法 ，高德纳（Donald Knuth）和 Michael Plass 设计的排版换行算法 知乎早]]></description>
+<enclosure url="https://static.thetype.cloud/typechat/typechat294.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:18:27</itunes:duration>
+<itunes:author>字谈字畅</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【没理想编辑部】Vol.244 如何成为吃喝拉撒专家？</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1040325</link>
+<guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/6d56594fb269fad816481b6362c8e609513ee60c</guid>
+<pubDate>Sat, 31 Oct 2026 22:29:11 +0800</pubDate>
+<description><![CDATA[🍜最近“大水理论”风靡社交媒体，我们非常赞同，感觉是时候要踏足养生领域了（bushi）。 随着年纪增长，开始意识到身体不是消耗品，需要我们的细心维护。身体健康，也需要付出很多日复一日的努力。 发布本期的时候，我们正在全员出差广州，过着不稳定的打工生活，再次感受到养生的重要性！ 👆收听指北💦 01:50 大家都卷不动了，想活得更久一点 15:21 年纪渐长，开始理解溢价生活用品 21:04 身体突然出问题，意味着要改变生活方式了 23:00 吃喝tips：肠胃是人的第二大脑！ 31:06 拉撒tips：大水理论与大💩理论 37:56 护肤tips：人不仅需要被爱，还需要被晒 52:44 为什么都开始测血糖了？ 54:50 诸位难道都没点垃圾爱好吗？！ 💡“吃喝拉撒专家”说法来自这里👇 🎤本期主播：Jiarui、荞木、胡蝶、林蓝 🎵BGM：季候风-王菲；Love so big it hurts]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/be628c8b-4d25-4c79-864f-c641a3843f17.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:04:50</itunes:duration>
+<itunes:author>没理想编辑部</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -470,6 +665,234 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAOhuKbBoUGrATa9-VX.m4a?channel=rss&amp;album_id=67531569&amp;track_id=1017298032&amp;uid=403479618&amp;jt=https://podcast.xmcdn.com/storages/89f0-audiofreehighqps/D5/A6/GKwRIMAOhuKbBoUGrATa9-VX.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3:45:12</itunes:duration>
 <itunes:author>纵横四海</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【疲惫娇娃 CyberPink】091 | 绝望写手还是绝美忘年恋我自有判断 Hacks: When Your Work Wife Takes Over Your Life</title>
+<link>https://cyberpinkfm.xyz/episodes/hacks</link>
+<guid isPermaLink="false">疲惫娇娃 CyberPink::https://cyberpinkfm.xyz/episodes/hacks</guid>
+<pubDate>Wed, 16 Sep 2026 02:03:19 +0000</pubDate>
+<description><![CDATA[【聊了什么The What】 这一期小蓝和一芳请来友台「大波福娃」的酸酸和小苕，一起聊 HBO Max 黑色喜剧《绝望写手 Hacks》：一部从 2021 年播到今年 6 月大结局、拿下 14 座艾美奖的剧集。故事讲的是拉斯维加斯驻场的过气传奇喜剧女演员 Deborah Vance，和一个被行业封杀的 25 岁新人写手 Ava Daniels，如何从针锋相对到成为彼此的创作搭档、伴侣和挚友。我们四个女的从追剧节奏聊起，一路谈到脱口秀创作的真实体验、女性做喜剧要付出的代价、Deborah 与 Ava 之间说不清的关系（老板员工？母女？浪漫爱？），最后落到全剧真正想问的问题：一个创作者要如何被这个世界记住。 This episode Izzy and Yifang brought on Suan and Shao from our sister show DatBeauvoir to talk]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo4OTY2NywidCI6MX0.hrlNzdIr9pBS5voSC8itIzcxFPM/cyberpinkfm/8210734924_498928.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:37</itunes:duration>
+<itunes:author>疲惫娇娃 CyberPink</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【UX Coffee 设计咖】100. 四十而已（重访 JJ Ying）</title>
+<link>https://uxcoffee.com/episodes/100</link>
+<guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/100</guid>
+<pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
+<description><![CDATA[我们的第一期节目，是2016年3月31号发布的，那是十年前了。 十年前，我是一个毕业没多久、刚刚来到硅谷的职场小菜鸡。那时候，经济是上行的，绝大多数人是相信科技公司是可以改变世界、造福人类的。那一年最流行的 UI 设计软件是一款叫 Sketch 的产品，最好的围棋选手还是人类，而程序员是最不担心找不到工作的。 那时候大家觉得，Google 和 Facebook 这样的科技大厂就像国企一样：高工资、高福利，只要你好好工作，升职加薪是早晚的事情，大部分大厂员工的脑子里是没有“裁员”这个词的。 如今，十年过去了，这个世界发生了巨大的变化，首当其冲的就是我们自己所在的这个行业：过去10年，AI不仅征服了围棋，也用自己的代码能力和“无限续航”征服了科技公司的老板们。“裁员”成了家常便饭，程序员成了最担心自己未来命运的工种之一。 而如果你是这两年才刚刚入行的 UX 设计师，你甚至可能都没有听说过 Sk]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjg5MzQ1LCJ0IjoxfQ.y_lbGvv0ncm7W1UMYopmZuzEjpo/uxcoffee/8212704645_4031925.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:41</itunes:duration>
+<itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【捕蛇者说】Ep 59. 2026 Agent 编程新趋势</title>
+<link>https://pythonhunter.org/episodes/ep59</link>
+<guid isPermaLink="false">捕蛇者说::https://pythonhunter.org/episodes/ep59</guid>
+<pubDate>Mon, 15 Jun 2026 21:43:19 +0000</pubDate>
+<description><![CDATA[本期节目里，laike9m 回顾了Agent 编程工具的发展历史，并结合他在 Google 做 coding agent 的观察，讨论了 2026 年的新趋势。 播客讨论的文章 《What's next in Agentic Coding Products? 》 请大家尊重嘉宾，不要发表人身攻击言论。本期原意是做成单口，小A 作为朋友是来活跃气氛和捧哏的。 主播 laike9m 章节 00:00:59 工作中大家还手写代码吗？ 00:02:18 Agent 编程工具的发展历史 手写代码 → AI 写代码过渡阶段 (2023 ~ 2025): 编辑器 + AI 聊天侧边栏 Coding Agent CLI 🤖 Agent-native 工作流 (2025 ~ now): AI coworker 协作软件 Agent 指令中心 (Codex, Cursor 3, Antigravity 2.0]]></description>
+<enclosure url="https://chrt.fm/track/6AGABB/r.typlog.com/eyJzIjozNTIsImUiOjg3ODQzLCJ0IjoxfQ.hsFQ5ET1ZcReTWPGfNvz30RF1mA/pythonhunter/8218230840_466252.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>31:59</itunes:duration>
+<itunes:author>捕蛇者说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【掘火电台】100 堪地师（下）</title>
+<link>https://www.digforfire.net/?p=20446</link>
+<guid isPermaLink="false">掘火电台::https://digforfire.info/music/100/100%20%E5%A0%AA%E5%9C%B0%E5%B8%88%EF%BC%88%E4%B8%8B%EF%BC%89.mp3</guid>
+<pubDate>Sat, 30 May 2026 00:00:00 -0600</pubDate>
+<description><![CDATA[Produced by 胡凌云]]></description>
+<enclosure url="https://digforfire.info/music/100/100%20%E5%A0%AA%E5%9C%B0%E5%B8%88%EF%BC%88%E4%B8%8B%EF%BC%89.mp3" type="audio/mpeg" length="0"/>
+<itunes:author>掘火电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【掘火电台】100 堪地师（中）</title>
+<link>https://www.digforfire.net/?p=20417</link>
+<guid isPermaLink="false">掘火电台::https://digforfire.info/music/100/100%20%E5%A0%AA%E5%9C%B0%E5%B8%88%EF%BC%88%E4%B8%AD%EF%BC%89.mp3</guid>
+<pubDate>Sun, 17 May 2026 00:00:00 -0600</pubDate>
+<description><![CDATA[Produced by 胡凌云]]></description>
+<enclosure url="https://digforfire.info/music/100/100%20%E5%A0%AA%E5%9C%B0%E5%B8%88%EF%BC%88%E4%B8%AD%EF%BC%89.mp3" type="audio/mpeg" length="0"/>
+<itunes:author>掘火电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【掘火电台】100 堪地师（上）</title>
+<link>https://www.digforfire.net/?p=20399</link>
+<guid isPermaLink="false">掘火电台::https://digforfire.info/music/100/100%20%E5%A0%AA%E5%9C%B0%E5%B8%88%EF%BC%88%E4%B8%8A%EF%BC%89.mp3</guid>
+<pubDate>Fri, 01 May 2026 00:00:00 -0600</pubDate>
+<description><![CDATA[Produced by 胡凌云]]></description>
+<enclosure url="https://digforfire.info/music/100/100%20%E5%A0%AA%E5%9C%B0%E5%B8%88%EF%BC%88%E4%B8%8A%EF%BC%89.mp3" type="audio/mpeg" length="0"/>
+<itunes:author>掘火电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【捕蛇者说】Ep 58. 从零实现龙虾需要什么？Bub 开发者访谈</title>
+<link>https://pythonhunter.org/episodes/talk-with-bub-creators</link>
+<guid isPermaLink="false">捕蛇者说::https://pythonhunter.org/episodes/talk-with-bub-creators</guid>
+<pubDate>Sat, 14 Mar 2026 16:32:14 +0000</pubDate>
+<description><![CDATA[在本期播客中，我们邀请到了明希和 ASF Member 卓燃，深入探讨了近期爆火的 AI 项目 OpenClaw。他们分享了自己如何基于 OpenClaw 的理念，结合个人需求创造出另一个有趣的 AI 助手 —— Bub。 嘉宾 明希 (frostming) 卓燃 (PsiACE) 时间戳 00:00:00 开场介绍 00:12:45 实战案例 00:25:10 从 OpenClaw 到 Bub 00:38:30 核心技术解析 00:55:15 未来展望 01:08:40 结尾推荐 链接 Bub 明希推荐：特德·姜的小说《你一生的故事》（电影《降临》原著）。 卓燃推荐：《牛津通识读本：数学》，从全新视角理解问题建模。]]></description>
+<enclosure url="https://chrt.fm/track/6AGABB/r.typlog.com/eyJzIjozNTIsImUiOjg2NTMwLCJ0IjoxfQ.VYoujhDyu7i12pxy864snb_tFEU/pythonhunter/8226494223_026583.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:27:05</itunes:duration>
+<itunes:author>捕蛇者说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【UX Coffee 设计咖】99. 与其在 AI 宇宙里画大饼，我更想在非遗世界里做学徒（「三生万序」策展人花花）</title>
+<link>https://uxcoffee.com/episodes/99</link>
+<guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/99</guid>
+<pubDate>Fri, 27 Feb 2026 01:59:11 +0000</pubDate>
+<description><![CDATA[两个月前，Hoka 和 Riceman 回上海度假，在前滩太古里商场偶然走进了一个非遗展览。 不同于传统博物馆里的非遗展，这里除了精致的大师作品，也有很多让非遗贴近日常生活的尝试：风趣的大漆现代画、轻盈的女书刺绣、女书造型的首饰，还有李子柒登上春晚时穿的植物染礼服。 看完展览，来自东北的「结账阿姨」热情地跟我们搭话，突然说策展人是她女儿，此刻就在展厅里。就这样，我们见到了花花。 见面才发现，花花和我们是同龄人，这是她第一次办展览。在这之前，她和我们一样是打工人，做的是 marketing，不是艺术科班出身，也不是非遗专家，从事非遗至今只有两年。开始策展时，花花不认识任何一个来参展的非遗大师，没有任何场地资源，只有一个她和大学毕业生组成的三人小团队。 这就让我们很好奇，一个策展「素人」，怎样从零到一地做出来了这个非遗展览？ 节目里提到的部分展品 （图右）漆画《双休日》（吕晓慧） 大漆茶具套装]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjg2MzQ0LCJ0IjoxfQ.Grm4PgC1PIBAzA5vYKVCP4xpa2I/uxcoffee/8227843459_014566.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>53:14</itunes:duration>
+<itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【捕蛇者说】Ep 57. 两个世界的碰撞：传统企业眼中的 AI 革命</title>
+<link>https://pythonhunter.org/episodes/ep57</link>
+<guid isPermaLink="false">捕蛇者说::https://pythonhunter.org/episodes/ep57</guid>
+<pubDate>Tue, 17 Feb 2026 05:30:33 +0000</pubDate>
+<description><![CDATA[本期节目我们请到了推上的 Xiaowen。Xiaowen 在外资金融机构深耕近二十年，作为传统企业的中层管理，给我们分享了他所见到的 AI 革命。 嘉宾 Xiaowen Zhang 主播 laike9m 链接 Xiaowen 的推文 《MBA一日读2.0：一日之内学完知名商学院的全部课程》 《解体诸因》 - 西泽保彦]]></description>
+<enclosure url="https://chrt.fm/track/6AGABB/r.typlog.com/eyJzIjozNTIsImUiOjg1ODI1LCJ0IjoxfQ.U9sZo_nTs-SYxXkdVzblVPLTgX0/pythonhunter/8228694742_944685.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:33</itunes:duration>
+<itunes:author>捕蛇者说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【内核恐慌】72. 中文播客活化石与真OG</title>
+<link>https://pan.icu/72</link>
+<guid isPermaLink="false">内核恐慌::https://pan.icu/72</guid>
+<pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
+<description><![CDATA[庆祝Apple 播客20周年的节目，实在太长了拆成两期播出。本期前半截两位「中文播客活化石™」回顾了自己从接触播客到制作播客的历程；后半截讨论如何挑选作为生产力工具（而不是玩游戏用）的桌面显示器。 （未完待续） 相关链接 Apple 播客20周年 吴涛的经典款 iPod Classic Steve Jobs 发布iPhone时的经典介绍 An iPod, a Phone, and an Internet Communicator Palm 个人数字助理（ Personal Digital Assistant ） 把iPod变成iPhone的 苹果皮 做解压玩具的 傲娇老铁匠 HTTP Live Streaming Getting started with VBA in Office Vibe coding Surge 老刘的文章《 2025 年的 AI 协助编程观察 》 编程语言的 表达能]]></description>
+<enclosure url="https://rio.xyzcdn.net/kernelpanic/kernelpanic-ep72.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>4828</itunes:duration>
+<itunes:author>内核恐慌</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【内核恐慌】71. 编程的内燃机时代</title>
+<link>https://pan.icu/71</link>
+<guid isPermaLink="false">内核恐慌::https://pan.icu/71</guid>
+<pubDate>Sat, 08 Mar 2025 13:00:00 +0000</pubDate>
+<description><![CDATA[编程经历了人力（纸带打孔）驱动和畜力（aka IT牛马）驱动时代，即将进入内燃机（AI）驱动的时代。你准备好了吗？ 以下AI总结并不代表本台立场： 本次讨论深入剖析了人工智能（AI）在编程、自然语言处理、技术问题解决等领域的广泛应用及其对人类工作和生活方式的影响。AI不仅提高了生产力，还催生了新工作机会，但同时也引发了对职业替代和人类创造力地位的反思。随着大语言模型的进步，AI对编程和软件开发的潜在变革成为关注焦点，尽管担忧AI可能导致就业问题，但其在提升效率和激发创造力方面的作用也被高度评价。此外，讨论还涉及了AI时代跨文化交流、语言学习的挑战与机遇，强调了技术在促进全球化和文化理解中的积极作用。整体而言，对话以积极态度展望了AI技术在推动社会进步和文化交流中的长远价值。 相关链接 沉浸式翻译 Immersive Translate 浏览器插件 荐书： A Brief History o]]></description>
+<enclosure url="https://rio.xyzcdn.net/kernelpanic/kernelpanic-ep71.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>6568</itunes:duration>
+<itunes:author>内核恐慌</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【八分】再见。珍重。再见</title>
+<link>https://shop.vistopia.com.cn/article?article_id=751873</link>
+<guid isPermaLink="false">八分::https://shop.vistopia.com.cn/program/11/e0d6fdb297a75a916b8ed78309ca98681ea98d94</guid>
+<pubDate>Mon, 01 Apr 2024 07:59:02 +0800</pubDate>
+<description><![CDATA[收听提示 1、好久不见，和大家分享一个坏消息和一个好消息。 2、人过50岁的一些感想。 3、邪教、异端和新兴宗教的区别是什么？ 4、梁文道新的付费播客《八分半》已经上线，可以移步小宇宙、喜马拉雅收听。 5、对于《八分半》的一些想法和安排。 本集音乐 张国荣 - 风继续吹 结语 作为出品方，看理想感谢道长的辛苦付出，感谢每一个共同奋斗过，帮助支持过，收听过《八分》的人。 前4季《八分》内容仍可在看理想App免费收听，看理想仍将持续出品更多精品节目，欢迎各位继续关注和支持。]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/5a526253-1490-453a-946b-bfb0be530f15.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:08:00</itunes:duration>
+<itunes:author>八分</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【内核恐慌】70. 陈龙访谈</title>
+<link>https://pan.icu/70</link>
+<guid isPermaLink="false">内核恐慌::https://pan.icu/70</guid>
+<pubDate>Mon, 18 Mar 2024 12:00:00 +0000</pubDate>
+<description><![CDATA[本期重拾程序员访谈系列，请来德国亚琛工大的陈龙博士，从滑雪开始，聊到计算机视觉（Computer Vision）的研究方向和应用场景、神经网络的可解释性、以及在德国读博的心路历程和回国的计划。 相关链接 亚琛工大中文简介 Landgraaf 室内滑雪场 陈龙滑雪的视频 Snow C2 e.V. 内核恐慌关于 LaTeX 的节目《 63. Kerning Panic·字谈字串（十）宗师级程序员的排印解决方案 》 表型学 Segment Anything]]></description>
+<enclosure url="https://rio.xyzcdn.net/kernelpanic/kernelpanic-ep70.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>4781</itunes:duration>
+<itunes:author>内核恐慌</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Go 夜聊】第 10 期：2023 年 Go 贡献者峰会的所见所闻</title>
+<link>https://talkgo.fm/podcasts/10-go-contributor-summit/</link>
+<guid isPermaLink="false">Go 夜聊::https://talkgo.fm/podcasts/10-go-contributor-summit/</guid>
+<pubDate>Fri, 26 Jan 2024 21:00:00 +0800</pubDate>
+<description><![CDATA[第 10 期：2023 年 Go 贡献者峰会的所见所闻 嘉宾： 潘少（Andy） 主持： 杨文 ， 欧长坤 本期摘要：这是 Go 夜聊的第十期节目，也是我们第九期的续集，是由 Go 语言峰会参与者欧长坤和潘少（Andy）一起为我们带来的一些他们在 Go 语言峰会上的所见所闻。让我们有机会能参与其中，了解其中的故事和过程。虽然仅仅只是很短的时间，但是你听过之后一定会觉得这个会议应该不止开那么短吧。信息密度非常大，建议大家反复收听。 时间线 00:21 开场 01:20 欧长坤和潘少（Andy）参加 Go 语言贡献者峰会 01:55 第一个圆桌讨论：WebAssembly 03:15 Keith Randall 大佬被提及 05:00 Go runtime 圆桌讨论话题一：NUMA-aware scheduler for Go 06:00 Dmitry Vyukov 大佬被提及 11:40 G]]></description>
+<enclosure url="https://d3ctxlq1ktw2nl.cloudfront.net/staging/2024-0-26/7a58e8e0-b3af-c3e5-4792-ee864f1b7e53.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2854</itunes:duration>
+<itunes:author>Go 夜聊</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Go 夜聊】第 9 期：潘少给 Go 语言做贡献的艰难历程</title>
+<link>https://talkgo.fm/podcasts/9-go-contributor-panjf/</link>
+<guid isPermaLink="false">Go 夜聊::https://talkgo.fm/podcasts/9-go-contributor-panjf/</guid>
+<pubDate>Mon, 04 Dec 2023 21:21:00 +0800</pubDate>
+<description><![CDATA[第 9 期：潘少给 Go 语言做贡献的艰难历程 嘉宾： 潘少（Andy） 主持： 杨文 ， 欧长坤 本期播客是参与 #2023技术播客节 共创共建的一期内容。12月4日至8日，每天围绕一个主题，带来8～11期的内容，更多详情也可关注官网 https://podfest.tech ，或者微信公众号、即刻、X搜索「2023技术播客节」，欢迎大家多多关注，一键多连！ 本期摘要：这是 Go 夜聊的第九期节目，我们和 Go 语言贡献者潘少（Andy），Go 开源项目 gnet/ants 等项目的作者一起聊了聊，包括他与 Go 语言结缘的故事，以及他为 Go 语言做贡献的经历，并着重聊了他所做过影响力最大的几个贡献。 录制时间： 2023-09-28 时间线 00:21 开场 01:14 潘少（Andy）自我介绍 02:28 潘少（Andy）与 Go 结缘 08:37 为什么会给 Go 做贡献？ 11]]></description>
+<enclosure url="https://d3ctxlq1ktw2nl.cloudfront.net/staging/2023-11-4/876038bd-69f4-fa68-2fb0-681df6b6c31c.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>3195</itunes:duration>
+<itunes:author>Go 夜聊</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【八分】450. 施展×梁文道：从古至今，旅行的意义是什么？| 番外</title>
+<link>https://shop.vistopia.com.cn/article?article_id=679916</link>
+<guid isPermaLink="false">八分::https://shop.vistopia.com.cn/program/11/bde69bdd5bd9da176e9b317023bfeec043bdb6cb</guid>
+<pubDate>Wed, 28 Jun 2023 19:59:02 +0800</pubDate>
+<description><![CDATA[本节目由梅赛德斯-奔驰客户服务赞助播出。电动时代，依然放心奔驰。 收听提示 1、施展参加奔驰“纯电72小时直播”感受如何？ 2、嘉峪关为什么意味着“守护”？为什么说河西走廊定义着什么是中国？ 3、光能发电对西北的意义是什么？ 4、放假都去干什么了？回答一些听友提问。 本集嘉宾 施展 北京大学史学博士，上海外国语大学教授。著有《枢纽：3000年的中国》《溢出：中国制造未来史》《破茧：隔离、信任与未来》，以及《迈斯特政治哲学研究：鲜血、大地与主权》。 本集音乐 Moon River - Eric Clapton /Jeff Beck 上集回顾 449. 董启章×梁文道：小说起源于哪里？| 第四季完结 纯电时代，梅赛德斯-奔驰客户服务将始终怀揣赤诚、探索与担当及“在奔驰中，超越奔驰”的笃信，持续传递更具体、更有温度的“心豪华主义”服务体验。 如果你对旅行有什么自己的看法和观点，也欢迎留言说一说，]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/b0343cc0-28c9-4ab1-ade2-769d8cadaa55.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:29:17</itunes:duration>
+<itunes:author>八分</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Go 夜聊】第 8 期：泛型来了！</title>
+<link>https://talkgo.fm/podcasts/8-go-generics/</link>
+<guid isPermaLink="false">Go 夜聊::https://talkgo.fm/podcasts/8-go-generics/</guid>
+<pubDate>Fri, 30 Sep 2022 08:35:00 +0800</pubDate>
+<description><![CDATA[第 8 期：泛型来了！ 录制时间： 2022-05-06 嘉宾： 老貘 主持： 杨文 ， 欧长坤 本期摘要：这是 Go 夜聊的第八期节目，我们和 Go 语言 101 的作者一起聊了聊期待已久的泛型，我们聊到了为什么需要泛型，设计的优点、讨论时的期望与正式发布时的失望。新出现的类型集是什么？comparable 又是什么？目前的泛型设计在未来还有多大的改进空间？ 时间线 00:12 开场 01:10 接触 Go 语言的动机 03:30 编写《Go 101》的原因 04:42 活跃在 Go 语言社区 09:27 独立游戏的行业经历 12:11 用 Go 语言做游戏 13:51 泛型产生的动机，与 Go Generate 的对比 20:21 接口、类型集、类型约束的关系 28:36 类型集与泛型的关系 30:40 接口与类型集是同一个概念吗？ 31:34 comparable 类型、它能解决什么]]></description>
+<enclosure url="https://d3ctxlq1ktw2nl.cloudfront.net/staging/2022-8-30/288455306-44100-2-c586ce21b646b.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>5354</itunes:duration>
+<itunes:author>Go 夜聊</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【八分】番外 | 谐星聊天会×梁文道：啥是精致生活的天花板啊？</title>
+<link>https://shop.vistopia.com.cn/article?article_id=509344</link>
+<guid isPermaLink="false">八分::http://cdn5.vistopia.com.cn/201e0fbc-b07b-4804-b709-1e558d654e8c.mp3</guid>
+<pubDate>Wed, 29 Dec 2021 17:59:01 +0800</pubDate>
+<description><![CDATA[收听提示 1、本集为道长与谐星聊天会串台节目。 2、什么是精致生活？ 3、年轻时候的穷日子是怎么过来的？ 4、给新年许个愿吧。 本集嘉宾 郝雨 主流文艺工作者，非主流rapper，微博 @郝雨没话说，曾因一首《大学生自习室》一炮而红，现一心一意服务于人民群众喜闻乐见的文化生活。拥有个人专场《咋就不对劲?》，播客《谐星聊天会》常驻主播。 毛书记（毛冬） 放荡不羁的疯狗派喜剧演员，体验派青年才俊微博 @午夜骑手毛冬，拥有单口喜剧个人专场《基本无害》，拥有播客节目《基本无害》。《奇葩说》第六季、第七季人气辩手，《财新学会脱口秀》主编，《脱口秀大会》第四季卡司。 周奇墨 2017年国际脱口秀喜剧节冠军，爱奇艺CSM中国职业脱口秀大赛冠军微博 @周奇墨，观察喜剧大师，擅长通过对客观世界的精准刻画和适度夸张，直击人物内心，在笑中引发思考。在全国各地进行演出千余场，举办《哎呀，算了》《不良教育》《不理解]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/201e0fbc-b07b-4804-b709-1e558d654e8c.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:59:03</itunes:duration>
+<itunes:author>八分</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【比特新声】180. 被耽误的嘻哈歌手</title>
+<link>https://bitvoice.banlan.show/episodes/180</link>
+<guid isPermaLink="false">比特新声::https://bitvoice.banlan.show/episodes/180</guid>
+<pubDate>Thu, 11 Apr 2019 07:09:18 +0000</pubDate>
+<description><![CDATA[我们将《比特新声》迁移到了新的网址（迁移通知请见文末）： 《比特新声》新网址 《比特新声》最新 RSS 订阅链接 《比特新声》 Apple Podcasts 订阅链接 本期节目介绍 大象席地而坐。 关于播客迁移的通知 关于复古 海龙在澳洲 Apple Store 的售后体验 中国留学生用数千假 iPhone 骗保换真被起诉 在澳洲买二手车的体验 996.ICU 996 惹怒程序员之后，他们的抗议引发了全球关注 人物简介 郝海龙，诗人，著有《少年阿珵》，译著有《动物庄园》，《比特新声》《保持冷静》主播。 有才。 官方网站及其他信息：bitvoice.banlan.show Music from Jim Guthrie 通知 之前托管《比特新声》《保持冷静》音频节目的服务商正在回收测试域名，我们尊重他们也许是无奈的决定。为了我们的节目免受影响，遂将两档节目迁至新兴博客与播客平台 Typlog ]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMTksImUiOjUxMCwidCI6MX0.nFgACyesPAOwlBqRkqzySFcdAbk/bitvoice/8445033659_207054.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:50:49</itunes:duration>
+<itunes:author>比特新声</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【比特新声】179. [SP]迟早更新x少年阿珵：我怎么做起小说来</title>
+<link>https://bitvoice.banlan.show/episodes/179</link>
+<guid isPermaLink="false">比特新声::https://bitvoice.banlan.show/episodes/179</guid>
+<pubDate>Tue, 10 Apr 2018 00:00:00 +0000</pubDate>
+<description><![CDATA[本期节目为友台《迟早更新》对郝海龙的专访，暨《少年阿珵》新书发布会。内容与《迟早更新》第 88 期节目完全一致，经《迟早更新》节目授权转载。 《迟早更新》第 88 期原始 Show Notes 转贴如下： 所有艺术性劳动中，写作或许最不适合被旁观。但这反为文学作品的创造增加了几分神秘感。趁郝海龙的《少年阿珵》面世，我们找了他聊聊这部小说的 meta data。无论是灵感来源、时间分配、环境与工具还是叙事角度的找寻，这令人好奇的过程也许会带来独特的启发。 本期主要内容： 郝海龙的小说《少年阿珵》 Paul Graham 的文集《黑客与画家》 李敖的小说《上山·上山·爱》 春树的豆瓣页面 诗江湖网站 田中芳树的小说《银河英雄传说》 第四面墙 任宁未完成的散文集《两次三番》 写作软件 Ulysses 笔记软件 Day One 传说村上春树在用的写作软件 Scrivener 斯蒂芬·金的书《写作这]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMTksImUiOjQ4NywidCI6MX0.HLeapm_PmC2DX_ngUE9hS8Byj6Q/bitvoice/0b6a76c47720c02d2a6447418476d1fb.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:40:02</itunes:duration>
+<itunes:author>比特新声</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【比特新声】178. 山海</title>
+<link>https://bitvoice.banlan.show/episodes/178</link>
+<guid isPermaLink="false">比特新声::https://bitvoice.banlan.show/episodes/178</guid>
+<pubDate>Thu, 05 Apr 2018 00:00:00 +0000</pubDate>
+<description><![CDATA[希望再相见时阳光灿烂。 本期概要 「熄灯后的长信里，每一句劝慰都是光」 海龙的小说《少年阿珵》已正式全本上线并限时免费中，请各位多多支持 海龙的 Telegram 频道 有才的 Band（需提前在比特新声的 Telegram 中咨询有才后付费加入） 有才的 Telegram 实验项目 1 | 2 人物简介 郝海龙，诗人，出国培训讲师，斑斓播客工作室主理人，《动物庄园》译者，《比特新声》《保持冷静》主播。 有才。 官方网站及其他信息: banlan.show/bitvoice Music from Jim Guthrie]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMTksImUiOjQ4NiwidCI6MX0.yC5JjmNBhvp_2GqdguLTUK4vx5E/bitvoice/754bef89e2077ba8bc6109dff5079b57.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:10:57</itunes:duration>
+<itunes:author>比特新声</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>

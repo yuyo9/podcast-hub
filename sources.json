@@ -1,12 +1,12 @@
 {
   "title": "中文播客总榜 · 总订阅",
   "description": "抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。",
-  "site_url": "https://example.github.io/podcast-hub/",
-  "self_url": "https://example.github.io/podcast-hub/feed.xml",
+  "site_url": "https://yuyo9.github.io/podcast-hub/",
+  "self_url": "https://yuyo9.github.io/podcast-hub/feed.xml",
   "author": "podcast-hub",
-  "max_items": 80,
+  "max_items": 135,
   "per_show_limit": 3,
-  "max_shows": 26,
+  "max_shows": 45,
   "workers": 8,
   "lists": [
     {
@@ -42,16 +42,113 @@
     },
     {
       "name": "忽左忽右",
-      "feed": "https://feed.xyzfm.space/cv4bkgpuglwp",
-      "author": "JustPod",
-      "fallback_feeds": [
-        "https://www.ximalaya.com/album/12817863.xml"
-      ]
+      "feed": "https://justpodmedia.com/rss/left-right.xml",
+      "author": "JustPod"
     },
     {
       "name": "声东击西",
-      "feed": "https://feeds.fireside.fm/shengdongjixi/rss",
+      "feed": "https://etw.fm/rss",
       "author": "声动活泼"
+    },
+    {
+      "name": "故事FM",
+      "feed": "https://storyfm.cn/feed/episodes",
+      "author": "故事FM"
+    },
+    {
+      "name": "跳岛FM",
+      "feed": "https://tiaodao.typlog.io/feed/audio.xml",
+      "author": "理想国"
+    },
+    {
+      "name": "八分",
+      "feed": "https://api.vistopia.com.cn/rss/program/11.xml",
+      "author": "看理想"
+    },
+    {
+      "name": "看理想电台",
+      "feed": "https://api.vistopia.com.cn/rss/program/13.xml",
+      "author": "看理想"
+    },
+    {
+      "name": "疯投圈",
+      "feed": "https://crazy.capital/feed",
+      "author": "疯投圈"
+    },
+    {
+      "name": "机核网 GADIO",
+      "feed": "http://feed.tangsuanradio.com/gadio.xml",
+      "author": "机核网"
+    },
+    {
+      "name": "字谈字畅",
+      "feed": "https://www.thetype.com/typechat/feed/",
+      "author": "The Type"
+    },
+    {
+      "name": "掘火电台",
+      "feed": "https://www.digforfire.net/digforfire_radio_feed.xml",
+      "author": "掘火"
+    },
+    {
+      "name": "Steve说",
+      "feed": "http://steveshuo.com/rss",
+      "author": "Steve说"
+    },
+    {
+      "name": "捕蛇者说",
+      "feed": "https://pythonhunter.org/feed/audio.xml",
+      "author": "捕蛇者说"
+    },
+    {
+      "name": "Go 夜聊",
+      "feed": "https://talkgo.fm/index.xml",
+      "author": "Go 夜聊"
+    },
+    {
+      "name": "ggtalk",
+      "feed": "https://talkcdn.swift.gg/static/rss.xml",
+      "author": "SwiftGG"
+    },
+    {
+      "name": "UX Coffee 设计咖",
+      "feed": "https://uxcoffee.com/feed/audio.xml",
+      "author": "UX Coffee"
+    },
+    {
+      "name": "Anyway.FM 设计杂谈",
+      "feed": "https://anyway.fm/rss.xml",
+      "author": "Anyway.FM"
+    },
+    {
+      "name": "内核恐慌",
+      "feed": "https://pan.icu/feed",
+      "author": "内核恐慌"
+    },
+    {
+      "name": "没理想编辑部",
+      "feed": "https://api.vistopia.com.cn/rss/program/116.xml",
+      "author": "理想国"
+    },
+    {
+      "name": "疲惫娇娃 CyberPink",
+      "feed": "https://cyberpinkfm.xyz/feed.xml",
+      "author": "疲惫娇娃"
+    },
+    {
+      "name": "博物志",
+      "feed": "http://bowuzhi.fm/feed/audio.xml",
+      "author": "博物志"
+    },
+    {
+      "name": "海螺电台",
+      "feed": "https://thespiral.fm/feed/audio.xml",
+      "author": "海螺电台"
+    },
+    {
+      "name": "比特新声",
+      "feed": "https://bitvoice.banlan.show/feed/audio.xml",
+      "author": "比特新声"
     }
   ]
 }
