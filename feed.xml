@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>中文播客总榜 · 总订阅</title>
-<link>https://example.github.io/podcast-hub/</link>
-<atom:link href="https://example.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://yuyo9.github.io/podcast-hub/</link>
+<atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 13 Dec 2026 17:43:06 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 18:00:25 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：来都来了 | 听了再走、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、黑猫侦探社、搞钱女孩、半拿铁 | 商业沉浮录、Steve说、文化有限、凹凸电波</itunes:summary>
+<itunes:summary>聚合节目：来都来了 | 听了再走、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、黑猫侦探社、搞钱女孩、半拿铁 | 商业沉浮录、Steve说、津津乐道、文化有限</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://example.github.io/podcast-hub/</link></image>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
 <item>
 <title>【来都来了 | 听了再走】No. 315 - 不必被迫孤独，我们值得更深度的关系与深层的满足</title>
 <link>https://www.ximalaya.com/sound/1040576288</link>
@@ -163,6 +163,16 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O7cQFAIInBQUJXvbU.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1039447476&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/37be-audiofreehighqps/9D/F2/GKwRIW4O7cQFAIInBQUJXvbU.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>17:33</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【津津乐道】算力真的不够用吗？那些闲置的 GPU 里藏着怎样的生意？</title>
+<guid isPermaLink="false">津津乐道::ccc9273b-c0cf-493f-bd61-07e4a5bed865</guid>
+<pubDate>Tue, 08 Dec 2026 18:48:42 +0800</pubDate>
+<description><![CDATA[一边是大模型厂商疯狂抢购 GPU，算力价格居高不下；另一边，却有大量已经投入使用的 GPU，在一天中的某些时段处于闲置状态。 算力真的不够用，还是我们没有用好已有的算力？ 在2026可持续社会价值创新大会（简称"S大会”）现场，我们邀请到共绩科技联合创始人兼 CTO 许钟子珩，聊聊他们正在做的一门有趣的生意——给算力做一个「滴滴」。 从数据中心闲置的 GPU，到普通玩家的游戏电脑，再到工厂、写字楼和新能源汽车充电站富余的电力容量，这些看似毫不相关的资源，能否通过一套分布式调度系统，成为 AI 时代的算力基础设施？ 我们也试图在这期节目中讨论一个更长远的问题：算力能否像电力一样，形成一张互联互通的网络？不同的算力生产者、运营商和消费者之间，能否建立统一的计量、交易与结算机制？ 或许，AI 时代真正值得关注的基础设施创业机会，不仅在于生产更多的算力，更在于如何组织、调度和交易这些算力。 本期节]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_uoLG3jsYZXjoyiEc-bcee8ce3ee62.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>2882</itunes:duration>
+<itunes:author>津津乐道</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -340,6 +350,16 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【津津乐道】从限制投资到封堵算力，美国正在如何重构中国 AI 的发展边界？ | 在野 feat. 晚点聊LateTalk</title>
+<guid isPermaLink="false">津津乐道::77c3a592-77ff-4889-b47a-dde204fa85f4</guid>
+<pubDate>Mon, 30 Nov 2026 14:15:47 +0800</pubDate>
+<description><![CDATA[在英伟达和黄仁勋的一系列风波之外，过去一个月，美国在法律和政策层面对中国科技产业的限制也发生了值得关注的变化。 从美国《综合对外投资国家安全法》（COINS Act）实施细则征求意见稿，到美国商务部针对远程算力和芯片代工出台的新规，美国对中国科技发展的限制，正在从资本、技术、算力等多个维度进一步收紧。监管范围也不再局限于大模型和高端芯片，AI Agent、具身智能、自动驾驶等领域的创业公司，都可能受到影响。 本期节目，我们邀请了汉坤律师事务所合伙人刘夏义，以及 Argo Venture Partners 联合创始人、华创资本创始合伙人、津津乐道《在野》主播 Wayne，分别从法律合规和风险投资的视角，拆解这些新规的具体变化，以及美国在国家安全、商业利益与全球科技竞争之间的复杂博弈。 我们也把视角拉回中国。从曾经的美元基金、VIE 架构和赴美上市，到如今的拆红筹、国资入场与国产替代，中国科技]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_8TC5lRCoHBDpm6bl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>6202</itunes:duration>
+<itunes:author>津津乐道</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【肥话连篇】不快乐的根源，藏在我们的想法里｜VOL.250</title>
 <link>https://www.ximalaya.com/sound/1036514939</link>
 <guid isPermaLink="false">肥话连篇::xmly_track_1036514939</guid>
@@ -471,6 +491,16 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【津津乐道】拆解 AI 时代的内容创作流水线，哪些环节在提效，哪些正在贬值？ | 狂喜播客节</title>
+<guid isPermaLink="false">津津乐道::808e8dec-bf3f-49cf-a867-e4dc7afe83ba</guid>
+<pubDate>Mon, 23 Nov 2026 23:00:00 +0800</pubDate>
+<description><![CDATA[当算法与大模型逐步接管内容生产里的标准化“行活”，我们熟悉的那条创作流水线，正在经历一场静默却剧烈的重塑。 技术不断把行业的水位线与及格线推向高处—— 过去依赖苦力堆砌、单点技能或信息差换取红利的环节，正在以肉眼可见的速度失去溢价； 而那些曾经被视作“低效、冗长、甚至有些笨拙”的真实瞬间，却在算力洪流中显露出前所未有的稀缺性。 本期节目录制与狂喜播客节现场，围绕“AI 时代的内容创作”展开了一场线下现场对谈。 我们从一线创作者的真实账本出发，逐一拆解这条正在被改写的流水线：从多模态出图、辅助剪辑与视频切片，到制作人思维、定价权博弈，再到碳基生命独有的“活人感”与情感连接。 当 AI 已经能轻松交出一份 80 分的标准化答卷，创作者该如何安放自己的时间、审美与偏见？ 希望这场充满坦诚与交锋的对话，能为你提供一份清醒而笃定的创作坐标。 本期主播与对谈嘉宾 朱峰 ：《津津乐道》播客创始人、声湃（]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_vAi0Ca5dsV7Dr5l5.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>5090</itunes:duration>
+<itunes:author>津津乐道</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【凹凸电波】文艺复兴！GGMM们的古早网络流行语，羞耻考古进行中！</title>
 <link>https://www.ximalaya.com/sound/1034845624</link>
 <guid isPermaLink="false">凹凸电波::xmly_track_1034845624</guid>
@@ -523,6 +553,17 @@
 <enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/98b809db-0025-4671-9ca4-195f6e0c722f.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:24:22</itunes:duration>
 <itunes:author>声东击西</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Full of Mind】我的「隐性内耗」有解吗？</title>
+<link>https://fom.fm/20/</link>
+<guid isPermaLink="false">Full of Mind::6babb912-b5e8-4b5b-a01c-810c5ebb2b58</guid>
+<pubDate>Tue, 17 Nov 2026 23:54:00 +0000</pubDate>
+<description><![CDATA[主播 小果汁 大家好，欢迎收听 Full of Mind 播客，我是主播小果汁。 在社交网络上，我们经常看到这样的集体自嘲：「白天是个情绪稳定的成年人，晚上躺在被窝里开始自我审判」；「把情绪价值留给工位，把精神内耗留给自己」。 这种被社会美德与道德自豪感层层包装的内耗，我们称之为「隐性内耗」。 它最危险的地方，在于它的高度自洽： 你甚至会为自己能咽下委屈、能带病硬撑感到一种悲壮。所以哪怕身体已经开始用失眠、头痛消极罢工，理智依然觉得抽向自己的每一记鞭子，都正义凛然。 这期节目，我想跟大家聊聊这种被社会掌声包裹的隐性内耗，它和普通内耗有什么区别？脑海里那个苛刻的法官究竟从何而来？当身体已经开始用症状消极罢工时，我们又该从哪里，给自己松一松绑？ 愿听完这期节目的你，在今晚能卸下白天的盔甲，安稳地睡个好觉。 [00:09] 引言，什么是隐性内耗？ [04:48] 越无力，为什么越会苛责自己？ []]></description>
+<enclosure url="https://media.fom.fm/audio/uploads/1d84c8f2-2cc5-4132-a58a-6072fbaa2609.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2430</itunes:duration>
+<itunes:author>Full of Mind</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -635,6 +676,28 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【迟早更新】Episode 230: 自然摄影没有未来</title>
+<link>http://podcast.weareones.com/episodes/230</link>
+<guid isPermaLink="false">迟早更新::http://podcast.weareones.com/episodes/230</guid>
+<pubDate>Wed, 04 Nov 2026 00:32:09 +0000</pubDate>
+<description><![CDATA[除了高清数毛之外，我们还能追求些什么？ 新书《希望是那长着羽毛的小东西》已经上市，请各位多多支持！ Show Notes: 任宁的书《希望是那长着羽毛的小东西》 奥杜邦协会公布的《The 2026 Audubon Photography Awards: Winners》 王天羲的播客《曝光补偿》的小宇宙页面 MoMA 关于摄影画意主义的介绍《Pictorialism》 Thomas R. Dunlap 的文章《Inventing the Birdwatching Field Guide》 Thomas R. Dunlap 的书《In the Field, Among the Feathered: A History of Birders and Their Guides》 Smithsonian Libraries and Archives 收藏的 Roger Tory Peterson ]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo5MDUzNywidCI6MX0.hrPChBpabPw9VKITF3suUcxh_sY/chizaogengxin/8206247965_646769.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>43:56</itunes:duration>
+<itunes:author>迟早更新</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Full of Mind】从“淡人”到“老鼠人”：心力破产时代的集体防御</title>
+<link>https://fom.fm/19/</link>
+<guid isPermaLink="false">Full of Mind::6e8bf9d7-21ae-47e2-b45a-a2c13fb634a9</guid>
+<pubDate>Wed, 04 Nov 2026 00:04:00 +0000</pubDate>
+<description><![CDATA[主播 小果汁 这两年，你一定在社交平台上频繁刷到过两个词：工位上情绪波澜不惊、低反应度的“淡人”，以及昼伏夜出、自嘲“鼠鼠我啊”的“老鼠人”。据统计，相关话题在全网的浏览量已经突破了数十亿次。 表面上看，一个是在工位上把对外心理反应调到最低，另一个是在生活里把物理活动空间收缩到最小。但如果从心理动力学的视角看，你会发现它们其实在行使同一种隐秘的心理功能——在心力严重透支的现实里，为自己构筑一座低能耗的安全岛。 一个人要能够表达愤怒，需要有清晰的问责客体，需要敢于承担对抗的代价，更需要在潜意识里相信“我的表达能够带来改变”。当这些前提在现实中变得遥不可及，在我们的心理预算表里，最先被删掉的支出就是愤怒。而那些无处安放的攻击性，最终只能调转枪头，化作向内自嘲的叹息。 今天这一期，我想陪大家一起抽丝剥茧：我们究竟是在怎样的现实处境里，才会把“让自己变小、变淡”当成最划算的生存策略？这套防御替我们]]></description>
+<enclosure url="https://media.fom.fm/audio/uploads/928e3f55-74ac-4fff-b00b-8cf81bb00109.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1781</itunes:duration>
+<itunes:author>Full of Mind</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【字谈字畅】#294：你考过普通话吗</title>
 <link>https://www.thetype.com/typechat/ep-294/</link>
 <guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat294.mp3</guid>
@@ -657,6 +720,28 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【Full of Mind】毕业以后，我还没准备好长大</title>
+<link>https://fom.fm/18/</link>
+<guid isPermaLink="false">Full of Mind::cc7c54c3-27ec-4c89-8252-64d43feb247f</guid>
+<pubDate>Sun, 25 Oct 2026 13:56:00 +0000</pubDate>
+<description><![CDATA[主播 小果汁 “我也不知道，我现在算什么。”这是很多刚毕业一两年的年轻人，在咨询室里会说出的同一句话。学校的身份没了，熟悉的人散到了不同的城市，社会上好像也没有哪个位置，是专门留给“还在路上”的人的。这一期，我们借发展心理学和精神分析的视角，一起聊聊这段“被默认已经长大”的日子：它从哪里来，人在里面会经历什么，以及我们可以怎样重新理解“长大”这件事。 [00:08] 毕业了，我现在算什么？ [03:22] 心里还没长大，正常吗？ [11:09] 该自己硬撑，还是退回父母身边？ [17:48] 总觉得对自己不满意，很内耗？ [22:51] 越需要帮助越难开口，怎么办？ [28:52] 一回家就焦虑，这对吗？ [32:04] 怎样才算真正长大？ 链接 关于我 联系我们 hi@fom.fm 订阅方式 参考资料 陶喆（2002）《二十二》，收录于专辑《黑色柳丁》 《从“青”守护、向“心”而行，20]]></description>
+<enclosure url="https://media.fom.fm/audio/uploads/6f1dedc7-050c-47db-b03a-3913fd9e3020.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2194</itunes:duration>
+<itunes:author>Full of Mind</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【迟早更新】Episode 229: 钓一条大鱼</title>
+<link>http://podcast.weareones.com/episodes/229</link>
+<guid isPermaLink="false">迟早更新::http://podcast.weareones.com/episodes/229</guid>
+<pubDate>Tue, 22 Sep 2026 06:21:22 +0000</pubDate>
+<description><![CDATA[把自己藏起来，也是一种露面。 新书《希望是那长着羽毛的小东西》已经上市，请各位多多支持！ Show Notes: Wolf Schmid 的文章《Implied Author》 Stanford Encyclopedia of Philosophy 的「Environmental Ethics」条目 J. A. 贝克的书《游隼》 J. A. Baker 的维基百科页面 Annabel Walker 的文章《Riding the Wind》 Eric Luis Uhlmann、David A. Pizarro 和Daniel Diermeier 的文章《A Person-Centered Approach to Moral Judgment》 William J. Brady 等人的论文《Emotion Shapes the Diffusion of Moralized Content in]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo4OTgzMywidCI6MX0.p6wCYEqa-A8vVVp8wKFeeFcsc4k/chizaogengxin/8209942018_431605.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>48:24</itunes:duration>
+<itunes:author>迟早更新</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【纵横四海】EP88 史上最强播客/读书笔记？</title>
 <link>https://www.ximalaya.com/sound/1017298032</link>
 <guid isPermaLink="false">纵横四海::xmly_track_1017298032</guid>
@@ -665,6 +750,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAOhuKbBoUGrATa9-VX.m4a?channel=rss&amp;album_id=67531569&amp;track_id=1017298032&amp;uid=403479618&amp;jt=https://podcast.xmcdn.com/storages/89f0-audiofreehighqps/D5/A6/GKwRIMAOhuKbBoUGrATa9-VX.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3:45:12</itunes:duration>
 <itunes:author>纵横四海</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【牛油果烤面包】#154. 苹果 iPhone Duo 发布会</title>
+<link>https://avocadotoast.typlog.io/episodes/iphone_duo</link>
+<guid isPermaLink="false">牛油果烤面包::https://avocadotoast.typlog.io/episodes/iphone_duo</guid>
+<pubDate>Thu, 17 Sep 2026 02:52:37 +0000</pubDate>
+<description><![CDATA[嘉宾：Shihang 主播：Cat、斯图亚特、Sean 剪辑&时间线：季雨清 时间线 00:00:00 七周年，老朋友再聊苹果 00:05:18 发布会印象与新 CEO 00:07:48 iPhone 算力与硬件升级 00:18:37 相机与照片认证 00:23:05 iPhone 价格变化 00:24:15 AirPods 00:25:58 Apple Watch 00:32:08 折叠屏：设计、体验与耐用性 00:48:26 折叠屏的使用场景与购买意愿 00:57:39 下一个七年，手机会变成什么样 关于「牛油果烤面包」 「牛油果烤面包」播客入选2020苹果最佳播客，获得年度编辑推荐，聊科技发展趋势，聊各行业来龙去脉。我们坐标硅谷，邀请第一线的资深专家分享给大家听！ 欢迎您在每期节目下方给我们留言，和我们的主播互动交流，或是添加微信小助手nygkmb2022，加入微信听友群。如果您对我]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoxMDg4LCJlIjo4OTcxMSwidCI6MX0.wnTVPsS_N-1uxKJ7aC5rdcF1LyQ/avocadotoast/8210387901_063831.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:01:19</itunes:duration>
+<itunes:author>牛油果烤面包</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -679,6 +775,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【迟早更新】Episode 228: 所以，奥德赛</title>
+<link>http://podcast.weareones.com/episodes/228</link>
+<guid isPermaLink="false">迟早更新::http://podcast.weareones.com/episodes/228</guid>
+<pubDate>Mon, 07 Sep 2026 08:35:03 +0000</pubDate>
+<description><![CDATA[所以，所以，所以。 新书《希望是那长着羽毛的小东西》已经上市，请各位多多支持！ Show Notes: 任宁的书《希望是那长着羽毛的小东西》 克里斯托弗·诺兰的电影《奥德赛》 Blow 吹音樂的报道《羅大佑推出新歌〈所以〉回應AI時代》 The Beatles 官方网站的《Because》页面 《游荡集》#89《因为，所以，罗大佑与 AI》 荷马《奥德赛》英文全文（MIT Internet Classics Archive） 荷马《奥德赛》第 24 卷（Perseus Digital Library） Scott Levine 的文章《Constellations and Asterisms: What's the Difference?》 NASA 的视频《The Story Behind Apollo 8's Famous Earthrise Photo》 Nadia Drake 的文]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo4OTU3NCwidCI6MX0.nxN-bzRf8VR1NAnVu7IwQfo3nUo/chizaogengxin/8211241331_711602.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>32:57</itunes:duration>
+<itunes:author>迟早更新</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【UX Coffee 设计咖】100. 四十而已（重访 JJ Ying）</title>
 <link>https://uxcoffee.com/episodes/100</link>
 <guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/100</guid>
@@ -687,6 +794,61 @@
 <enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjg5MzQ1LCJ0IjoxfQ.y_lbGvv0ncm7W1UMYopmZuzEjpo/uxcoffee/8212704645_4031925.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:04:41</itunes:duration>
 <itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【硬影像】EP160：意义的获取、创立和消亡：牧童歌、Minstrel Boy、浪漫主义的起源（上）</title>
+<link>https://hardimage.pro/episodes/160</link>
+<guid isPermaLink="false">硬影像::https://hardimage.pro/episodes/160</guid>
+<pubDate>Thu, 20 Aug 2026 01:21:11 +0000</pubDate>
+<description><![CDATA[内容简介 从牧童歌到 Minstrel Boy，我一直在犹豫说和不说，直到找到内在的联系。 《硬影像》网站：https://hardimage.pro 登场人物 罗登：编剧导演]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoxNDE3LCJlIjo4OTMzNSwidCI6MX0.9zafQGh74Pqpu3ZTNVAoK2mss8g/hardimage/8212811156_774414.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:40:30</itunes:duration>
+<itunes:author>硬影像</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【牛油果烤面包】#153. AI编程</title>
+<link>https://avocadotoast.typlog.io/episodes/aicoding</link>
+<guid isPermaLink="false">牛油果烤面包::https://avocadotoast.typlog.io/episodes/aicoding</guid>
+<pubDate>Wed, 22 Jul 2026 06:58:54 +0000</pubDate>
+<description><![CDATA[在这一期节目中，我们和两位正在做编程智能体开发工作的朋友——捕蛇者说播客的主播laike9m以及听友群的群友Rice一起聊了聊AI编程的历史以及技术核心。 从传统的“古法编程”、复杂的编译系统，到繁琐的测试与代码审核，我们首先回顾了为什么“软件开发从来都不只是敲代码”。随后，节目全面驶入 AI 时代：我们将梳理 AI 编程工具的演进史，重点剖析 Claude Code 与前沿的 Agentic Coding（智能体编程），并畅想 AI 主导的软件项目和全新工作流。 对于硬核技术爱好者，本期节目准备了丰富的内容：我们将深入拆解 MCP（模型上下文协议）、Agent Harness 的工作原理、复杂的上下文与记忆系统，以及多 Agent 协作的前沿实践。同时，我们也会冷静审视企业内部框架的 AI 适配难点、当前 AI 编程的真实能力边界与潜在的安全风险。 嘉宾：laike9m、Rice 主播：]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoxMDg4LCJlIjo4ODkwNCwidCI6MX0.9ArNuQHKKy3AsI7cX_M4dsEDCRE/avocadotoast/8215299665_194246.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2:10:59</itunes:duration>
+<itunes:author>牛油果烤面包</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【牛油果烤面包】#152. 不做 AI 硬件，做 AGI 配件：一枚 AI 戒指背后的工程卓越</title>
+<link>https://avocadotoast.typlog.io/episodes/ai_accessory</link>
+<guid isPermaLink="false">牛油果烤面包::https://avocadotoast.typlog.io/episodes/ai_accessory</guid>
+<pubDate>Tue, 07 Jul 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[不知道你有没有这种感觉：过去这两三年，硅谷每隔几个月就会冒出一个新的"AI 硬件"。每一个出来的时候，海报都很漂亮、Demo 都很炸裂，发布会上 CEO 都会说：「这是后智能手机时代的第一块拼图。」然后呢？然后大部分都安静地躺进了那个我们都熟悉的、湾区人专属的「一时冲动抽屉」里。 我一直在想一个问题：AI 这么强，模型这么猛，为什么这些 AI 硬件产品，普遍做得这么「不耐用」？不是性能上不耐用，是体感上不耐用。买回来的第三天，你就忘了它在哪。带着这个问题，我们这期请到的嘉宾 JY。JY 是 Stanford EE 博士，他现在做的这家公司叫 Vocci，做的是一枚戒指——一枚钛金属的、3 克重的、防水的 AI 戒指。 JY 会跟大家分享他关于产品哲学、商业逻辑和中国制造真正护城河的思考。我觉得这套思考对每一个在硬件赛道、消费电子、或者 AI 应用层的朋友，都会有启发。 嘉宾：JY 主播：C]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoxMDg4LCJlIjo4ODIxNywidCI6MX0.4__IE8ByYQrbfaULTwqA3Ihfhng/avocadotoast/8216642972_673914.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>43:35</itunes:duration>
+<itunes:author>牛油果烤面包</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【硬影像】EP159: 夏多布里昂《阿塔拉》</title>
+<link>https://hardimage.pro/episodes/159</link>
+<guid isPermaLink="false">硬影像::https://hardimage.pro/episodes/159</guid>
+<pubDate>Mon, 06 Jul 2026 22:29:17 +0000</pubDate>
+<description><![CDATA[内容简介 《阿塔拉》代表了夏多布里昂的浪漫主义与宗教保守主义的挣扎。 《硬影像》网站：https://hardimage.pro 登场人物 罗登：编剧导演]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoxNDE3LCJlIjo4ODIyMCwidCI6MX0.1v6G88K8vjkxpGqac-YiqHU3zmA/hardimage/8216623151_401665.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:28:42</itunes:duration>
+<itunes:author>硬影像</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【硬影像】EP158: 生活的本质是解题吗？</title>
+<link>https://hardimage.pro/episodes/158</link>
+<guid isPermaLink="false">硬影像::https://hardimage.pro/episodes/158</guid>
+<pubDate>Mon, 06 Jul 2026 22:24:01 +0000</pubDate>
+<description><![CDATA[內容简介 和罗攀老师聊了聊这个生活类的话题，其实越聊到后面越觉得这个问题的含金量还不少。 《硬影像》网站：https://hardimage.pro 登场人物 罗登：编剧导演 罗攀：摄影指导 ASC]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoxNDE3LCJlIjo4ODIxOSwidCI6MX0.TTiGKlir4FFn6ZLt-pVjeIq0uwU/hardimage/8216623380_325903.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>51:38</itunes:duration>
+<itunes:author>硬影像</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -786,6 +948,28 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【WEB VIEW】47. 特别实测｜从「它」到《Her》，浅析ChatGPT最新语音模式如何假装爱你</title>
+<link>https://webview.tech/2283/</link>
+<guid isPermaLink="false">WEB VIEW::https://webview.tech/?p=2283</guid>
+<pubDate>Thu, 22 Aug 2024 00:04:00 +0000</pubDate>
+<description><![CDATA[拿到ChatGPT最新语音模式的内测资格，让我们比初次接触文字模式还要兴奋。在我们看来，人类交流远非简单的语音转文字那么浅显。文字作为人类最为概括、理性、结构化的沟通方式，ChatGPT处理起来其实并不难。相比之下，语音交流触及了人类沟通最直接、最未经修饰的形式。它不仅包含语言本身，还蕴含更多微妙元素。说话者的语气、音量变化、停顿节奏等非语言因素，都能为交流增添丰富的层次和意义。正是这些细微而复杂的特质，使得语音模式更能体现人与人之间沟通的本质，这也让我们格外期待。本次评测，我们会竭力避开ChatGPT可以「借力文字」而无法体现语音交流本质的方法，来看看它是否可以达到《Her》中斯嘉丽的智能程度。]]></description>
+<enclosure url="https://podcast.webview.tech/47.gpt4o.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:19:35</itunes:duration>
+<itunes:author>WEB VIEW</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【WEB VIEW】46. 灵感重启｜从大模型时代下的「李约瑟难题」说开去</title>
+<link>https://webview.tech/2268/</link>
+<guid isPermaLink="false">WEB VIEW::https://webview.tech/?p=2268</guid>
+<pubDate>Tue, 23 Jul 2024 00:00:00 +0000</pubDate>
+<description><![CDATA[GPT/Claude出来太久了，我们似乎已经习惯了它的存在。然而，作为创作者和大模型技术从业者，我们真的理解了它对我们的影响吗？]]></description>
+<enclosure url="https://podcast.webview.tech/46.llm.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>36:07</itunes:duration>
+<itunes:author>WEB VIEW</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【八分】再见。珍重。再见</title>
 <link>https://shop.vistopia.com.cn/article?article_id=751873</link>
 <guid isPermaLink="false">八分::https://shop.vistopia.com.cn/program/11/e0d6fdb297a75a916b8ed78309ca98681ea98d94</guid>
@@ -852,6 +1036,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【WEB VIEW】45. WWDC22：M2来了，苹果也想开了</title>
+<link>https://webview.tech/2255/</link>
+<guid isPermaLink="false">WEB VIEW::https://webview.tech/?p=2255</guid>
+<pubDate>Wed, 08 Jun 2022 00:02:00 +0000</pubDate>
+<description><![CDATA[在 WWDC22 上，苹果意外地带来了第二代架构芯片M2， 配备 M2 的MacBook Air 自然是会上最大的主角，这是否意味着苹果自研芯片迁移的成功？本期节目带你回顾 WWDC22，重点包括 iOS 16、iPadOS 16、MacOS Ventura及 M2 芯片加持的 MacBook Air及 MacBook Pro，并同时提供选购建议。]]></description>
+<enclosure url="https://podcast.webview.tech/45.wwdc22.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:20:24</itunes:duration>
+<itunes:author>WEB VIEW</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【八分】番外 | 谐星聊天会×梁文道：啥是精致生活的天花板啊？</title>
 <link>https://shop.vistopia.com.cn/article?article_id=509344</link>
 <guid isPermaLink="false">八分::http://cdn5.vistopia.com.cn/201e0fbc-b07b-4804-b709-1e558d654e8c.mp3</guid>
@@ -860,6 +1055,72 @@
 <enclosure url="http://cdn5.vistopia.com.cn/201e0fbc-b07b-4804-b709-1e558d654e8c.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>01:59:03</itunes:duration>
 <itunes:author>八分</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【设计药电】Episode 104: 从windows支持安卓，看下一个互联网形态雏形</title>
+<link>https://shejiyaodian.fireside.fm/104</link>
+<guid isPermaLink="false">设计药电::240a4ce1-f394-4d0d-a436-dca249ce5845</guid>
+<pubDate>Wed, 10 Nov 2021 01:00:00 -0500</pubDate>
+<description><![CDATA[从PC互联网到移动互联网，造就了一个个新的巨头，也为我们生活带来了翻天复地的变化，大家都在挖掘新生态下新的体验，新的流量，新的机会。在这个后移动时代，大家都在猜测下个时代机会在哪. 另一方面 windows支持安卓，5G，大数据+人工智能，鸿蒙，Nvidia omniverse，matter连接协议，meta，ARM构架的M1功耗比全面超越intel，这些一个个看似没有关联的科技新闻，正在越来越清晰的给我们描绘出第三个时代的雏形，我们从游戏研发，发行，产品设计体验的角度来和大家畅想下第三个时代下的可能。 公众号: 设计药电 官网：GDN.design 时间轴： 00：57 为什么聊win11，对我们以后生活有什么影响？ 02：32 win11有哪些基本特色？ 03：49 win11核心功能 与安卓应用共通的介绍 12：15 window上能跑安卓应用特别是游戏后，对游戏研发，发行有哪些改变]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/4bc59802-5764-488e-baaf-f2f3b64eb05e/240a4ce1-f394-4d0d-a436-dca249ce5845.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>40:32</itunes:duration>
+<itunes:author>设计药电</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【设计药电】Episode 103: 需要5个搭档，来和我们一起共事吧！</title>
+<link>https://shejiyaodian.fireside.fm/103</link>
+<guid isPermaLink="false">设计药电::3a39a78d-d038-4b05-929c-72d6875eea81</guid>
+<pubDate>Fri, 30 Jul 2021 10:00:00 -0400</pubDate>
+<description><![CDATA[最近是真有点忙了，我们需要5个搭档，“高级创意指导、高级视觉设计师、项目管理、文案专员、视觉设计师"。 具体要求，听音频呗，如果有兴趣简历就投这个邮箱👉 ejin@tencent.com （邮件标题格式：【简历】+【职位】+【名字】） 期待咱们一起共事！ 时间轴： 02:07 自报家门，是哪个单位要人？要多少人？都有些啥产品捏？ 10:57 高级创意指导，戳这！ 16:46 高级视觉设计师，这！ 19:24 项目管理，是怎样一位holdoor？ 22:40 子公司编制的视觉设计师，可以专精于视觉和技术 23:13 文案专员，点这！ 点击这里查看图文详情]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/4bc59802-5764-488e-baaf-f2f3b64eb05e/3a39a78d-d038-4b05-929c-72d6875eea81.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>26:40</itunes:duration>
+<itunes:author>设计药电</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【设计药电】Episode 102: 内容消费发生了哪些变化？从「文和友」聊起</title>
+<link>https://shejiyaodian.fireside.fm/102</link>
+<guid isPermaLink="false">设计药电::c4da23bf-4df0-4113-a1d2-3dcfea97f332</guid>
+<pubDate>Fri, 07 May 2021 22:00:00 -0400</pubDate>
+<description><![CDATA[在供给过剩的时代，消费发生了哪些变化？在营销的战场上，除了传统的品牌战、价格战，持续升温的内容消费，如何收割年轻人？软内容有哪些硬实力？聚焦近期的爆款案例，一起来偷师一下。 时间轴： 00:53 买买买竟然也会有困境？ 11:28 虽都是美食集合地，但新进网红美食乐园「文和友」区别于「大食代」，它到底做对了啥？ 22:44 横向比较，「话梅」、「文和友」，他们有哪些共同的套路？ 28:21 「躺岛、放青松、私人草坪……」这些有一定内容打动力的产品，如何在产品之上建立意义价值？能成功吗？ 36:08 应援式的消费，如何建立人与人之间的意义连接？ 39:12 如何撬动大众为产品发声？让用户自己聊起来？看看「原神肯德基」「航海王」是如何产生内容组织力的？ 45:23 设计师在内容时代可以做些什么？ 点击这里查看图文详情]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/4bc59802-5764-488e-baaf-f2f3b64eb05e/c4da23bf-4df0-4113-a1d2-3dcfea97f332.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>49:52</itunes:duration>
+<itunes:author>设计药电</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【生产力维基】聊聊项目管理和知识管理</title>
+<link>https://productivity.wiki/2021/01/12/project-management/</link>
+<guid isPermaLink="false">生产力维基::https://productivity.wiki/2021/01/12/project-management/</guid>
+<pubDate>Tue, 12 Jan 2021 09:38:37 +0000</pubDate>
+<description><![CDATA[本期节目由对讲鸡和生产力维基联合制作。 这一期我们已经录制了好久了，我已经忘了我们都聊了啥，但总的来说，肯定是项目管理和知识管理，你就听吧！ const ap = new APlayer({ container: document.getElementById('ckjttj5ul0000ivcv6ml1gr30'), audio: [{ name: '聊聊项目管理和知识管理', url: 'https://podcast.aliavv.com/mbp2021/ncmbg.mp3', cover: 'https://productivity.wiki/img.png' }] }); 意见反馈任何意见都可以发送邮件到 xiqingongzi+wiki@gmail.com 进行反馈]]></description>
+<enclosure url="https://podcast.aliavv.com/mbp2021/ncmbg.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:01:47</itunes:duration>
+<itunes:author>生产力维基</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【生产力维基】[联合制作]新手如何制作一档播客</title>
+<link>https://productivity.wiki/2020/12/19/how-to-build-a-podcast/</link>
+<guid isPermaLink="false">生产力维基::https://productivity.wiki/2020/12/19/how-to-build-a-podcast/</guid>
+<pubDate>Sat, 19 Dec 2020 15:55:00 +0000</pubDate>
+<description><![CDATA[本期节目由对讲鸡和生产力维基联合制作。 这期播客我和对讲鸡的主播大耳一同在大耳家里录制的（也是生产力维基有史以来最长的一期播客），我们都希望播客圈里可以有更多的播客可以出现，因此，我们决定录一期播客，告诉大家我们是怎么录制播客的，分享我们的经验给大家。 这一期也是我们录制设备最为齐全的一期，我们使用了来自罗德、舒尔的四种不同的麦克风，还用了不同的录音设备，你可以进来听听不同的录音设备的效果如何，这可真是一个装备党的盛会！ 这一期我们讨论了以下一些话题： 为什么我们要做播客？ 做播客过程中我们都遇到了哪些问题？ 我们做播客都用到了哪些设备？ 除了 Adobe Audition、Reaper，我们给新手推荐了什么样的软件来做剪辑？ 本期提到的一些设备的链接 RØDECaster Pro: 本期节目就是用它录制的 RØDE PodMic：本期录音用的麦克风 RØDE Procaster Zoom]]></description>
+<enclosure url="https://postimg.aliavv.com/episode/baxh2.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:34:17</itunes:duration>
+<itunes:author>生产力维基</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【生产力维基】"随心飞"给我自由</title>
+<link>https://productivity.wiki/2020/11/15/fly-with-heart/</link>
+<guid isPermaLink="false">生产力维基::https://productivity.wiki/2020/11/15/fly-with-heart/</guid>
+<pubDate>Sun, 15 Nov 2020 18:38:31 +0000</pubDate>
+<description><![CDATA[本期主要分享了我在离职之后，购买「随心飞」产品的心得和体会。 什么是随心飞 我购买的随心飞产品 随心飞适合谁 &amp; 随心飞意外的一些产品 随心飞，真的是“薅航司羊毛”么？ 随心飞的使用心得 const ap = new APlayer({ container: document.getElementById('ckhjh8y2i0000c89y6qyu8okt'), audio: [{ name: '"随心飞"给我自由', url: 'https://podcast.aliavv.com/episode/jgvv9.mp3', cover: 'https://postimg.aliavv.com/episode/359rq.png' }] }); 意见反馈任何意见都可以发送邮件到 xiqingongzi+wiki@gmail.com 进行反馈]]></description>
+<enclosure url="https://podcast.aliavv.com/episode/jgvv9.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>11:54</itunes:duration>
+<itunes:author>生产力维基</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>

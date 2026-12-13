@@ -4,9 +4,9 @@
   "site_url": "https://yuyo9.github.io/podcast-hub/",
   "self_url": "https://yuyo9.github.io/podcast-hub/feed.xml",
   "author": "podcast-hub",
-  "max_items": 135,
+  "max_items": 180,
   "per_show_limit": 3,
-  "max_shows": 45,
+  "max_shows": 60,
   "workers": 8,
   "lists": [
     {
@@ -149,6 +149,81 @@
       "name": "比特新声",
       "feed": "https://bitvoice.banlan.show/feed/audio.xml",
       "author": "比特新声"
+    },
+    {
+      "name": "星箭廣播",
+      "feed": "https://feed.firstory.me/rss/user/cl6dx7tc400dk01xj1qa16dfw",
+      "author": "星箭廣播"
+    },
+    {
+      "name": "牛油果烤面包",
+      "feed": "https://avocadotoast.typlog.io/feed/audio.xml",
+      "author": "牛油果烤面包"
+    },
+    {
+      "name": "文化土豆",
+      "feed": "https://feed.pippa.io/public/shows/5e0b6ece81be870a61107c66",
+      "author": "文化土豆"
+    },
+    {
+      "name": "熊言熊语",
+      "feed": "https://podcast.kaopubear.top/feed/audio.xml",
+      "author": "熊言熊语"
+    },
+    {
+      "name": "无业游民",
+      "feed": "https://theue.me/feed/podcast",
+      "author": "无业游民"
+    },
+    {
+      "name": "生产力维基",
+      "feed": "https://productivity.wiki/feed/podcast",
+      "author": "生产力维基"
+    },
+    {
+      "name": "财新Morning Call",
+      "feed": "https://anchor.fm/s/f4499a2c/podcast/rss",
+      "author": "财新"
+    },
+    {
+      "name": "设计药电",
+      "feed": "https://feeds.fireside.fm/shejiyaodian/rss",
+      "author": "设计药电"
+    },
+    {
+      "name": "硬影像",
+      "feed": "https://hardimage.pro/feed/audio.xml",
+      "author": "硬影像"
+    },
+    {
+      "name": "Full of Mind",
+      "feed": "https://fom.fm/rss",
+      "author": "Full of Mind"
+    },
+    {
+      "name": "路书",
+      "feed": "https://lushu88.com/rss",
+      "author": "路书"
+    },
+    {
+      "name": "迟早更新",
+      "feed": "http://podcast.weareones.com/feed.xml",
+      "author": "迟早更新"
+    },
+    {
+      "name": "WEB VIEW",
+      "feed": "https://webview.tech/category/podcast/feed/",
+      "author": "WEB VIEW"
+    },
+    {
+      "name": "一树闲谈",
+      "feed": "https://www.arbretalk.com/rss",
+      "author": "一树闲谈"
+    },
+    {
+      "name": "津津乐道",
+      "feed": "https://feeds.daopub.com/all.xml",
+      "author": "津津乐道"
     }
   ]
 }

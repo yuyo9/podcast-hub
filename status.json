@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T17:43:06.965124+00:00",
-  "total_items": 81,
-  "ok_sources": 27,
-  "total_sources": 45,
+  "generated_at": "2026-12-13T18:00:25.797800+00:00",
+  "total_items": 105,
+  "ok_sources": 35,
+  "total_sources": 60,
   "shows": [
     {
       "show": "声动早咖啡",
@@ -219,6 +219,126 @@
       "feed": "https://bitvoice.banlan.show/feed/audio.xml",
       "error": "",
       "author": "比特新声"
+    },
+    {
+      "show": "星箭廣播",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.firstory.me/rss/user/cl6dx7tc400dk01xj1qa16dfw",
+      "error": "源地址已失效（404）",
+      "author": "星箭廣播"
+    },
+    {
+      "show": "牛油果烤面包",
+      "ok": true,
+      "count": 3,
+      "feed": "https://avocadotoast.typlog.io/feed/audio.xml",
+      "error": "",
+      "author": "牛油果烤面包"
+    },
+    {
+      "show": "文化土豆",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.pippa.io/public/shows/5e0b6ece81be870a61107c66",
+      "error": "源站响应超时",
+      "author": "文化土豆"
+    },
+    {
+      "show": "熊言熊语",
+      "ok": false,
+      "count": 0,
+      "feed": "https://podcast.kaopubear.top/feed/audio.xml",
+      "error": "抓取失败：URLError",
+      "author": "熊言熊语"
+    },
+    {
+      "show": "无业游民",
+      "ok": false,
+      "count": 0,
+      "feed": "https://theue.me/feed/podcast",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "无业游民"
+    },
+    {
+      "show": "生产力维基",
+      "ok": true,
+      "count": 3,
+      "feed": "https://productivity.wiki/feed/podcast",
+      "error": "",
+      "author": "生产力维基"
+    },
+    {
+      "show": "财新Morning Call",
+      "ok": false,
+      "count": 0,
+      "feed": "https://anchor.fm/s/f4499a2c/podcast/rss",
+      "error": "源站响应超时",
+      "author": "财新"
+    },
+    {
+      "show": "设计药电",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.fireside.fm/shejiyaodian/rss",
+      "error": "",
+      "author": "设计药电"
+    },
+    {
+      "show": "硬影像",
+      "ok": true,
+      "count": 3,
+      "feed": "https://hardimage.pro/feed/audio.xml",
+      "error": "",
+      "author": "硬影像"
+    },
+    {
+      "show": "Full of Mind",
+      "ok": true,
+      "count": 3,
+      "feed": "https://fom.fm/rss",
+      "error": "",
+      "author": "Full of Mind"
+    },
+    {
+      "show": "路书",
+      "ok": false,
+      "count": 0,
+      "feed": "https://lushu88.com/rss",
+      "error": "抓取失败：HTTPError",
+      "author": "路书"
+    },
+    {
+      "show": "迟早更新",
+      "ok": true,
+      "count": 3,
+      "feed": "http://podcast.weareones.com/feed.xml",
+      "error": "",
+      "author": "迟早更新"
+    },
+    {
+      "show": "WEB VIEW",
+      "ok": true,
+      "count": 3,
+      "feed": "https://webview.tech/category/podcast/feed/",
+      "error": "",
+      "author": "WEB VIEW"
+    },
+    {
+      "show": "一树闲谈",
+      "ok": false,
+      "count": 0,
+      "feed": "https://www.arbretalk.com/rss",
+      "error": "抓取失败：URLError",
+      "author": "一树闲谈"
+    },
+    {
+      "show": "津津乐道",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.daopub.com/all.xml",
+      "error": "",
+      "author": "津津乐道"
     },
     {
       "show": "知行小酒馆",
