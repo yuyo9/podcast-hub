@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>播客总订阅 · 运行状态</title>
+<style>
+  :root{
+    --bg:#120e18; --panel:#1b1523; --line:rgba(255,255,255,.09);
+    --text:#f2eef7; --muted:rgba(255,255,255,.55); --ok:#4ade80; --bad:#f87171; --accent:#a45cf5;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+    background:radial-gradient(80% 60% at 50% -10%, #2a1a38 0%, var(--bg) 60%);
+    color:var(--text); min-height:100vh; padding:48px 20px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  .eyebrow{font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+  h1{font-size:30px;font-weight:800;letter-spacing:-.8px;margin:10px 0 8px}
+  .sub{color:var(--muted);font-size:14px;line-height:1.6}
+  .feed-box{
+    margin-top:24px;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  }
+  .feed-box code{
+    flex:1;min-width:220px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12.5px;color:#d8c8ff;word-break:break-all;line-height:1.5;
+  }
+  button{
+    background:rgba(164,92,245,.16);color:#d9b8ff;border:1px solid rgba(164,92,245,.45);
+    padding:9px 16px;border-radius:9px;font-size:13px;cursor:pointer;transition:.2s;
+  }
+  button:hover{background:rgba(164,92,245,.28)}
+  .stats{display:flex;gap:26px;margin:28px 0 10px;flex-wrap:wrap}
+  .stat b{display:block;font-size:26px;font-weight:800;letter-spacing:-.5px}
+  .stat span{font-size:12px;color:var(--muted)}
+  h2{font-size:14px;font-weight:700;margin:34px 0 12px;color:rgba(255,255,255,.8)}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:500;font-size:11.5px;letter-spacing:.5px}
+  .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:middle}
+  .ok{background:var(--ok);box-shadow:0 0 8px rgba(74,222,128,.6)}
+  .bad{background:var(--bad);box-shadow:0 0 8px rgba(248,113,113,.5)}
+  .err{color:rgba(248,113,113,.8);font-size:11.5px;line-height:1.5}
+  .item{padding:12px 0;border-bottom:1px solid var(--line)}
+  .item .t{font-size:13.5px;line-height:1.55}
+  .item .m{font-size:11.5px;color:var(--muted);margin-top:5px}
+  .tag{display:inline-block;font-size:10.5px;padding:2px 7px;border-radius:5px;background:rgba(164,92,245,.15);color:#c9a6ff;margin-right:7px;vertical-align:1px}
+  .empty{color:var(--muted);font-size:13px;padding:16px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">podcast-hub · top chart</div>
+  <h1>中文播客总榜</h1>
+  <p class="sub">抓取公开榜单，把每档节目的最新单集合并成一个 RSS，定时自动重建。把下面的地址整条粘进任意播客客户端即可订阅。</p>
+
+  <div class="feed-box">
+    <code id="feedUrl">feed.xml</code>
+    <button id="copy">复制订阅地址</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b id="n1">—</b><span>合并条目</span></div>
+    <div class="stat"><b id="n2">—</b><span>成功源 / 总数</span></div>
+    <div class="stat"><b id="n3">—</b><span>最近构建</span></div>
+  </div>
+
+  <h2>源状态</h2>
+  <table>
+    <thead><tr><th style="width:34%">节目</th><th style="width:16%">状态</th><th>源地址</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="3" class="empty">加载中…</td></tr></tbody>
+  </table>
+
+  <h2>最新条目</h2>
+  <div id="items"><div class="empty">加载中…</div></div>
+</div>
+
+<script>
+  // 带上访问凭据（sharecode 之类），否则复制出去的地址打不开
+  const url = new URL('feed.xml' + location.search, location.href).href;
+  document.getElementById('feedUrl').textContent = url;
+
+  document.getElementById('copy').onclick = async () => {
+    try { await navigator.clipboard.writeText(url); } catch (e) {}
+    const b = document.getElementById('copy');
+    b.textContent = '已复制'; setTimeout(() => b.textContent = '复制订阅地址', 1500);
+  };
+
+  fetch('status.json').then(r => r.json()).then(s => {
+    const ok = s.shows.filter(x => x.ok).length;
+    document.getElementById('n1').textContent = s.total_items;
+    document.getElementById('n2').textContent = ok + ' / ' + s.shows.length;
+    const g = s.generated_at ? new Date(s.generated_at) : null;
+    document.getElementById('n3').textContent = g
+      ? g.toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
+      : '—';
+    document.getElementById('rows').innerHTML = s.shows.map(x => `
+      <tr>
+        <td>${x.show}</td>
+        <td><span class="dot ${x.ok ? 'ok' : 'bad'}"></span>${x.ok ? '正常 ' + x.count + ' 条' : '失败'}</td>
+        <td>
+          <div style="font-size:11.5px;color:rgba(255,255,255,.5);word-break:break-all">${x.feed || '—'}</div>
+          ${x.error ? `<div class="err">${x.error}</div>` : ''}
+        </td>
+      </tr>`).join('');
+  }).catch(() => {
+    document.getElementById('rows').innerHTML = '<tr><td colspan="3" class="empty">status.json 还没生成，先跑一次 build_feed.py</td></tr>';
+  });
+
+  fetch('feed.xml').then(r => r.text()).then(txt => {
+    const doc = new DOMParser().parseFromString(txt, 'application/xml');
+    const items = [...doc.querySelectorAll('item')].slice(0, 12);
+    if (!items.length) { document.getElementById('items').innerHTML = '<div class="empty">feed 里还没有条目</div>'; return; }
+    document.getElementById('items').innerHTML = items.map(it => {
+      const title = it.querySelector('title')?.textContent || '';
+      const m = title.match(/^【(.+?)】(.*)$/);
+      const show = m ? m[1] : '';
+      const name = m ? m[2] : title;
+      const date = it.querySelector('pubDate')?.textContent || '';
+      return `<div class="item">
+        <div class="t">${show ? `<span class="tag">${show}</span>` : ''}${name}</div>
+        <div class="m">${date}</div>
+      </div>`;
+    }).join('');
+  }).catch(() => {
+    document.getElementById('items').innerHTML = '<div class="empty">feed.xml 还没生成</div>';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "title": "中文播客总榜 · 总订阅",
+  "description": "抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。",
+  "site_url": "https://example.github.io/podcast-hub/",
+  "self_url": "https://example.github.io/podcast-hub/feed.xml",
+  "author": "podcast-hub",
+  "max_items": 80,
+  "per_show_limit": 3,
+  "max_shows": 26,
+  "workers": 8,
+  "lists": [
+    {
+      "label": "中文播客总榜",
+      "limit": 30
+    }
+  ],
+  "shows": [
+    {
+      "name": "声动早咖啡",
+      "feed": "https://www.ximalaya.com/album/51076156.xml",
+      "author": "声动活泼"
+    },
+    {
+      "name": "凹凸电波",
+      "feed": "https://www.ximalaya.com/album/19206382.xml",
+      "author": "凹凸电波"
+    },
+    {
+      "name": "岩中花述",
+      "feed": "https://feed.xyzfm.space/hwen8wf69c6g",
+      "author": "GIADA"
+    },
+    {
+      "name": "搞钱女孩",
+      "feed": "https://www.ximalaya.com/album/74797134.xml",
+      "author": "搞钱女孩小辉"
+    },
+    {
+      "name": "西西弗高速",
+      "feed": "https://feed.xyzfm.space/76evp7fxkeu8",
+      "author": "西西弗高速"
+    },
+    {
+      "name": "忽左忽右",
+      "feed": "https://feed.xyzfm.space/cv4bkgpuglwp",
+      "author": "JustPod",
+      "fallback_feeds": [
+        "https://www.ximalaya.com/album/12817863.xml"
+      ]
+    },
+    {
+      "name": "声东击西",
+      "feed": "https://feeds.fireside.fm/shengdongjixi/rss",
+      "author": "声动活泼"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "generated_at": "2026-12-13T15:42:39.735301+00:00",
+  "total_items": 42,
+  "ok_sources": 14,
+  "total_sources": 26,
+  "shows": [
+    {
+      "show": "声动早咖啡",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/51076156.xml",
+      "error": "",
+      "author": "声动活泼"
+    },
+    {
+      "show": "凹凸电波",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/19206382.xml",
+      "error": "",
+      "author": "凹凸电波"
+    },
+    {
+      "show": "岩中花述",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/hwen8wf69c6g",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "GIADA"
+    },
+    {
+      "show": "搞钱女孩",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/74797134.xml",
+      "error": "",
+      "author": "搞钱女孩小辉"
+    },
+    {
+      "show": "西西弗高速",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/76evp7fxkeu8",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "西西弗高速"
+    },
+    {
+      "show": "忽左忽右",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/12817863.xml",
+      "error": "",
+      "author": "JustPod"
+    },
+    {
+      "show": "声东击西",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.fireside.fm/shengdongjixi/rss",
+      "error": "",
+      "author": "声动活泼"
+    },
+    {
+      "show": "知行小酒馆",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/j8yp8gxkmgqr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "有知有行"
+    },
+    {
+      "show": "霓达播客",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/xlgejk3wbj8q",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "霓达播台NidaMedia"
+    },
+    {
+      "show": "天真不天真",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/mcklbwxjdvfu",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "杨天真本真"
+    },
+    {
+      "show": "三个火呛手",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "思宇_XgEd"
+    },
+    {
+      "show": "肥话连篇",
+      "ok": true,
+      "count": 3,
+      "feed": "http://www.ximalaya.com/album/56109512.xml",
+      "error": "",
+      "author": "肥杰"
+    },
+    {
+      "show": "不开玩笑 Jokes Aside",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
+      "error": "",
+      "author": "不开玩笑JokesAside"
+    },
+    {
+      "show": "半拿铁 | 商业沉浮录",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/caffebreve.xml",
+      "error": "",
+      "author": "潇磊&刘飞"
+    },
+    {
+      "show": "自我进化论",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/artr8kfmlmxh",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "颜晓静Athena"
+    },
+    {
+      "show": "霓达故事",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "霓达播客NidaMedia"
+    },
+    {
+      "show": "All Ears English Podcast",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.megaphone.fm/allearsenglish",
+      "error": "",
+      "author": "Lindsay McMahon and Michelle Kaplan"
+    },
+    {
+      "show": "谭立人",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "谭立人"
+    },
+    {
+      "show": "纵横四海",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/67531569.xml",
+      "error": "",
+      "author": "携隐Melody"
+    },
+    {
+      "show": "黑猫侦探社",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.heymeowfm.com/heymeow.xml",
+      "error": "",
+      "author": "黑猫侦探社"
+    },
+    {
+      "show": "不吱声",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/kqvyjmed9pj9",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "不吱声的三多"
+    },
+    {
+      "show": "文化有限",
+      "ok": true,
+      "count": 3,
+      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "error": "",
+      "author": "文化有限"
+    },
+    {
+      "show": "姜思达",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/tdjvf7vfnbqq",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "姜思达"
+    },
+    {
+      "show": "来都来了 | 听了再走",
+      "ok": true,
+      "count": 3,
+      "feed": "http://www.ximalaya.com/album/31677988.xml",
+      "error": "",
+      "author": "来都来了_"
+    },
+    {
+      "show": "独树不成林",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/y9qnpfdrctnx",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "鬼鬼祟祟的树"
+    },
+    {
+      "show": "TSP怪奇档案",
+      "ok": true,
+      "count": 3,
+      "feed": "http://www.ximalaya.com/album/19206387.xml",
+      "error": "",
+      "author": "TSP怪奇档案"
+    }
+  ]
+}
