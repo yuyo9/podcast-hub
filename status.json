@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T18:00:25.797800+00:00",
-  "total_items": 105,
-  "ok_sources": 35,
+  "generated_at": "2026-12-14T08:30:16.339314+00:00",
+  "total_items": 114,
+  "ok_sources": 38,
   "total_sources": 60,
   "shows": [
     {
@@ -49,7 +49,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://justpodmedia.com/rss/left-right.xml",
-      "error": "抓取失败：HTTPError",
+      "error": "抓取失败：URLError",
       "author": "JustPod"
     },
     {
@@ -153,7 +153,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://talkcdn.swift.gg/static/rss.xml",
-      "error": "抓取失败：HTTPError",
+      "error": "抓取失败：URLError",
       "author": "SwiftGG"
     },
     {
@@ -169,7 +169,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://anyway.fm/rss.xml",
-      "error": "抓取失败：HTTPError",
+      "error": "抓取失败：RemoteDisconnected",
       "author": "Anyway.FM"
     },
     {
@@ -238,10 +238,10 @@
     },
     {
       "show": "文化土豆",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 3,
       "feed": "https://feed.pippa.io/public/shows/5e0b6ece81be870a61107c66",
-      "error": "源站响应超时",
+      "error": "",
       "author": "文化土豆"
     },
     {
@@ -270,10 +270,10 @@
     },
     {
       "show": "财新Morning Call",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 3,
       "feed": "https://anchor.fm/s/f4499a2c/podcast/rss",
-      "error": "源站响应超时",
+      "error": "",
       "author": "财新"
     },
     {
@@ -305,7 +305,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://lushu88.com/rss",
-      "error": "抓取失败：HTTPError",
+      "error": "抓取失败：URLError",
       "author": "路书"
     },
     {
@@ -349,14 +349,6 @@
       "author": "有知有行"
     },
     {
-      "show": "霓达播客",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/xlgejk3wbj8q",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "霓达播台NidaMedia"
-    },
-    {
       "show": "天真不天真",
       "ok": false,
       "count": 0,
@@ -365,12 +357,12 @@
       "author": "杨天真本真"
     },
     {
-      "show": "三个火呛手",
+      "show": "霓达播客",
       "ok": false,
       "count": 0,
-      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
+      "feed": "https://feed.xyzfm.space/xlgejk3wbj8q",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "思宇_XgEd"
+      "author": "霓达播台NidaMedia"
     },
     {
       "show": "肥话连篇",
@@ -381,36 +373,12 @@
       "author": "肥杰"
     },
     {
-      "show": "不开玩笑 Jokes Aside",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
-      "error": "",
-      "author": "不开玩笑JokesAside"
-    },
-    {
-      "show": "半拿铁 | 商业沉浮录",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/caffebreve.xml",
-      "error": "",
-      "author": "潇磊&刘飞"
-    },
-    {
-      "show": "自我进化论",
+      "show": "三个火呛手",
       "ok": false,
       "count": 0,
-      "feed": "https://feed.xyzfm.space/artr8kfmlmxh",
+      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "颜晓静Athena"
-    },
-    {
-      "show": "霓达故事",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "霓达播客NidaMedia"
+      "author": "思宇_XgEd"
     },
     {
       "show": "All Ears English Podcast",
@@ -421,12 +389,60 @@
       "author": "Lindsay McMahon and Michelle Kaplan"
     },
     {
+      "show": "资讯早7点",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "error": "",
+      "author": "王子zzz"
+    },
+    {
+      "show": "自我进化论",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/artr8kfmlmxh",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "颜晓静Athena"
+    },
+    {
+      "show": "半拿铁 | 商业沉浮录",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/caffebreve.xml",
+      "error": "",
+      "author": "潇磊&刘飞"
+    },
+    {
+      "show": "不开玩笑 Jokes Aside",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
+      "error": "",
+      "author": "不开玩笑JokesAside"
+    },
+    {
       "show": "谭立人",
       "ok": false,
       "count": 0,
       "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "谭立人"
+    },
+    {
+      "show": "霓达故事",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "霓达播客NidaMedia"
+    },
+    {
+      "show": "无聊斋",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/njwyhpcjqn9t",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "教主_单口喜剧"
     },
     {
       "show": "纵横四海",
@@ -437,30 +453,6 @@
       "author": "携隐Melody"
     },
     {
-      "show": "黑猫侦探社",
-      "ok": true,
-      "count": 3,
-      "feed": "https://feeds.heymeowfm.com/heymeow.xml",
-      "error": "",
-      "author": "黑猫侦探社"
-    },
-    {
-      "show": "不吱声",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/kqvyjmed9pj9",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "不吱声的三多"
-    },
-    {
-      "show": "文化有限",
-      "ok": true,
-      "count": 3,
-      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
-      "error": "",
-      "author": "文化有限"
-    },
-    {
       "show": "来都来了 | 听了再走",
       "ok": true,
       "count": 3,
@@ -469,20 +461,28 @@
       "author": "来都来了_"
     },
     {
-      "show": "姜思达",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/tdjvf7vfnbqq",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "姜思达"
-    },
-    {
-      "show": "TSP怪奇档案",
+      "show": "Round Table China",
       "ok": true,
       "count": 3,
-      "feed": "http://www.ximalaya.com/album/19206387.xml",
+      "feed": "https://aezfm.meldingcloud.com/rss/program/11",
       "error": "",
-      "author": "TSP怪奇档案"
+      "author": "China Plus"
+    },
+    {
+      "show": "黑猫侦探社",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.heymeowfm.com/heymeow.xml",
+      "error": "",
+      "author": "黑猫侦探社"
+    },
+    {
+      "show": "文化有限",
+      "ok": true,
+      "count": 3,
+      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "error": "",
+      "author": "文化有限"
     }
   ]
 }
