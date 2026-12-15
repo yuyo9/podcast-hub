@@ -6,13 +6,120 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 08:30:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 10:34:33 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、肥话连篇、声动早咖啡、资讯早7点、来都来了 | 听了再走、不开玩笑 Jokes Aside、Round Table China、故事FM、黑猫侦探社、搞钱女孩、半拿铁 | 商业沉浮录、Steve说</itunes:summary>
+<itunes:summary>聚合节目：Round Table China、All Ears English Podcast、字谈字畅、资讯早7点、声动早咖啡、文化有限、疯投圈、凹凸电波、肥话连篇、不开玩笑 Jokes Aside、故事FM、搞钱女孩</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【Round Table China】Chinese games shine at TGA 2026</title>
+<guid isPermaLink="false">Round Table China::1_2766685</guid>
+<pubDate>Tue, 15 Dec 2026 08:02:00 +0000</pubDate>
+<description><![CDATA[Two Chinese games just walked off with top honors at the industry's biggest awards night. Their wins say plenty about how they broke through in a crowded global market, and even more about where China's gaming industry is headed next. / Beijing's winter battle against the fall webworm: Why are authorities hunting for pupae (19:54)? On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321788494.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1712</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】Can a new football plan change the game?</title>
+<guid isPermaLink="false">Round Table China::1_2766682</guid>
+<pubDate>Tue, 15 Dec 2026 08:01:00 +0000</pubDate>
+<description><![CDATA[China's football bosses have unveiled a sweeping new roadmap for building talent from the ground up. Seven stages stretch from a kid's first kick to the senior national squad. The focus this time is on long-term player growth over quick wins, with reforms targeting youth training, coaching, and competition. On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321699402.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1455</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【All Ears English Podcast】AEE 2739: Is Being an Influencer a Real Job?</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::ab860f62-e957-11f1-a865-b74ce6f71ca8</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE4556252393.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1375</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【字谈字畅】#297：「阿文还是真爱」</title>
+<link>https://www.thetype.com/typechat/ep-297/</link>
+<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat297.mp3</guid>
+<pubDate>Tue, 15 Dec 2026 03:26:08 +0000</pubDate>
+<description><![CDATA[ATypI 2026 Sharjah 系列访谈第二期，我们有幸请到胡阿提·吾兰、辛国程两位字体设计师，与我们分享各自的研究领域、演讲内容以及参会体验。 参考链接 “Modified Arabic scripts used in Xinjiang, China” ，胡阿提·吾兰在 ATypI 2026 Sharja 的演讲 维吾尔语 哈萨克语 柯尔克孜语 察合台语 （جغتای / Čaġatāy），已消亡的突厥语系语言，其书面语是现代维吾尔语、乌孜别克语等的前身 Abjad （辅音音素文字） 阿文排版中的拖长符号 Kashida 源自波斯语「拖长」（ کَشِیدَه / kašīda），其 Unicode 码位 U+0640 的字符名称 ARABIC TATWEEL 使用的是阿拉伯语的「拖长」（تَطْوِيل / taṭwīl） 艾哈迈德·拜图尔西努里（احمەت بايتۇرسىنۇ]]></description>
+<enclosure url="https://static.thetype.cloud/typechat/typechat297.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:54:26</itunes:duration>
+<itunes:author>字谈字畅</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【资讯早7点】1215 手机少卖超4000万部、Token价格一年下降了84%、《GTA6》遭多平台禁播</title>
+<link>https://www.ximalaya.com/sound/1041270263</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1041270263</guid>
+<pubDate>Tue, 15 Dec 2026 01:29:09 +0000</pubDate>
+<description><![CDATA[今天是2026年12月15日 星期二。 00:15 银行理财大面积回撤。（21世纪经济报道） 01:15 充电宝标准升级不应让消费者反复买单。（央视网） 02:53 前11月国内手机比去年少卖超4000万部。（每日经济新闻） 03:54 智驾事故首次引入独立保险赔付，不依靠车企兜底承诺。（第一财经 ） 05:20 Token价格一年下降了84%。（第一财经） 06:20 我国劳动人口平均受教育年限上升至11.19年。（新京报） 07:08 微信：方言可以转文字了。（财联社） 各地资讯： 07:32 甘肃会宁地震已致62人遇难。 08:14 珠海到深圳⼤巴16.8元。（第一财经） � 09:05 索马里航空公司恢复航班运营。（央视新闻） � 09:37 《GTA6》遭多平台禁播。（南方都市报） 10:54 刘震云：网上关于我的视频99.9%是假的。（每日经济新闻） �‍� 抱东西爱用右手，抱]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO9lsMAIbJhAUNf8lS.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041270263&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/bafc-audiofreehighqps/B4/4A/GKwRIJEO9lsMAIbJhAUNf8lS.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>18:11</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】山姆烘焙供应商开店，国内谷子市场持续降温</title>
+<link>https://www.ximalaya.com/sound/1041100328</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1041100328</guid>
+<pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[立高食品很难靠一家店做大零售生意，当下开店的价值可能更多是展示产品和研发能力，吸引新的企业客户。 国内 55 个连锁谷店品牌的门店数量，已经比去年 1 月减少了四成以上。 此外，你会听到更多与日常生活息息相关的商业科技动态： 比亚迪微型电动车日本销售遇阻 阿里新模型引发二选一争议 乐高家族收购乐高乐园运营商 还有蜜雪冰城、华为、勃肯和奈飞的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者发送邮件至 business@shengfm.cn联系我们； ]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEO9Zv1AFFPTgUNOLR8.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041100328&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c0f0-audiofreehighqps/98/28/GKwRIUEO9Zv1AFFPTgUNOLR8.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>10:58</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【文化有限】Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？</title>
+<link>https://www.ximalaya.com/sound/1040844047</link>
+<guid isPermaLink="false">文化有限::854c1831-089c-46f8-931d-43a7b49f18e3</guid>
+<pubDate>Tue, 15 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[本期节目我们读《乡土中国》，作者费孝通。 《乡土中国》 初版于1948年， 是 作者费孝通在 20世纪40年代讲授中国农村社会课程的讲义 和为中文期刊 《时代评论》 撰写的系列文章的汇编。 由 14篇文章组成，涉及乡土中国社会人文环境、社会结构、权力分配、道德体系、礼法制度、血缘地缘 等各方面， 基于田野调查的丰富积累，用通俗自然的语言，深入浅出地对中国传统社会结构进行思考和分析， 旨在 构建一个概念框架 ，用以描绘和清晰阐述中国社会 的独特特征， 同时对比中国社会与西方社会 。翻译成英文后在海外也广受欢迎， 成为研究 和了解中国社会的途径之一。 费孝通（1910—2005）， 近代中国社会学家 、人类学家 、民族学家 与社会活动家，被认为是中国社会学 和人类学 的奠基人之一 。 1980年获国际应用人类学会马林诺夫斯基荣誉奖，1981年获英国皇家人类学会赫胥黎奖章，1988年获不列颠百科]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_IYQnI5v6YNF2EdqS.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>6962</itunes:duration>
+<itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【疯投圈】154 ✪ 城市商业新机遇</title>
+<link>https://crazy.capital/154</link>
+<guid isPermaLink="false">疯投圈::https://crazy.capital/154</guid>
+<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
+<description><![CDATA[最近的节目里我们不断讨论一个重要话题：线上流量越来越贵，但线下商业还藏着不少尚未被发现的机会。 传统大卖场普遍承压，沃尔玛靠什么重新支棱起来？ 同属沃尔玛集团，沃集鲜与山姆如何拉开差异，满足不同人群的需求？两者的关系是合作还是竞争？ 比山姆晚了23年才进入中国大陆市场的美国开市客（Costco），凭什么只靠七家店就能做出百亿生意？ 线下商业的其中一个关键点是地域差异。本期节目也展开讨论几个一线城市的商业形态差异。 TOD到底是什么意思？香港地铁为何能靠它成为全球少有的盈利地铁公司？ 广州的高端商业为何长期集中在天河区？白鹅潭万象城开业凭什么引来汹涌人潮？ 北京的商业迭代速度为何较慢？世纪金源这样的老商场靠什么持续赚钱？ 韩国的顶级线下商场又有什么值得国内借鉴的地方？ 这期节目，我们一起探索线下商业的有趣之处。 疯投圈韩国考察 疯投圈第二期韩国考察计划于2027年春季进行，感兴趣的朋友请微信]]></description>
+<enclosure url="https://rio.xyzcdn.net/crazycapital/ep154.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>4821</itunes:duration>
+<itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【凹凸电波】P人旅行8字口诀：顺利出门，活着回家！</title>
+<link>https://www.ximalaya.com/sound/1041055974</link>
+<guid isPermaLink="false">凹凸电波::xmly_track_1041055974</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 / 刘总 / 芭比 嘉宾：貘貘 又来美美聊聊旅行了 之前咱们聊过“旅行十宗罪” 今天咱们换个画风！ 看看P人旅行到底能有多荒诞！！ 本期阵容堪称大型“J人受难记” 全场只有劳劳组一个纯血J人孤军奋战 对面坐着黄瓜、芭比和貘貘三位 P值高达90%的重量级选手 外加一个自称半P半J、试图端水的KO 按理说出门玩图个随遇而安 可这帮人的操作实在离谱到让人瞳孔地震！ 做足攻略准备爬黄山，结果临了连山门连都进不去？ 奔赴皇家占星师算好的吉日“彩虹游行”却淋成落汤鸡！ 凌晨买张单程票就敢孤身闯香港，甚至连酒店都没定？ J人听了想连夜逃跑 P人听了直呼内行！ BGM： Cafe’ Alpha(Main Theme) - Choro Club]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO9WwkAccxWAUNHNio.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1041055974&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/7906-audiofreehighqps/2B/EE/GKwRIJEO9WwkAccxWAUNHNio.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:01:25</itunes:duration>
+<itunes:author>凹凸电波</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】New rules for China's delivery riders</title>
+<guid isPermaLink="false">Round Table China::1_2766673</guid>
+<pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+<description><![CDATA[Your dinner arrives in thirty minutes, but at what cost to the person on the bike? China's delivery giants are scrapping penalties and redrawing the rules, yet not everyone is cheering. Behind the hidden math of your takeout are the riders caught in the middle. On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097233997299.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1228</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2738: Should You Say Speak or Speak Out?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -58,17 +165,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【来都来了 | 听了再走】No. 315 - 不必被迫孤独，我们值得更深度的关系与深层的满足</title>
-<link>https://www.ximalaya.com/sound/1040576288</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1040576288</guid>
-<pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[我们花很多时间练习社会化、效率，而处理关系、表达脆弱，似乎变成了我们越来越回避的事情。 最近纽约的朋友发信息说，“我觉得整个系统、工作都在不停地压榨我”。于是我问她：“那你什么时候会觉得，自己有被照顾到？”几乎同一时间，另一位身处管理层的朋友也说，虽然她抵达了理想位置，但却仍然时常感到沮丧。 这令我不禁开始思考：如果短期无法解决系统性困境，我们要如何照顾自己，才能让自己感觉更好一些？ 那些工作里咽下的话，关系里回避的事，深夜里还留存的情绪，要怎么样才能流走？ 本期节目我们借助斯坦福商学院最受欢迎的课程touchy feely以及《深度关系：建立信任到彼此成就》一书来聊聊日常生活中，我们如何才能把职场、家庭、朋友等关系处理得舒适、自然，更重要地，把自己内心深处的需求照顾好，让自己感觉到被支持、被理解，以及，被爱。 04:20 年末了，朋友们不约而同地开始表达孤独 08:34 黄仁勋：未来的聪]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO8uquAa6i-gUMHSAu.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1040576288&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/72f3-audiofreehighqps/C3/BE/GKwRIDoO8uquAa6i-gUMHSAu.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>58:06</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【All Ears English Podcast】AEE: Don't Have Common Interests? How to Save the Connection!</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
 <guid isPermaLink="false">All Ears English Podcast::0290f420-e2e6-11f1-80d9-77e7fbd3d62a</guid>
@@ -88,26 +184,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_IYX7A0tAYaqTMS28.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>5458</itunes:duration>
 <itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】When knitting goes high-tech</title>
-<guid isPermaLink="false">Round Table China::1_2766658</guid>
-<pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[In China, the humble sweater has gone high-tech. Traditional knitting hubs are transforming into sophisticated industrial clusters, powered by AI design, computer-controlled machines, and digital trade platforms. So how is this old industry reinventing itself, and what does it tell us about the future of manufacturing? On the show: Steve, Fei Fei & Yushun]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1196957181658.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1914</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Hotels bet big on experiences</title>
-<guid isPermaLink="false">Round Table China::1_2766661</guid>
-<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Booking a room may soon be the least interesting thing a hotel can offer. In China, hotels are luring younger customers with concert tickets, gaming experiences, and breakfast deals for locals, no overnight stay required. As consumer habits shift and competition heats up, the industry is rethinking what it's really selling. / How are China's squeeze toys going global (24:42)? On the show: Steve, F]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096957447176.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>2247</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -143,37 +219,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【Round Table China】Donghai has the world at its fingertips</title>
-<guid isPermaLink="false">Round Table China::1_2766632</guid>
-<pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
-<description><![CDATA[A whim purchase, a bit of self-expression, and suddenly you're wearing tiny hand-painted art. That habit has grown into a multibillion-yuan industry in one Chinese county. Donghai, once known for crystal, now has tens of thousands of people painting porcelain and silk motifs onto press-on nails, shipped to more than 30 countries. How did a casual beauty trend become a global business, and why did ]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096975767446.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1908</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【All Ears English Podcast】AEE 2737: Making Friends in English Part 2: How to Move From Small Talk to Friendship</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::e7360a58-e2e5-11f1-bea6-5f3183e24c04</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE4650942868.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1276</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【黑猫侦探社】华人的命也是命！梁杰财案背后的美国残酷真相（S4E28加更）</title>
-<guid isPermaLink="false">黑猫侦探社::3bae99a1-f5ad-4571-a2c2-01fdb2e2d45d</guid>
-<pubDate>Thu, 10 Dec 2026 13:33:02 +0800</pubDate>
-<description><![CDATA[这一集是临时的突然加更，新闻素材截止时间为写稿当日，也就是12月9日。 这个令人心梗的案件本身我们今天不赘述，按照黑猫的惯例，我们来看—— /在美国的华人，作为少数族裔，他们究竟过着什么样的生活？各个阶层的他们都有着怎样的困局？ /美国历史中长久以来对华人的歧视从何而来，而为什么主流社会经常既看不上华人，却又还不断夸华人呢？ /论嚷嚷没黑人声量大，论主流无法跟白人对抗，美国亚裔及华人陷入了一个怪圈：他们既被看到又不被看到。被需要的时候他们算作是白人一类，不被需要的时候变成了隐身的中间夹层。 这一切，都是一笔美国主流社会的利益得失经济账。follow the money，一眼就能看清楚。 美国主流社会的这些人，是不会主动改变的。 这冰山的一角，在那天晚上的纽约地铁站台上，露出了它极其丑陋的一面。 而水面之下，暗流已经涌动了百年。 文稿：咪仔 主播：咪仔 拍摄录制：咪仔 剪辑&后期制作：咪仔 ]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_LssV52RTYyZMma4J.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>2768</itunes:duration>
-<itunes:author>黑猫侦探社</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【搞钱女孩】不靠玄学也能显显显化！如何养成敢想、敢说、敢做的大佬特质？</title>
 <link>https://www.ximalaya.com/sound/1039808813</link>
 <guid isPermaLink="false">搞钱女孩::xmly_track_1039808813</guid>
@@ -182,28 +227,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO7168Ad6XFwUKWvVz.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1039808813&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/2f48-audiofreehighqps/D2/AC/GKwRIDoO7168Ad6XFwUKWvVz.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:04:34</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】Lululemon 砍掉鞋类业务，新茶饮年末密集进行促销</title>
-<link>https://www.ximalaya.com/sound/1039736346</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1039736346</guid>
-<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[Lululemon 将在明年上半年停止销售所有鞋类产品，对相关部门进行裁员。 古茗、茶百道和蜜雪冰城等多家新茶饮品牌，都在 12 月陆续推出买一送一等促销活动。 此外，你会听到更多与日常生活息息相关的商业科技动态： 字节跳动大幅度调整组织架构 电影公司 A24 完成新一轮融资 DeepSeek 再次进行人形机器人投资 还有蓝色起源、三星电子、资生堂和梦龙的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者发送邮件至 business@shengfm.]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIO7xLnAFTvWgUKL8oG.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1039736346&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/d4e7-audiofreehighqps/EF/85/GKwRIaIO7xLnAFTvWgUKL8oG.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>11:27</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【资讯早7点】1210 小米集齐多位特斯拉高管、“苹果糖”突然爆火、《流浪地球3》大年初一上映</title>
-<link>https://www.ximalaya.com/sound/1039760260</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1039760260</guid>
-<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月10日 星期四。 00:15 超2.5亿人住城里却没落户。（财经杂志） 01:42 中国内地亿万富豪增至562位。（中新经纬） 03:18 小米汽车已集齐多位特斯拉高管。（每日经济新闻） 05:04 苹果公司通报多项数字服务出现故障。（财联社） 06:12 微软总裁：AI正在失控。（第一财经） 08:17 “苹果糖”突然爆火，但别太“上头”。（湖北发布） 各地资讯： 09:24 南京大牌档广州最后一家门店关闭。（21世纪经济报道） �你还记得上一次吃南京大牌档是哪一年嘛？ � 10:24 纽约地铁今年已发生10起谋杀案。（第一财经） 11:00 日本多个机场发生系统故障，导致大量航班延误或取消。（央视新闻） � 11:40 郑钦文2027赛季首秀确定，将首次亮相WTA500布里斯班站。（央视新闻） 12:13 《流浪地球3》大年初一上映。（钱江晚报、IT之家） 12:]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO7ylQAJdLrQUKQ1-D.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1039760260&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/33a2-audiofreehighqps/F5/F1/GKwRIDoO7ylQAJdLrQUKQ1-D.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>20:24</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -269,27 +292,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO6yzdAhX40gUII_Dp.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1038856497&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/6dbd-audiofreehighqps/0F/9C/GKwRIDoO6yzdAhX40gUII_Dp.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:12:02</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【黑猫侦探社】杀死一个人的心魔：美国纽约州三角网恋谋杀案（S4E27）</title>
-<guid isPermaLink="false">黑猫侦探社::c41718a4-cb29-42da-a2fc-cf127abf12cf</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[你可以扮演任何角色，任何年龄，任何性别，说出任何的故事，因为在互联网上，没有人知道你是谁，在哪里，在做什么。 但你不可以杀人。 哪怕现实再让你无可逃避，哪怕事情的发展如何失去控制，哪怕哪怕，一切。 你都不可以杀人。 文稿：咪仔 主播：咪仔 剪辑：璐璐 后期：咪仔 片尾曲：Lin-Manuel Miranda & Ben Platt - Found/Tonight 🎙️本期播客由「 小雨伞保险经纪」 特别赞助播出 「小雨伞保险经纪」 成立于2013年，是全国性保险经纪平台，以严选+定制的方式为用户提供从家庭风险分析、保险方案配置、协助理赔等一站式的保险服务，已累计完成12.26亿元的理赔。 🌟小雨伞为大家准备了两个 「独家福利」 ： ①原价68元，限时1分钱，即可享受专业保险咨询服务 戳这里 👉 https://www.xiaoyusan.com/shk/wkpage/mid/index.b]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_ixEGipDf3UIpwMKl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>4597</itunes:duration>
-<itunes:author>黑猫侦探社</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 314 - 动起来，用热爱为人生开路，找回“活着”的感觉！</title>
-<link>https://www.ximalaya.com/sound/1038508999</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1038508999</guid>
-<pubDate>Sat, 05 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[你有没有一种“我好想干点什么”，但是又实际什么都没干的感觉？ 你是否感受到疲惫、无意义、恐惧，而无法燃烧自己的热情？ 对于丸子来说，网球是一个意外的精神出口。曾经从不爱运动的人，因为网球，重新拾起了运动的快乐。通过一次次走进球场，挥拍、奔跑、调整和重新开始，我发现运动带给我的远不止身体上的变化，它更给了我可以暂时放下脑海里的各种念头、真正回到当下的空间。 我开始重新感受到专注，热情，想要拥抱全世界的感觉，还建立了一些意想不到的信心。所以这一期，我们想从网球聊起，聊聊一个人在迷惘、疲惫或者暂时失去人生方向的时候，如何陪伴自己度过这段时期，如何找到适合自己的运动，如何在运动中重新建立与身体、与自我的连接，以及如何重新找回那种久违的、想要投入生活、想要燃烧起来的感觉。 也许，热爱并不是等到我们找到了人生方向才出现的。恰恰相反，有时候是热爱先为我们打开了一条路，让我们重新看见生活的可能性。 01:]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O6YGoAYpCJwUHX0kc.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1038508999&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/2be6-audiofreehighqps/F0/D4/GKwRIW4O6YGoAYpCJwUHX0kc.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>53:11</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -423,17 +425,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【来都来了 | 听了再走】No. 313 - 去禅院学太极，跳出都市看不确定性与未来</title>
-<link>https://www.ximalaya.com/sound/1036327182</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1036327182</guid>
-<pubDate>Sat, 28 Nov 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[在早就习惯用效率衡量时间、用消费填充闲暇、用结果确认自己的价值的都市里，我们好像有点和自己、和根本的信心脱节了。 而丸籽最近惊奇地发现了一个人尽皆知的秘密——我们真的非常需要一个安静、滋养、不被过度打扰的环境，而这件事情并没有想象得那么难。 因为她前阵子收获了一个神奇的体验，就是在香海禅院住了3天，完成了它的太极课程。禅院的生活真的很养人。它没有那么多信息，没有密集的感官刺激，也没有随时需要响应的事情。每天早睡早起，练练太极，吃饭、散步、和人聊天，生活的节奏非常简单。这样节奏的生活令人精神状态特别好，有一种在里面待了3天，就给自己充电一个月的感觉。 有些朋友会问我们，没有稳定的现金流，生活会慌吗？或许我们没有办法说服你去相信未知，但是我们想用今天这个体验来表达一些我们近期的感受。 于是我们今天来聊聊这次有趣的体验。希望能够带给大家一些来自互联网另一边的能量。 02:44 此行也是一个人的体]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O4JADAagEZQUDOANZ.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1036327182&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/2418-audiofreehighqps/11/A3/GKwRIW4O4JADAagEZQUDOANZ.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>57:12</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【没理想编辑部】Vol.246 退出优绩竞争，畅享废物人生</title>
 <link>https://shop.vistopia.com.cn/article?article_id=1048925</link>
 <guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/6347ec818fbc5b82d85d8bdc1273e842b6ff4a04</guid>
@@ -521,17 +512,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【文化有限】Vol.362 万历十五年：大失败时代的人还能拿到大结果吗？</title>
-<link>https://www.ximalaya.com/sound/1034860419</link>
-<guid isPermaLink="false">文化有限::4836746e-b90d-4cb4-a5cd-722e80097db4</guid>
-<pubDate>Tue, 24 Nov 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[本期节目我们读《万历十五年》，作者黄仁宇。 《万历十五年》聚焦于中国明代万历十五年即公元1587年， 在这平平淡淡的一年中，发生 了若干为历史学家所易于忽视的事件。这些事件，表面看来虽似末端小节，但实质上却是以前发生大事的症结，也是将在以后掀起波澜的机缘。 以万历皇帝、内阁首辅申时行、张居正、文官海瑞、武官戚继光和知识分子李贽等人的生平为主线， 抽丝剥茧，梳理了中国传统社会管理层面存在的种种问题， 揭示与讨论明代政权和社会发展趋势的关系， 并在此基础上探索现代中国应当涉取的经验和教训。 黄仁宇（1918-2000），历史学家。 湖南长沙人，早年辗转于求学、从军之途，后赴美研习历史，提出“大历史观”，主张“从技术上的角度看历史”，而不能简单地以道德评价笼罩一切。著作有 《十六世纪明代中国之财政与税收》《中国大历史》 《赫逊河畔谈中国历史》《现代中国的历程》《黄河青山：黄仁宇回忆录》 等。 你]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_Nd4QDZJ6Anv8V7QI.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>8204</itunes:duration>
-<itunes:author>文化有限</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【津津乐道】拆解 AI 时代的内容创作流水线，哪些环节在提效，哪些正在贬值？ | 狂喜播客节</title>
 <guid isPermaLink="false">津津乐道::808e8dec-bf3f-49cf-a867-e4dc7afe83ba</guid>
 <pubDate>Mon, 23 Nov 2026 23:00:00 +0800</pubDate>
@@ -539,17 +519,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_vAi0Ca5dsV7Dr5l5.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>5090</itunes:duration>
 <itunes:author>津津乐道</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【凹凸电波】文艺复兴！GGMM们的古早网络流行语，羞耻考古进行中！</title>
-<link>https://www.ximalaya.com/sound/1034845624</link>
-<guid isPermaLink="false">凹凸电波::xmly_track_1034845624</guid>
-<pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 / 刘总 / 芭比 嘉宾：貘貘 不知道大家最近冲浪的时候有没有发现！ “纳尼”这个古早梗突然卷土重来 全网一夜之间重回“大纳尼时代”！ 既然互联网先刮起了文艺复兴的风 那咱们今天也跟着胡闹一把！ 以前KO、瓜、刘和芭的古早说说、日志和微博 全都被扒了个底朝天！ 但凹凸家族人丁兴旺 还有很多人的黑历史从未披露！ 今天不仅要公开处刑大家的古早说说 还会现场随机抽取古早热词进行场景小剧场 最后再正式投票选出—— 【2027最应该复活的古早流行语】 为你支持的古早梗投出宝贵的一票！ 请多多关心吧！ BGM： やっはろー! - 石濱翔 哥只是个传说 - 陈旭]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O2Y1xAg7pLQT_1U90.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1034845624&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/98eb-audiofreehighqps/72/6B/GKwRIW4O2Y1xAg7pLQT_1U90.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:11:05</itunes:duration>
-<itunes:author>凹凸电波</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -674,27 +643,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【黑猫侦探社】反转和反转的尽头：北卡州军事法庭三尸命案（S4E25）</title>
-<guid isPermaLink="false">黑猫侦探社::ba2d4f1b-8c07-4c8e-af5b-ddf8ac57e169</guid>
-<pubDate>Tue, 10 Nov 2026 18:07:45 +0800</pubDate>
-<description><![CDATA[这是相对硬核的一集，如果你愿意听的话。 一个发出微弱声音的婴儿，已经两天没有人理过她了。妈妈呢？妈妈和其他孩子陈尸一旁，三十几刀，刀刀不致命，凶手杀人不仅是残忍，还没有基本的人性。 到底是谁做出这样另人发指的事情？凶手是谁？所有人都在问。 而答案很快就有了，嫌犯抓了，案子判了，一切都恢复正常尘埃落定了。 但真相却还没有来。 片尾曲：眞名子 新 - マシかもしれない 「每个人的DNA事先写好的，你和他人的不同，你的独特之处，基因都能告诉你。这就是科学能来的确信答案。对自我探知有兴趣的各位可以看看微基因 WeGene， 提供基因检测与遗传信息解读服务，对东亚人群的遗传特点设计了专门的基因检测芯片，更适合中国人。咪仔同款均可居家自助采样~」 标准版3.0，适合第一次想了解自己DNA信息的朋友。覆盖祖源、遗传特征、营养代谢等15大类、900多项报告（永久免费更新）： https://shop163]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_xs32AFEOzIDJEKBB.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>4434</itunes:duration>
-<itunes:author>黑猫侦探社</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【疯投圈】151 ✪ 从「需要」到「想要」：中国时尚品牌集体向上</title>
-<link>https://crazy.capital/151</link>
-<guid isPermaLink="false">疯投圈::https://crazy.capital/151</guid>
-<pubDate>Mon, 09 Nov 2026 22:00:00 +0000</pubDate>
-<description><![CDATA[当所有人都在讨论消费降级，一批国产时尚品牌却在电商平台呈现量价齐升的趋势。这是一个反常识的现象，值得展开聊聊。 国货时尚品牌要和欧美竞争，比其他消费行业更加困难：时尚卖的是向往感，中国供应链的功能性优势帮不上忙。千元以上轻奢国货衣服鞋包，凭什么让消费者持续买单？ 让人惊喜的是，一批国货品牌的集体升级浪潮，正在真实发生。山下有松、之禾在双十一首阶段迎来翻倍增长，江南布衣、比音勒芬这些线下起家的上市公司，也在天猫找到全新的增长空间。 本期疯投圈节目，我们邀请时尚商业研究者冷芸博士加入讨论，试图找到这轮时尚品牌升级趋势背后的发展脉络。我们从比音勒芬如何抓住国际品牌难以理解的本土客群，聊到设计师品牌在电商如何跨过获客、展示、复购三道难关，探讨天猫为代表的平台基础设施，如何助推品牌高端化。 高端时尚品牌不再是欧美发达国家的专利，中国品牌也开始享受到审美与文化的溢价。这是长期的趋势，2026年只是开端]]></description>
-<enclosure url="https://rio.xyzcdn.net/crazycapital/ep151.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>5620</itunes:duration>
-<itunes:author>疯投圈</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【UX Coffee 设计咖】101. 离开职场快车道，我决定重新设计一间教室：一个设计师的职业转向（重访 Joyce 刘珺婕）</title>
 <link>https://uxcoffee.com/episodes/101</link>
 <guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/101</guid>
@@ -736,17 +684,6 @@
 <enclosure url="https://media.fom.fm/audio/uploads/928e3f55-74ac-4fff-b00b-8cf81bb00109.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1781</itunes:duration>
 <itunes:author>Full of Mind</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【字谈字畅】#294：你考过普通话吗</title>
-<link>https://www.thetype.com/typechat/ep-294/</link>
-<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat294.mp3</guid>
-<pubDate>Tue, 03 Nov 2026 06:08:11 +0000</pubDate>
-<description><![CDATA[本期节目是久违的听众来信分享环节，关于桌面出版的软件工具，关于直角引号的使用方法，关于旅途中的杂碎字体，关于普通话发音以及表达技巧…… 参考链接 ATypI 2026 Sharjah ，于 10 月 28 至 31 日在阿联酋沙加举办；ATypI 2027 计划在中国北京举办 约斯特·霍胡利（Jost Hochuli） 于 2026 年 10 月 18 日逝世 ，享年 93 岁 字谈字畅 235 ：一起为偶像做书？ 字谈字畅 269 ：从杭州到圣加仑 字谈字畅 293 ：从千梯之城攀登字体排印之路 桌面出版 （DTP， desktop publishing ） QuarkXPress ，DTP 软件之一 ArtCraft ，一个开源软件项目，为创意工作者开发专业工具 Knuth–Plass 算法 ，高德纳（Donald Knuth）和 Michael Plass 设计的排版换行算法 知乎早]]></description>
-<enclosure url="https://static.thetype.cloud/typechat/typechat294.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>01:18:27</itunes:duration>
-<itunes:author>字谈字畅</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -1055,28 +992,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【Go 夜聊】第 10 期：2023 年 Go 贡献者峰会的所见所闻</title>
-<link>https://talkgo.fm/podcasts/10-go-contributor-summit/</link>
-<guid isPermaLink="false">Go 夜聊::https://talkgo.fm/podcasts/10-go-contributor-summit/</guid>
-<pubDate>Fri, 26 Jan 2024 21:00:00 +0800</pubDate>
-<description><![CDATA[第 10 期：2023 年 Go 贡献者峰会的所见所闻 嘉宾： 潘少（Andy） 主持： 杨文 ， 欧长坤 本期摘要：这是 Go 夜聊的第十期节目，也是我们第九期的续集，是由 Go 语言峰会参与者欧长坤和潘少（Andy）一起为我们带来的一些他们在 Go 语言峰会上的所见所闻。让我们有机会能参与其中，了解其中的故事和过程。虽然仅仅只是很短的时间，但是你听过之后一定会觉得这个会议应该不止开那么短吧。信息密度非常大，建议大家反复收听。 时间线 00:21 开场 01:20 欧长坤和潘少（Andy）参加 Go 语言贡献者峰会 01:55 第一个圆桌讨论：WebAssembly 03:15 Keith Randall 大佬被提及 05:00 Go runtime 圆桌讨论话题一：NUMA-aware scheduler for Go 06:00 Dmitry Vyukov 大佬被提及 11:40 G]]></description>
-<enclosure url="https://d3ctxlq1ktw2nl.cloudfront.net/staging/2024-0-26/7a58e8e0-b3af-c3e5-4792-ee864f1b7e53.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>2854</itunes:duration>
-<itunes:author>Go 夜聊</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Go 夜聊】第 9 期：潘少给 Go 语言做贡献的艰难历程</title>
-<link>https://talkgo.fm/podcasts/9-go-contributor-panjf/</link>
-<guid isPermaLink="false">Go 夜聊::https://talkgo.fm/podcasts/9-go-contributor-panjf/</guid>
-<pubDate>Mon, 04 Dec 2023 21:21:00 +0800</pubDate>
-<description><![CDATA[第 9 期：潘少给 Go 语言做贡献的艰难历程 嘉宾： 潘少（Andy） 主持： 杨文 ， 欧长坤 本期播客是参与 #2023技术播客节 共创共建的一期内容。12月4日至8日，每天围绕一个主题，带来8～11期的内容，更多详情也可关注官网 https://podfest.tech ，或者微信公众号、即刻、X搜索「2023技术播客节」，欢迎大家多多关注，一键多连！ 本期摘要：这是 Go 夜聊的第九期节目，我们和 Go 语言贡献者潘少（Andy），Go 开源项目 gnet/ants 等项目的作者一起聊了聊，包括他与 Go 语言结缘的故事，以及他为 Go 语言做贡献的经历，并着重聊了他所做过影响力最大的几个贡献。 录制时间： 2023-09-28 时间线 00:21 开场 01:14 潘少（Andy）自我介绍 02:28 潘少（Andy）与 Go 结缘 08:37 为什么会给 Go 做贡献？ 11]]></description>
-<enclosure url="https://d3ctxlq1ktw2nl.cloudfront.net/staging/2023-11-4/876038bd-69f4-fa68-2fb0-681df6b6c31c.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>3195</itunes:duration>
-<itunes:author>Go 夜聊</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【八分】450. 施展×梁文道：从古至今，旅行的意义是什么？| 番外</title>
 <link>https://shop.vistopia.com.cn/article?article_id=679916</link>
 <guid isPermaLink="false">八分::https://shop.vistopia.com.cn/program/11/bde69bdd5bd9da176e9b317023bfeec043bdb6cb</guid>
@@ -1085,17 +1000,6 @@
 <enclosure url="http://cdn5.vistopia.com.cn/b0343cc0-28c9-4ab1-ade2-769d8cadaa55.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>01:29:17</itunes:duration>
 <itunes:author>八分</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Go 夜聊】第 8 期：泛型来了！</title>
-<link>https://talkgo.fm/podcasts/8-go-generics/</link>
-<guid isPermaLink="false">Go 夜聊::https://talkgo.fm/podcasts/8-go-generics/</guid>
-<pubDate>Fri, 30 Sep 2022 08:35:00 +0800</pubDate>
-<description><![CDATA[第 8 期：泛型来了！ 录制时间： 2022-05-06 嘉宾： 老貘 主持： 杨文 ， 欧长坤 本期摘要：这是 Go 夜聊的第八期节目，我们和 Go 语言 101 的作者一起聊了聊期待已久的泛型，我们聊到了为什么需要泛型，设计的优点、讨论时的期望与正式发布时的失望。新出现的类型集是什么？comparable 又是什么？目前的泛型设计在未来还有多大的改进空间？ 时间线 00:12 开场 01:10 接触 Go 语言的动机 03:30 编写《Go 101》的原因 04:42 活跃在 Go 语言社区 09:27 独立游戏的行业经历 12:11 用 Go 语言做游戏 13:51 泛型产生的动机，与 Go Generate 的对比 20:21 接口、类型集、类型约束的关系 28:36 类型集与泛型的关系 30:40 接口与类型集是同一个概念吗？ 31:34 comparable 类型、它能解决什么]]></description>
-<enclosure url="https://d3ctxlq1ktw2nl.cloudfront.net/staging/2022-8-30/288455306-44100-2-c586ce21b646b.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>5354</itunes:duration>
-<itunes:author>Go 夜聊</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T08:30:16.339314+00:00",
-  "total_items": 114,
-  "ok_sources": 38,
+  "generated_at": "2026-12-15T10:34:33.027838+00:00",
+  "total_items": 105,
+  "ok_sources": 35,
   "total_sources": 60,
   "shows": [
     {
@@ -142,10 +142,10 @@
     },
     {
       "show": "Go 夜聊",
-      "ok": true,
-      "count": 3,
+      "ok": false,
+      "count": 0,
       "feed": "https://talkgo.fm/index.xml",
-      "error": "",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "Go 夜聊"
     },
     {
@@ -349,14 +349,6 @@
       "author": "有知有行"
     },
     {
-      "show": "天真不天真",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/mcklbwxjdvfu",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "杨天真本真"
-    },
-    {
       "show": "霓达播客",
       "ok": false,
       "count": 0,
@@ -371,6 +363,14 @@
       "feed": "http://www.ximalaya.com/album/56109512.xml",
       "error": "",
       "author": "肥杰"
+    },
+    {
+      "show": "天真不天真",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/mcklbwxjdvfu",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "杨天真本真"
     },
     {
       "show": "三个火呛手",
@@ -389,12 +389,12 @@
       "author": "Lindsay McMahon and Michelle Kaplan"
     },
     {
-      "show": "资讯早7点",
+      "show": "文化有限",
       "ok": true,
       "count": 3,
-      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
       "error": "",
-      "author": "王子zzz"
+      "author": "文化有限"
     },
     {
       "show": "自我进化论",
@@ -413,12 +413,12 @@
       "author": "潇磊&刘飞"
     },
     {
-      "show": "不开玩笑 Jokes Aside",
+      "show": "资讯早7点",
       "ok": true,
       "count": 3,
-      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
       "error": "",
-      "author": "不开玩笑JokesAside"
+      "author": "王子zzz"
     },
     {
       "show": "谭立人",
@@ -429,20 +429,36 @@
       "author": "谭立人"
     },
     {
-      "show": "霓达故事",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "霓达播客NidaMedia"
-    },
-    {
       "show": "无聊斋",
       "ok": false,
       "count": 0,
       "feed": "https://feed.xyzfm.space/njwyhpcjqn9t",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "教主_单口喜剧"
+    },
+    {
+      "show": "不开玩笑 Jokes Aside",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
+      "error": "",
+      "author": "不开玩笑JokesAside"
+    },
+    {
+      "show": "正经叭叭",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/t7hdrqbuxmqr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "惊讶喜剧"
+    },
+    {
+      "show": "霓达故事",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "霓达播客NidaMedia"
     },
     {
       "show": "纵横四海",
@@ -453,12 +469,12 @@
       "author": "携隐Melody"
     },
     {
-      "show": "来都来了 | 听了再走",
-      "ok": true,
-      "count": 3,
-      "feed": "http://www.ximalaya.com/album/31677988.xml",
-      "error": "",
-      "author": "来都来了_"
+      "show": "不吱声",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/kqvyjmed9pj9",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "不吱声的三多"
     },
     {
       "show": "Round Table China",
@@ -467,22 +483,6 @@
       "feed": "https://aezfm.meldingcloud.com/rss/program/11",
       "error": "",
       "author": "China Plus"
-    },
-    {
-      "show": "黑猫侦探社",
-      "ok": true,
-      "count": 3,
-      "feed": "https://feeds.heymeowfm.com/heymeow.xml",
-      "error": "",
-      "author": "黑猫侦探社"
-    },
-    {
-      "show": "文化有限",
-      "ok": true,
-      "count": 3,
-      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
-      "error": "",
-      "author": "文化有限"
     }
   ]
 }
