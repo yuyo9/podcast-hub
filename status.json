@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T06:20:35.588130+00:00",
-  "total_items": 108,
-  "ok_sources": 36,
+  "generated_at": "2026-12-16T17:47:00.401742+00:00",
+  "total_items": 105,
+  "ok_sources": 35,
   "total_sources": 60,
   "shows": [
     {
@@ -257,7 +257,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://theue.me/feed/podcast",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "error": "feed 里没有可播放的音频",
       "author": "无业游民"
     },
     {
@@ -341,14 +341,6 @@
       "author": "津津乐道"
     },
     {
-      "show": "知行小酒馆",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/j8yp8gxkmgqr",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "有知有行"
-    },
-    {
       "show": "霓达播客",
       "ok": false,
       "count": 0,
@@ -365,6 +357,14 @@
       "author": "杨天真本真"
     },
     {
+      "show": "知行小酒馆",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/j8yp8gxkmgqr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "有知有行"
+    },
+    {
       "show": "肥话连篇",
       "ok": true,
       "count": 3,
@@ -373,20 +373,12 @@
       "author": "肥杰"
     },
     {
-      "show": "资讯早7点",
-      "ok": true,
-      "count": 3,
-      "feed": "https://www.ximalaya.com/album/109369793.xml",
-      "error": "",
-      "author": "王子zzz"
-    },
-    {
-      "show": "文化有限",
-      "ok": true,
-      "count": 3,
-      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
-      "error": "",
-      "author": "文化有限"
+      "show": "三个火呛手",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "思宇_XgEd"
     },
     {
       "show": "All Ears English Podcast",
@@ -397,12 +389,20 @@
       "author": "Lindsay McMahon and Michelle Kaplan"
     },
     {
-      "show": "三个火呛手",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "思宇_XgEd"
+      "show": "文化有限",
+      "ok": true,
+      "count": 3,
+      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "error": "",
+      "author": "文化有限"
+    },
+    {
+      "show": "资讯早7点",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "error": "",
+      "author": "王子zzz"
     },
     {
       "show": "半拿铁 | 商业沉浮录",
@@ -421,12 +421,28 @@
       "author": "颜晓静Athena"
     },
     {
+      "show": "自习室 STUDY ROOM",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/80074602.xml",
+      "error": "",
+      "author": "不好惹的娃娃脸"
+    },
+    {
       "show": "谭立人",
       "ok": false,
       "count": 0,
       "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "谭立人"
+    },
+    {
+      "show": "不吱声",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/kqvyjmed9pj9",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "不吱声的三多"
     },
     {
       "show": "正经叭叭",
@@ -437,20 +453,12 @@
       "author": "惊讶喜剧"
     },
     {
-      "show": "自习室 STUDY ROOM",
+      "show": "不开玩笑 Jokes Aside",
       "ok": true,
       "count": 3,
-      "feed": "https://www.ximalaya.com/album/80074602.xml",
+      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
       "error": "",
-      "author": "不好惹的娃娃脸"
-    },
-    {
-      "show": "纵横四海",
-      "ok": true,
-      "count": 3,
-      "feed": "https://www.ximalaya.com/album/67531569.xml",
-      "error": "",
-      "author": "携隐Melody"
+      "author": "不开玩笑JokesAside"
     },
     {
       "show": "无聊斋",
@@ -461,28 +469,20 @@
       "author": "教主_单口喜剧"
     },
     {
-      "show": "Round Table China",
+      "show": "纵横四海",
       "ok": true,
       "count": 3,
-      "feed": "https://aezfm.meldingcloud.com/rss/program/11",
+      "feed": "https://www.ximalaya.com/album/67531569.xml",
       "error": "",
-      "author": "China Plus"
+      "author": "携隐Melody"
     },
     {
-      "show": "不开玩笑 Jokes Aside",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
-      "error": "",
-      "author": "不开玩笑JokesAside"
-    },
-    {
-      "show": "摸鱼早报",
+      "show": "霓达故事",
       "ok": false,
       "count": 0,
-      "feed": "https://feed.xyzfm.space/p3uyn6vmyxn3",
+      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "夏昂"
+      "author": "霓达播客NidaMedia"
     }
   ]
 }

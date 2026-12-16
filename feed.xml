@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:20:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:47:00 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、疲惫娇娃 CyberPink、声动早咖啡、资讯早7点、自习室 STUDY ROOM、Round Table China、字谈字畅、文化有限、疯投圈、凹凸电波、肥话连篇、不开玩笑 Jokes Aside</itunes:summary>
+<itunes:summary>聚合节目：半拿铁 | 商业沉浮录、All Ears English Podcast、疲惫娇娃 CyberPink、声动早咖啡、资讯早7点、自习室 STUDY ROOM、字谈字畅、文化有限、疯投圈、凹凸电波、肥话连篇、不开玩笑 Jokes Aside</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【半拿铁 | 商业沉浮录】No.231 中国翡翠往事：一刀天堂，一刀地狱</title>
+<link>https://www.ximalaya.com/sound/1040851817</link>
+<guid isPermaLink="false">半拿铁 | 商业沉浮录::75955a44-a043-46f6-8f96-4e6169b91ede</guid>
+<pubDate>Wed, 16 Dec 2026 20:00:00 +0800</pubDate>
+<description><![CDATA[主播 | 潇磊 刘飞 纪晓岚小时候，云南来的翡翠还算不上什么好玉。到他晚年，翡翠的价钱已经超过了他所谓的“真玉”。再往后两百多年，云南边境的直播间里，一块还没切开的石头可以骗的人倾家荡产。 你在云南买到的一只翡翠手镯，料子来自缅甸，镯子可能是在广东做的，做好了又运回云南。为什么要绕这么大一圈？这期节目我们就来聊聊这些问题，从清代腾冲的玉器作坊讲到今天的瑞丽直播间，看看几代商人是怎么把翡翠生意做到大江南北的。也聊聊一块石头为什么切开前后能差那么多钱，以及到了直播间，主播又有些什么手段能骗得人裤衩都不剩。 坐吧，来杯半拿铁，我们边喝边唠。 ———— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 ———— 半拿铁宇宙之： 半拿铁·周刊 ，欢迎酌情收听 半拿铁宇宙之： 半拿铁·故事篇 ，欢迎酌情收听及购买 �]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>6907</itunes:duration>
+<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2740: You'll REALLY Get Into This Episode</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -66,26 +77,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O9vrwAmbSagUN3fmw.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1041399643&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/786e-audiofreehighqps/11/DA/GKwRIW4O9vrwAmbSagUN3fmw.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:22:57</itunes:duration>
 <itunes:author>自习室 STUDY ROOM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Chinese games shine at TGA 2026</title>
-<guid isPermaLink="false">Round Table China::1_2766685</guid>
-<pubDate>Tue, 15 Dec 2026 08:02:00 +0000</pubDate>
-<description><![CDATA[Two Chinese games just walked off with top honors at the industry's biggest awards night. Their wins say plenty about how they broke through in a crowded global market, and even more about where China's gaming industry is headed next. / Beijing's winter battle against the fall webworm: Why are authorities hunting for pupae (19:54)? On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321788494.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1712</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Can a new football plan change the game?</title>
-<guid isPermaLink="false">Round Table China::1_2766682</guid>
-<pubDate>Tue, 15 Dec 2026 08:01:00 +0000</pubDate>
-<description><![CDATA[China's football bosses have unveiled a sweeping new roadmap for building talent from the ground up. Seven stages stretch from a kid's first kick to the senior national squad. The focus this time is on long-term player growth over quick wins, with reforms targeting youth training, coaching, and competition. On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321699402.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1455</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -163,16 +154,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO9WwkAccxWAUNHNio.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1041055974&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/7906-audiofreehighqps/2B/EE/GKwRIJEO9WwkAccxWAUNHNio.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:01:25</itunes:duration>
 <itunes:author>凹凸电波</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】New rules for China's delivery riders</title>
-<guid isPermaLink="false">Round Table China::1_2766673</guid>
-<pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
-<description><![CDATA[Your dinner arrives in thirty minutes, but at what cost to the person on the bike? China's delivery giants are scrapping penalties and redrawing the rules, yet not everyone is cheering. Behind the hidden math of your takeout are the riders caught in the middle. On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097233997299.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1228</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -542,17 +523,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO3OzrAwScGgUBS0UP.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1035638632&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/797e-audiofreehighqps/B2/95/GKwRIMAO3OzrAwScGgUBS0UP.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:44:14</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【半拿铁 | 商业沉浮录】No.228 马拉松：跑步大时代</title>
-<link>https://www.ximalaya.com/sound/1035547028</link>
-<guid isPermaLink="false">半拿铁 | 商业沉浮录::deda7842-9d1f-4d75-b3f4-6a93549ee69c</guid>
-<pubDate>Wed, 25 Nov 2026 20:51:00 +0800</pubDate>
-<description><![CDATA[— 本期节目由 ⌚ 佳明 Garmin ⌚ 赞助播出。 — 主播 | 刘飞 潇磊 一百多年前，马拉松还是奥运会上最混乱的比赛之一：有人坐汽车冲线，有人靠喝白兰地、吃兴奋剂坚持完赛，还有人跑到一半，停下来吃苹果，吃到闹肚子。 而今天，马拉松已经成了一项风靡全球的运动。在中国，一场比赛可能吸引几十万人报名。各座城市争着办赛事，运动品牌争着做赞助，跑者们则戴上智能手表，研究自己的配速、心率和训练计划。 一场原本只有几十个人参加的长跑比赛，为什么能演变成一场席卷城市、商业和普通人生活的热潮？那些看起来只属于专业运动员的黑科技，又是怎样走进每个人手腕上的？ 这一期，我们从一个古希腊传说讲起，聊聊马拉松的百年历史，以及它背后的——跑步大时代。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_RL1VQqVS4EHFUzVS.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>9586</itunes:duration>
-<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
