@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:44:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:53:22 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：搞钱女孩、声动早咖啡、资讯早7点、半拿铁 | 商业沉浮录、All Ears English Podcast、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅、文化有限、疯投圈、凹凸电波、肥话连篇</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、搞钱女孩、资讯早7点、商业就是这样、声动早咖啡、半拿铁 | 商业沉浮录、Round Table China、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅、文化有限、疯投圈</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2741: Want to Get More Bang For Your Buck?</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::daef4872-e957-11f1-a52e-3bac7fe33cf8</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE6076547369.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1314</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【搞钱女孩】软柿子社会化必修课！如何做一个不讨好、不吃亏、能成事的大人</title>
 <link>https://www.ximalaya.com/sound/1041639513</link>
@@ -22,17 +33,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO-CT1AqZAWgUOTUW1.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1041639513&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/e3df-audiofreehighqps/C1/0E/GKwRIJEO-CT1AqZAWgUOTUW1.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:31:30</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】中国消费品牌引发「反向代购」，新国标充电宝价格明显走高</title>
-<link>https://www.ximalaya.com/sound/1041653163</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1041653163</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[越来越多来中国旅游的外国游客，倾向于购买山下有松、Pane 以及观夏等国产消费品牌。 由于民航局逐渐收紧对充电宝的管控，市面上的新国标充电宝价格出现明显提升。 此外，你会听到更多与日常生活息息相关的商业科技动态： 欧莱雅押注医美市场 OpenAI 让用户通过语音操控电脑 张亮麻辣烫国内门店萎缩 还有 Live Nation、坦博尔、Blueglass 和一鸣食品的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者发送邮件至 business@shen]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O-DYGAF2KAQUOVpqv.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041653163&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/6221-audiofreehighqps/E2/F7/GKwRIW4O-DYGAF2KAQUOVpqv.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>12:37</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -47,6 +47,28 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【商业就是这样】Vol.286 退市的N种姿势</title>
+<link>https://www.ximalaya.com/sound/1041708457</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
+<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[11月底，连续出现三条关于退市的新闻：爱奇艺收到纳斯达克的退市警告信；恒大汽车被港交所除牌；ST卓然称为上证科创板第一家“市值退市”的公司。这触发我们关注证券市场上一个容易被忽视的环节：退市。被忽视不等于不重要，退市制度是主流交易所建立信任的重要一环，如果没有严格的退市制度，那么在主流交易所上市这件事本身，就没那么稀缺。 但是，退市制度的建立本身，并没有想象中那么容易。处理不慎，也会危及一个市场的根本。 | 主播 | 肖文杰、约小亚 | 时间轴 | 01:18 美股每年约10%的公司退市 07:13 多数交易所不考核盈利，除了A股 09:14 既然股价高低不代表公司好坏，为什么要设“1元退市线”？ 11:50 震撼香港股市的2002年仙股事件 19:56 0.5港元退市线的确立过程，形同菜市场砍价 26:38 对囚徒困境毫无感知的决策层 29:00 为什么5亿成交额能蒸发109亿市值 34]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIDoO-HbQAeBrhgUOeiSW.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1041708457&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/bf57-audiofreehighqps/90/2F/GKwRIDoO-HbQAeBrhgUOeiSW.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:49</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】中国消费品牌引发「反向代购」，新国标充电宝价格明显走高</title>
+<link>https://www.ximalaya.com/sound/1041653163</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1041653163</guid>
+<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[越来越多来中国旅游的外国游客，倾向于购买山下有松、Pane 以及观夏等国产消费品牌。 由于民航局逐渐收紧对充电宝的管控，市面上的新国标充电宝价格出现明显提升。 此外，你会听到更多与日常生活息息相关的商业科技动态： 欧莱雅押注医美市场 OpenAI 让用户通过语音操控电脑 张亮麻辣烫国内门店萎缩 还有 Live Nation、坦博尔、Blueglass 和一鸣食品的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者发送邮件至 business@shen]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIW4O-DYGAF2KAQUOVpqv.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041653163&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/6221-audiofreehighqps/E2/F7/GKwRIW4O-DYGAF2KAQUOVpqv.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:37</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【半拿铁 | 商业沉浮录】No.231 中国翡翠往事：一刀天堂，一刀地狱</title>
 <link>https://www.ximalaya.com/sound/1040851817</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::75955a44-a043-46f6-8f96-4e6169b91ede</guid>
@@ -55,6 +77,26 @@
 <enclosure url="https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6907</itunes:duration>
 <itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】IN VIDEO: Hotels bet big on experiences</title>
+<guid isPermaLink="false">Round Table China::1_02766697</guid>
+<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+<description><![CDATA[Booking a room may soon be the least interesting thing a hotel can offer. In China, hotels are luring younger customers with concert tickets, gaming experiences, and breakfast deals for locals, no overnight stay required. As consumer habits shift and competition heats up, the industry is rethinking what it's really selling. / How are China's squeeze toys going global (25:12)? On the show: Steve, F]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1097401826704.mp4" type="audio/mpeg" length="0"/>
+<itunes:duration>2296</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】IN VIDEO: When knitting goes high-tech</title>
+<guid isPermaLink="false">Round Table China::1_02766698</guid>
+<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+<description><![CDATA[The humble sweater has gone high-tech in China. Traditional knitting hubs are transforming into sophisticated industrial clusters, powered by AI design, computer-controlled machines, and digital trade platforms. So how is this old industry reinventing itself, and what does it tell us about the future of manufacturing? On the show: Steve, Fei Fei & Yushun]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1097401649437.mp4" type="audio/mpeg" length="0"/>
+<itunes:duration>1950</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -80,17 +122,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】全球最大的乐器制造商，为什么做起了舞台视觉的生意？</title>
-<link>https://www.ximalaya.com/sound/1041406120</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1041406120</guid>
-<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[《复仇者联盟5》将于 12 月 16 日全球领先上映！ 时隔七年，漫威电影宇宙将迎来迄今规模最大的英雄跨界集结。复仇者联盟、X 战警、神奇 4 侠和雷霆特工队等英雄们打破宇宙壁垒，首度汇聚大银幕。面对不同宇宙相互碰撞、走向毁灭的危机，英雄们将如何抉择？奥斯卡得主小罗伯特·唐尼也将以全新身份回归，饰演强大又迷人的反派角色「毁灭博士」杜姆。新老英雄命运交织，正邪格局重新洗牌。欢迎大家走进影院，共赴一场跨越七年的英雄之约。也希望大家能够和我们一起，尊重正版、保护原创。 全球最大的乐器制造商雅马哈，花费近 3 亿美元，收购了一家名字叫做 Disguise 的视觉科技公司。根据介绍，全球超过九成的一线艺人，都在巡演中与 Disguise 进行了合作，包括泰勒·斯威夫特、碧昂斯还有酷玩乐队等等。从钢琴、合成器到专业音响，长期围绕着声音做生意的雅马哈，为什么会想要收购这样一家专攻舞台视觉的公司？本期轻解]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO9v_FAHiVqwUN4OTg.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041406120&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/0914-audiofreehighqps/22/62/GKwRIUEO9v_FAHiVqwUN4OTg.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>16:16</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1216 王菲发新专辑、巴菲特遗嘱曝光、泰国将收取旅游入境费</title>
 <link>https://www.ximalaya.com/sound/1041432353</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1041432353</guid>
@@ -102,6 +133,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【声动早咖啡】全球最大的乐器制造商，为什么做起了舞台视觉的生意？</title>
+<link>https://www.ximalaya.com/sound/1041406120</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1041406120</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[《复仇者联盟5》将于 12 月 16 日全球领先上映！ 时隔七年，漫威电影宇宙将迎来迄今规模最大的英雄跨界集结。复仇者联盟、X 战警、神奇 4 侠和雷霆特工队等英雄们打破宇宙壁垒，首度汇聚大银幕。面对不同宇宙相互碰撞、走向毁灭的危机，英雄们将如何抉择？奥斯卡得主小罗伯特·唐尼也将以全新身份回归，饰演强大又迷人的反派角色「毁灭博士」杜姆。新老英雄命运交织，正邪格局重新洗牌。欢迎大家走进影院，共赴一场跨越七年的英雄之约。也希望大家能够和我们一起，尊重正版、保护原创。 全球最大的乐器制造商雅马哈，花费近 3 亿美元，收购了一家名字叫做 Disguise 的视觉科技公司。根据介绍，全球超过九成的一线艺人，都在巡演中与 Disguise 进行了合作，包括泰勒·斯威夫特、碧昂斯还有酷玩乐队等等。从钢琴、合成器到专业音响，长期围绕着声音做生意的雅马哈，为什么会想要收购这样一家专攻舞台视觉的公司？本期轻解]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEO9v_FAHiVqwUN4OTg.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041406120&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/0914-audiofreehighqps/22/62/GKwRIUEO9v_FAHiVqwUN4OTg.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>16:16</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【自习室 STUDY ROOM】116 高性价比人生指南｜如何用最少的钱、时间、精力，换最多的寿命、金钱和自由？</title>
 <link>https://www.ximalaya.com/sound/1041399643</link>
 <guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1041399643</guid>
@@ -110,6 +152,16 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O9vrwAmbSagUN3fmw.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1041399643&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/786e-audiofreehighqps/11/DA/GKwRIW4O9vrwAmbSagUN3fmw.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:22:57</itunes:duration>
 <itunes:author>自习室 STUDY ROOM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】Chinese games shine at TGA 2026</title>
+<guid isPermaLink="false">Round Table China::1_2766685</guid>
+<pubDate>Tue, 15 Dec 2026 08:02:00 +0000</pubDate>
+<description><![CDATA[Two Chinese games just walked off with top honors at the industry's biggest awards night. Their wins say plenty about how they broke through in a crowded global market, and even more about where China's gaming industry is headed next. / Beijing's winter battle against the fall webworm: Why are authorities hunting for pupae (19:54)? On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321788494.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1712</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -146,17 +198,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】山姆烘焙供应商开店，国内谷子市场持续降温</title>
-<link>https://www.ximalaya.com/sound/1041100328</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1041100328</guid>
-<pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[立高食品很难靠一家店做大零售生意，当下开店的价值可能更多是展示产品和研发能力，吸引新的企业客户。 国内 55 个连锁谷店品牌的门店数量，已经比去年 1 月减少了四成以上。 此外，你会听到更多与日常生活息息相关的商业科技动态： 比亚迪微型电动车日本销售遇阻 阿里新模型引发二选一争议 乐高家族收购乐高乐园运营商 还有蜜雪冰城、华为、勃肯和奈飞的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 来源更正： 本期节目中关于谷子市场变化的相关内容，引用自《叁拾代》文章《市场下滑约30%，谷子生意还有机会吗？》。节目中将相关内容的来源表述为转载平台「澎湃新闻」，这一来源标注不够准确，现予以更正。感谢《叁拾代》提醒。原文见《市场下滑约30%，谷子生意还有机会吗？》（https://mp.weixin.qq.com/s/z1KCtkU2o]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO9Zv1AFFPTgUNOLR8.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041100328&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c0f0-audiofreehighqps/98/28/GKwRIUEO9Zv1AFFPTgUNOLR8.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>10:58</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【文化有限】Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？</title>
 <link>https://www.ximalaya.com/sound/1040844047</link>
 <guid isPermaLink="false">文化有限::854c1831-089c-46f8-931d-43a7b49f18e3</guid>
@@ -165,6 +206,17 @@
 <enclosure url="https://tk.wavpub.com/WPTK_IYQnI5v6YNF2EdqS.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6962</itunes:duration>
 <itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】山姆烘焙供应商开店，国内谷子市场持续降温</title>
+<link>https://www.ximalaya.com/sound/1041100328</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1041100328</guid>
+<pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[立高食品很难靠一家店做大零售生意，当下开店的价值可能更多是展示产品和研发能力，吸引新的企业客户。 国内 55 个连锁谷店品牌的门店数量，已经比去年 1 月减少了四成以上。 此外，你会听到更多与日常生活息息相关的商业科技动态： 比亚迪微型电动车日本销售遇阻 阿里新模型引发二选一争议 乐高家族收购乐高乐园运营商 还有蜜雪冰城、华为、勃肯和奈飞的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 来源更正： 本期节目中关于谷子市场变化的相关内容，引用自《叁拾代》文章《市场下滑约30%，谷子生意还有机会吗？》。节目中将相关内容的来源表述为转载平台「澎湃新闻」，这一来源标注不够准确，现予以更正。感谢《叁拾代》提醒。原文见《市场下滑约30%，谷子生意还有机会吗？》（https://mp.weixin.qq.com/s/z1KCtkU2o]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEO9Zv1AFFPTgUNOLR8.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041100328&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c0f0-audiofreehighqps/98/28/GKwRIUEO9Zv1AFFPTgUNOLR8.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>10:58</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -190,17 +242,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE 2738: Should You Say Speak or Speak Out?</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::8ec4c346-e957-11f1-afee-93ebcc0e0930</guid>
-<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE1605240275.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1418</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【肥话连篇】收集一堆好运，分给年底的你！｜VOL.252</title>
 <link>https://www.ximalaya.com/sound/1040837642</link>
 <guid isPermaLink="false">肥话连篇::xmly_track_1040837642</guid>
@@ -223,6 +264,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【商业就是这样】特番｜把豆包放进车里，拢共分几步？</title>
+<link>https://www.ximalaya.com/sound/1040067961</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1040067961</guid>
+<pubDate>Fri, 11 Dec 2026 02:00:00 +0000</pubDate>
+<description><![CDATA[这是《商业就是这样》与全新梅赛德斯-奔驰长轴距GLE SUV联合推出的特别系列节目“气度之约，越见从容”。我们将前往5座城市，访谈5位技术企业的创办者、管理者，聊聊他们所处的技术浪潮、产业环境，以及身处其中的判断与选择。本期节目，我们来到北京中关村，访谈火山引擎汽车行业副总裁、具身智能工程院院长杨立伟。 大语言模型对我们生活的渗透已经不用多说，在车上的体现就是，在越来越多的车上，你可以通过语音和车载的大模型对话，提问、操控车上的各种功能。这已经成为非常重要的车上人机交互模式。这辆全新长轴距GLE SUV上的一个特点就是融合了豆包AI大模型。而杨立伟的团队就负责和奔驰的这一合作。但一个朴素的好奇是：把大模型装到车上，到底和装到你的手机上，有什么不同？以及，中国最成功的互联网公司之一，和最成功的豪华车品牌之一，两者的合作需要克服哪些挑战，需要对自己原本的做事方式做哪些调整？ *此处案例仅限测试]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIO8HDTAW9VUwUK-MbG.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1040067961&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/fd63-audiofreehighqps/77/D4/GKwRIJIO8HDTAW9VUwUK-MbG.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>49:33</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【故事FM】E920.为了给儿子找工作，我跑遍了整个县城的工厂</title>
 <guid isPermaLink="false">故事FM::56b140c6-0497-4c61-b9f3-8ce2cac83ea4</guid>
 <pubDate>Thu, 10 Dec 2026 20:51:13 +0800</pubDate>
@@ -241,6 +293,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO7168Ad6XFwUKWvVz.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1039808813&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/2f48-audiofreehighqps/D2/AC/GKwRIDoO7168Ad6XFwUKWvVz.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:04:34</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】Vol.285 资生堂起诉奥乐齐，“平替”带来的争议</title>
+<link>https://www.ximalaya.com/sound/1039758730</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1039758730</guid>
+<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[2025年，德国超市品牌奥乐齐入华后，因为独特的策略获得了一定知名度。当时我们也趁热这打铁，对奥乐齐做了较为系统的研究。因为篇幅限制，有些内容没能完整呈现。没想到一年多之后，竟然有了意想不到的契机。 2026年9月，资生堂将奥乐齐（中国）投资有限公司告上法庭，相关案由为“不正当竞争”。同为被告的还有科丽思化妆品（上海）有限公司，它为奥乐齐代工部分日化产品。外界普遍认为，这次诉讼与奥乐齐自营品牌“撞款”CPB的经典隔离霜产品有关。 大牌平替并不罕见，但是否有必要连包装也撞款？除了商标之外，品牌到底有哪些合理的手段，来保护独特设计的商业价值？世界各国的法律在处理这类纠纷时，关注的重点又有什么区别？本期知识产权101小课堂（划掉）节目，我们将基于多个案例，尝试讨论一下这些问题。 | 主播 | 约小亚、陈锐 | 鸣谢 | 崔向一，知恒(上海)律师事务所知识产权部副主任 | 时间轴 | 01:55 ]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO7ygXAWG1zQUKQqCO.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1039758730&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/390d-audiofreehighqps/F0/29/GKwRIJEO7ygXAWG1zQUKQqCO.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>47:43</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>

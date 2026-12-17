@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:44:55.463497+00:00",
-  "total_items": 105,
-  "ok_sources": 35,
+  "generated_at": "2026-12-17T06:53:22.774020+00:00",
+  "total_items": 111,
+  "ok_sources": 37,
   "total_sources": 60,
   "shows": [
     {
@@ -365,12 +365,12 @@
       "author": "有知有行"
     },
     {
-      "show": "肥话连篇",
+      "show": "资讯早7点",
       "ok": true,
       "count": 3,
-      "feed": "http://www.ximalaya.com/album/56109512.xml",
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
       "error": "",
-      "author": "肥杰"
+      "author": "王子zzz"
     },
     {
       "show": "三个火呛手",
@@ -381,20 +381,12 @@
       "author": "思宇_XgEd"
     },
     {
-      "show": "文化有限",
+      "show": "肥话连篇",
       "ok": true,
       "count": 3,
-      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "feed": "http://www.ximalaya.com/album/56109512.xml",
       "error": "",
-      "author": "文化有限"
-    },
-    {
-      "show": "All Ears English Podcast",
-      "ok": true,
-      "count": 3,
-      "feed": "https://feeds.megaphone.fm/allearsenglish",
-      "error": "",
-      "author": "Lindsay McMahon and Michelle Kaplan"
+      "author": "肥杰"
     },
     {
       "show": "半拿铁 | 商业沉浮录",
@@ -405,20 +397,20 @@
       "author": "潇磊&刘飞"
     },
     {
-      "show": "自我进化论",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/artr8kfmlmxh",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "颜晓静Athena"
-    },
-    {
-      "show": "资讯早7点",
+      "show": "All Ears English Podcast",
       "ok": true,
       "count": 3,
-      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "feed": "https://feeds.megaphone.fm/allearsenglish",
       "error": "",
-      "author": "王子zzz"
+      "author": "Lindsay McMahon and Michelle Kaplan"
+    },
+    {
+      "show": "文化有限",
+      "ok": true,
+      "count": 3,
+      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "error": "",
+      "author": "文化有限"
     },
     {
       "show": "自习室 STUDY ROOM",
@@ -429,6 +421,14 @@
       "author": "不好惹的娃娃脸"
     },
     {
+      "show": "自我进化论",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/artr8kfmlmxh",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "颜晓静Athena"
+    },
+    {
       "show": "谭立人",
       "ok": false,
       "count": 0,
@@ -437,20 +437,36 @@
       "author": "谭立人"
     },
     {
-      "show": "正经叭叭",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/t7hdrqbuxmqr",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "惊讶喜剧"
+      "show": "纵横四海",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/67531569.xml",
+      "error": "",
+      "author": "携隐Melody"
     },
     {
-      "show": "不吱声",
+      "show": "Round Table China",
+      "ok": true,
+      "count": 3,
+      "feed": "https://aezfm.meldingcloud.com/rss/program/11",
+      "error": "",
+      "author": "China Plus"
+    },
+    {
+      "show": "商业就是这样",
+      "ok": true,
+      "count": 3,
+      "feed": "http://www.ximalaya.com/album/46587439.xml",
+      "error": "",
+      "author": "商业就是这样"
+    },
+    {
+      "show": "摸鱼早报",
       "ok": false,
       "count": 0,
-      "feed": "https://feed.xyzfm.space/kqvyjmed9pj9",
+      "feed": "https://feed.xyzfm.space/p3uyn6vmyxn3",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "不吱声的三多"
+      "author": "夏昂"
     },
     {
       "show": "无聊斋",
@@ -467,22 +483,6 @@
       "feed": "https://proxy.wavpub.com/jokes-aside.xml",
       "error": "",
       "author": "不开玩笑JokesAside"
-    },
-    {
-      "show": "纵横四海",
-      "ok": true,
-      "count": 3,
-      "feed": "https://www.ximalaya.com/album/67531569.xml",
-      "error": "",
-      "author": "携隐Melody"
-    },
-    {
-      "show": "霓达故事",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "霓达播客NidaMedia"
     }
   ]
 }
