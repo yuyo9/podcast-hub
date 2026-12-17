@@ -6,13 +6,13 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:58:54 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:40:32 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：声东击西、Round Table China、All Ears English Podcast、搞钱女孩、声动早咖啡、资讯早7点、商业就是这样、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅、文化有限</itunes:summary>
+<itunes:summary>聚合节目：声东击西、All Ears English Podcast、搞钱女孩、声动早咖啡、资讯早7点、商业就是这样、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅、文化有限、疯投圈</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
 <item>
 <title>【声东击西】#413 线下特别现场：那些被毙掉的选题，异想天开的实验和我们没有想明白的问题丨十周年特别节目</title>
 <link>https://etw.fm/2234</link>
@@ -22,26 +22,6 @@
 <enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/82e61eb6-ac98-4763-92ac-89d785f34e4f.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:13:24</itunes:duration>
 <itunes:author>声东击西</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】The subscription under the hood</title>
-<guid isPermaLink="false">Round Table China::1_2766708</guid>
-<pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
-<description><![CDATA[Automakers have found a new revenue stream, and it runs through the dashboard. Heated seats, lane assist, and other features that used to be included now require a subscription, with companies arguing the technology is too costly to give away. Drivers see it differently, since their data already trains these systems and paying again to unlock them feels like a double charge. On the show: Steve, Yu]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097498243431.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1601</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Fake love targets older hearts</title>
-<guid isPermaLink="false">Round Table China::1_2766711</guid>
-<pubDate>Thu, 17 Dec 2026 09:04:00 +0000</pubDate>
-<description><![CDATA[Across China, older adults are opening their phones to messages from someone who was never born. The warmth feels real, the check-ins feel personal, and that is precisely how these AI companions are designed. The trust is engineered, the loneliness is real, and the question of protection for people who just want someone to talk to remains wide open. / Are the boundaries of relationships changing (]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097498307467.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1561</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -108,16 +88,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq-faa66c4123a8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6900</itunes:duration>
 <itunes:author>半拿铁 | 商业沉浮录</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】IN VIDEO: Hotels bet big on experiences</title>
-<guid isPermaLink="false">Round Table China::1_02766697</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<description><![CDATA[Booking a room may soon be the least interesting thing a hotel can offer. In China, hotels are luring younger customers with concert tickets, gaming experiences, and breakfast deals for locals, no overnight stay required. As consumer habits shift and competition heats up, the industry is rethinking what it's really selling. / How are China's squeeze toys going global (25:12)? On the show: Steve, F]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1097401826704.mp4" type="audio/mpeg" length="0"/>
-<itunes:duration>2296</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -264,6 +234,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【不开玩笑 Jokes Aside】275.人生如演戏，我也得客串：聊聊客串</title>
+<link>https://www.ximalaya.com/sound/1040271415</link>
+<guid isPermaLink="false">不开玩笑 Jokes Aside::91e43c42-7f16-4602-9395-e0718c2e036f</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[本期主播：豆豆、赵丽娜、啊鑫、万冰冰、刘仁铖、史炎 豆豆（小红书：@胡豆豆）（「Funtastalk」主播） 赵丽娜（小红书：@叫我赵赵赵丽娜）（「上下半场」主播） 啊鑫（小红书：@啊鑫BuglsFuture） 刘仁铖（小红书：@刘仁铖真不错） 万冰冰（小红书：@万冰冰） 史炎（@史炎nacl） 本期节目聊聊「客串」，影视剧、比赛、活动现场……在不同地方客串不同角色，豆豆曾经采访过库里？阿铖小时候一直客串花童？现场组乐队唱生日快乐歌？希望大家都可以尝试客串新身份，感受不一样的人生体验~ 时间轴： 00:03:48 客串一日店长 00:07:26 在影视剧里客串 00:12:49 在说唱比赛中客串选手 00:16:31 客串主持人 00:22:16 生活中的客串 00:44:05 作为嘉宾客串 01:01:20 那些影视作品中的客串演员 01:06:13 临时客串的角色 01:14:29 一]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_IYX7A0tAYaqTMS28.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>5458</itunes:duration>
+<itunes:author>不开玩笑 Jokes Aside</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【商业就是这样】特番｜把豆包放进车里，拢共分几步？</title>
 <link>https://www.ximalaya.com/sound/1040067961</link>
 <guid isPermaLink="false">商业就是这样::xmly_track_1040067961</guid>
@@ -380,6 +361,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO6yzdAhX40gUII_Dp.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1038856497&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/6dbd-audiofreehighqps/0F/9C/GKwRIDoO6yzdAhX40gUII_Dp.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:12:02</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【不开玩笑 Jokes Aside】274.怎么办我已经开始紧张了！！</title>
+<link>https://www.ximalaya.com/sound/1038210028</link>
+<guid isPermaLink="false">不开玩笑 Jokes Aside::01dee6b2-23f0-4839-92dd-67639981128f</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[本期主播：江梓浩、余有矿、猛哥、天一、刘仁铖、史炎 江梓浩（小红书：@江梓浩） 余有矿 （小红书：@余有矿） 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 天一（小红书：@天一 stand-up comedian） 刘仁铖（小红书：@刘仁铖真不错） 史炎（@史炎nacl） 本期节目聊聊「紧张」，主持、手术、恐高……那些听着就令人紧张的事情！猛哥一紧张坏猛就接管了！？史老师为了回交大主持都穿塑形衣了？听友离婚在猫头鹰办仪式？！紧张不完全是坏事，希望大家都能和适度的紧张做朋友~ 时间轴： 00:04:26 那些容易紧张的时刻 00:12:15 梓浩曝曾被沈清“欺负” 00:17:06 令人紧张的卡点 00:26:39 那些容易紧张的场合 00:42:24 天一主持听友离婚仪式 00:56:04 面对检查与手术时的紧张 01:02:18 对于天生恐惧事物的紧张 01:09:30 打游戏]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_LM5QxzHZvQ35Re3Q.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>7732</itunes:duration>
+<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -543,6 +535,17 @@
 <enclosure url="https://rio.xyzcdn.net/crazycapital/ep153.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>5990</itunes:duration>
 <itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【不开玩笑 Jokes Aside】273.聚是一团火、散是满天星：聊聊组团、组队</title>
+<link>https://www.ximalaya.com/sound/1035981804</link>
+<guid isPermaLink="false">不开玩笑 Jokes Aside::a4bbd4be-62cf-4cb1-8d96-5093e66d4e65</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[本期主播：那日苏、旱獭、猛哥、天一、大雄、史炎 那日苏（小红书：@小公主那日苏） 旱獭（@软糖旱獭 ） 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 天一（小红书：@天一 stand-up comedian） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「组团组队」，天一和大雄组过漫才叫“驴肉火烧”，那日苏组的摇滚乐队叫泥菩萨，团队起名真的很重要！猛哥还加入过“杀人”社？！如果是和朋友组队的话，就算是干“蠢事”也很快乐呀！ 时间轴： 00:04:59 喜剧组合 00:10:20 那日苏组摇滚乐队 00:16:31 猛哥参加“杀人”社团 00:18:40 史老师参加相声社团 00:22:00 天一参加cosplay社团 00:24:40 旱獭“被迫”参加足球队和篮球队 00:30:04 因为热爱桌游成立了公司 00:38:32 自由搏击的训练与应用 00:45]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_eMtpoV4FKiFxQej6.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>6950</itunes:duration>
+<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
