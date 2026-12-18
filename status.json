@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T13:40:21.414963+00:00",
-  "total_items": 108,
-  "ok_sources": 36,
+  "generated_at": "2026-12-18T22:38:59.398523+00:00",
+  "total_items": 105,
+  "ok_sources": 35,
   "total_sources": 60,
   "shows": [
     {
@@ -105,7 +105,7 @@
       "ok": false,
       "count": 0,
       "feed": "http://feed.tangsuanradio.com/gadio.xml",
-      "error": "源站响应超时",
+      "error": "feed 里没有可播放的音频",
       "author": "机核网"
     },
     {
@@ -169,7 +169,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://anyway.fm/rss.xml",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "error": "抓取失败：RemoteDisconnected",
       "author": "Anyway.FM"
     },
     {
@@ -381,14 +381,6 @@
       "author": "有知有行"
     },
     {
-      "show": "半拿铁 | 商业沉浮录",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/caffebreve.xml",
-      "error": "",
-      "author": "潇磊&刘飞"
-    },
-    {
       "show": "肥话连篇",
       "ok": true,
       "count": 3,
@@ -397,12 +389,12 @@
       "author": "肥杰"
     },
     {
-      "show": "资讯早7点",
+      "show": "半拿铁 | 商业沉浮录",
       "ok": true,
       "count": 3,
-      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "feed": "https://proxy.wavpub.com/caffebreve.xml",
       "error": "",
-      "author": "王子zzz"
+      "author": "潇磊&刘飞"
     },
     {
       "show": "思文，败类",
@@ -421,12 +413,28 @@
       "author": "Lindsay McMahon and Michelle Kaplan"
     },
     {
+      "show": "资讯早7点",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "error": "",
+      "author": "王子zzz"
+    },
+    {
       "show": "文化有限",
       "ok": true,
       "count": 3,
       "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
       "error": "",
       "author": "文化有限"
+    },
+    {
+      "show": "谭立人",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "谭立人"
     },
     {
       "show": "自习室 STUDY ROOM",
@@ -445,12 +453,12 @@
       "author": "根号乙，Gold_金龙鱼"
     },
     {
-      "show": "谭立人",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "谭立人"
+      "show": "不开玩笑 Jokes Aside",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
+      "error": "",
+      "author": "不开玩笑JokesAside"
     },
     {
       "show": "你，静不下来",
@@ -469,20 +477,12 @@
       "author": "携隐Melody"
     },
     {
-      "show": "不开玩笑 Jokes Aside",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
-      "error": "",
-      "author": "不开玩笑JokesAside"
-    },
-    {
-      "show": "Round Table China",
-      "ok": true,
-      "count": 3,
-      "feed": "https://aezfm.meldingcloud.com/rss/program/11",
-      "error": "",
-      "author": "China Plus"
+      "show": "姜思达",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/tdjvf7vfnbqq",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "姜思达"
     }
   ]
 }
