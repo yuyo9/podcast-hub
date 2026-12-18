@@ -6,13 +6,46 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 22:40:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:16:01 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：声东击西、All Ears English Podcast、搞钱女孩、声动早咖啡、资讯早7点、商业就是这样、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅、文化有限、疯投圈</itunes:summary>
+<itunes:summary>聚合节目：UX Coffee 设计咖、声动早咖啡、资讯早7点、声东击西、Round Table China、All Ears English Podcast、搞钱女孩、商业就是这样、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【UX Coffee 设计咖】102. 一个中年 strong man，重新定义 strong（重访曾浩）</title>
+<link>https://uxcoffee.com/episodes/102</link>
+<guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/102</guid>
+<pubDate>Sat, 19 Dec 2026 00:36:27 +0000</pubDate>
+<description><![CDATA[UX Coffee 是一档和设计师、创作者聊天的播客节目。距离我们录制第一期节目，已经过去整整十年了。从三个月前发布的第 100 期开始，我们开启了回访系列，想看看十年里，嘉宾的生活发生了怎样的变化。 有了这个回访计划之后，我第一个想到的就是曾浩。曾浩是第一期节目的嘉宾，也是我们的学长，当年我找工作的时候，他的作品集还是我的灵感来源。在这十年里，我们一直保持着联系。在我眼里，曾浩是一个精力充沛的、很有逻辑性和计划性的、典型的“别人家的孩子” 。他在大厂一路升职，有了两个可爱的孩子，买房装修，周末去滑雪骑摩托车，把生活安排得丰富多彩。但后来，曾浩遇到了一场身体上的变故，这场变故几乎动摇了他的自我认同，让他不得不第一次去面对，无法靠努力和逻辑来解决的问题。 今年10月，曾浩骑着摩托车，从西雅图一路南下，来到湾区，我们终于有机会，听他讲起他经历的漫长的黑暗隧道，以及他穿过隧道之后，看到的一路风景]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjkxMDQ1LCJ0IjoxfQ.vkwJLkLbai77x4UB8xthiK9nB5o/uxcoffee/8202442858_688679.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>51:30</itunes:duration>
+<itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】咖啡豆｜山姆鱼油涨价近八成，为何这类保健品迎来涨价潮？</title>
+<link>https://www.ximalaya.com/sound/1041914815</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1041914815</guid>
+<pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[感谢图拉斯对本期咖啡豆的支持！图拉斯小云朵随心充 （ https://sourl.co/NexAt9 ） 居家是最高67W充电器，出门化身10000mAh充电宝。内置95cm伸缩线，随拉随充自动回收。为设备充电的同时，也能为自身补电，让电量跟着生活走。 恭喜本期的咖啡豆「 肥桃 」获得由图拉斯送出的 「图拉斯小云朵随心充」 。希望在图拉斯的陪伴下，去发现记录有趣的商业现象。 山姆一款自有品牌鱼油涨价近八成，每位会员30天内限购两瓶。除了山姆，斯维诗、澳佳宝、金凯撒和汤臣倍健也相继上调了鱼油价格。鱼油为什么集体涨价？本期的咖啡豆回复就与之相关 [05:50]。你平时会买鱼油或者其他营养补充剂吗？如果是的话，你是从什么时候开始觉得自己需要保健品的？在评论区和我们一起聊聊吧。 本期还有关于名创优品、字节、OpenAI 和香港汽车市场的新动态 [01:10]，欢迎收听！ 你也可以关注早咖啡的小红书]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIW4O-YtZAHOoSAUO2ut7.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041914815&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/27b5-audiofreehighqps/26/32/GKwRIW4O-YtZAHOoSAUO2ut7.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>15:36</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【资讯早7点】1218 宇树公布“天才少年”名单、海底捞给员工发黄金奖励、湖北劲牌每周只上4.5天班</title>
+<link>https://www.ximalaya.com/sound/1041956571</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1041956571</guid>
+<pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月18日 星期五。 00:15 明年2月起，机器人将有“身份证”。（财闻） 01:02 明年或有超5000万部全新手机，用上二手存储芯片。（21世纪经济报道） 02:12 宇树公布首批“天才少年”赞助名单。（每日经济新闻） 03:17 海底捞，给员工发近亿元黄金奖励。（界面新闻） 04:16 湖北劲牌：因为AI，员工每周只上4.5天班，全员年涨薪6000元。（21世纪经济报道） � 05:20 英伟达丢的2亿美元芯片找到了。（每日经济新闻） 06:44 法拉利董事长与母争家产爆发案中案。（每日经济新闻） ️ 07:20 霍启刚当选港协暨奥委会会长。（大湾区之声） 07:45 2030年世界杯仍为48支队伍参赛。（每日经济新闻） 09:03 王菲新专辑同名艺术展开票，秒售罄。（红星新闻） � 10:00 收入英语词典的中式英语 2026年12月，《牛津英语词典》首次收录“]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIW4O-bmPAGQZ4wUO-ylU.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041956571&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6206-audiofreehighqps/09/9D/GKwRIW4O-bmPAGQZ4wUO-ylU.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>13:30</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【声东击西】#413 线下特别现场：那些被毙掉的选题，异想天开的实验和我们没有想明白的问题丨十周年特别节目</title>
 <link>https://etw.fm/2234</link>
@@ -22,6 +55,26 @@
 <enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/82e61eb6-ac98-4763-92ac-89d785f34e4f.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:13:24</itunes:duration>
 <itunes:author>声东击西</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】The subscription under the hood</title>
+<guid isPermaLink="false">Round Table China::1_2766708</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+<description><![CDATA[Automakers have found a new revenue stream, and it runs through the dashboard. Heated seats, lane assist, and other features that used to be included now require a subscription, with companies arguing the technology is too costly to give away. Drivers see it differently, since their data already trains these systems and paying again to unlock them feels like a double charge. On the show: Steve, Yu]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097498243431.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1601</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】Fake love targets older hearts</title>
+<guid isPermaLink="false">Round Table China::1_2766711</guid>
+<pubDate>Thu, 17 Dec 2026 09:04:00 +0000</pubDate>
+<description><![CDATA[Across China, older adults are opening their phones to messages from someone who was never born. The warmth feels real, the check-ins feel personal, and that is precisely how these AI companions are designed. The trust is engineered, the loneliness is real, and the question of protection for people who just want someone to talk to remains wide open. / Are the boundaries of relationships changing (]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097498307467.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1561</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -58,17 +111,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1217 武汉大雪65年之最、冰雪大世界开园、苏州下课清空教室</title>
-<link>https://www.ximalaya.com/sound/1041691327</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1041691327</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月17日 星期四。 00:15 首个国家级低温健康风险提示发布。（新华社） 01:30 消费税征收环节调整的影响。（中新经纬） 03:52 超4000万部日本手机定位信息泄露，数据安全再敲警钟。（每日经济新闻） 04:50 12306回应“铁路小站今后只停靠1分钟”。（每日经济新闻） 各地资讯： 05:43 武汉这场雪为65年来同期最大。（长江日报） 06:36 哈尔滨冰雪大世界开园。（新华社） 07:20 苏州明确下课铃响清空教室。（苏州日报） � 08:03 威尼斯提高游客住宿税，涨幅达90%。（央视新闻） � 08:57 《欢迎来龙餐馆》入围奥斯卡国际影片15强。（界面新闻） 09:42 《复联5》半天票房超2亿元。（每日经济新闻） 10:47 TVB新版《金枝欲孽》演员阵容公布。（南方日报） � 11:28 拆石膏的电锯，是如何做到只锯石膏不锯到肉的？ 电动石膏]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO-F5YAHGI9QUOcDuZ.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041691327&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/f881-audiofreehighqps/E6/4E/GKwRIUEO-F5YAHGI9QUOcDuZ.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>15:18</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【商业就是这样】Vol.286 退市的N种姿势</title>
 <link>https://www.ximalaya.com/sound/1041708457</link>
 <guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
@@ -80,6 +122,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【资讯早7点】1217 武汉大雪65年之最、冰雪大世界开园、苏州下课清空教室</title>
+<link>https://www.ximalaya.com/sound/1041691327</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1041691327</guid>
+<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月17日 星期四。 00:15 首个国家级低温健康风险提示发布。（新华社） 01:30 消费税征收环节调整的影响。（中新经纬） 03:52 超4000万部日本手机定位信息泄露，数据安全再敲警钟。（每日经济新闻） 04:50 12306回应“铁路小站今后只停靠1分钟”。（每日经济新闻） 各地资讯： 05:43 武汉这场雪为65年来同期最大。（长江日报） 06:36 哈尔滨冰雪大世界开园。（新华社） 07:20 苏州明确下课铃响清空教室。（苏州日报） � 08:03 威尼斯提高游客住宿税，涨幅达90%。（央视新闻） � 08:57 《欢迎来龙餐馆》入围奥斯卡国际影片15强。（界面新闻） 09:42 《复联5》半天票房超2亿元。（每日经济新闻） 10:47 TVB新版《金枝欲孽》演员阵容公布。（南方日报） � 11:28 拆石膏的电锯，是如何做到只锯石膏不锯到肉的？ 电动石膏]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEO-F5YAHGI9QUOcDuZ.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041691327&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/f881-audiofreehighqps/E6/4E/GKwRIUEO-F5YAHGI9QUOcDuZ.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>15:18</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【半拿铁 | 商业沉浮录】No.231 中国翡翠往事：一刀天堂，一刀地狱</title>
 <link>https://www.ximalaya.com/sound/1040851817</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::75955a44-a043-46f6-8f96-4e6169b91ede</guid>
@@ -88,6 +141,16 @@
 <enclosure url="https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq-faa66c4123a8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6900</itunes:duration>
 <itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】IN VIDEO: Hotels bet big on experiences</title>
+<guid isPermaLink="false">Round Table China::1_02766697</guid>
+<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+<description><![CDATA[Booking a room may soon be the least interesting thing a hotel can offer. In China, hotels are luring younger customers with concert tickets, gaming experiences, and breakfast deals for locals, no overnight stay required. As consumer habits shift and competition heats up, the industry is rethinking what it's really selling. / How are China's squeeze toys going global (25:12)? On the show: Steve, F]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1097401826704.mp4" type="audio/mpeg" length="0"/>
+<itunes:duration>2296</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -168,28 +231,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1215 手机少卖超4000万部、Token价格一年下降了84%、《GTA6》遭多平台禁播</title>
-<link>https://www.ximalaya.com/sound/1041270263</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1041270263</guid>
-<pubDate>Tue, 15 Dec 2026 01:29:09 +0000</pubDate>
-<description><![CDATA[今天是2026年12月15日 星期二。 00:15 银行理财大面积回撤。（21世纪经济报道） 01:15 充电宝标准升级不应让消费者反复买单。（央视网） 02:53 前11月国内手机比去年少卖超4000万部。（每日经济新闻） 03:54 智驾事故首次引入独立保险赔付，不依靠车企兜底承诺。（第一财经 ） 05:20 Token价格一年下降了84%。（第一财经） 06:20 我国劳动人口平均受教育年限上升至11.19年。（新京报） 07:08 微信：方言可以转文字了。（财联社） 各地资讯： 07:32 甘肃会宁地震已致62人遇难。 08:14 珠海到深圳⼤巴16.8元。（第一财经） � 09:05 索马里航空公司恢复航班运营。（央视新闻） � 09:37 《GTA6》遭多平台禁播。（南方都市报） 10:54 刘震云：网上关于我的视频99.9%是假的。（每日经济新闻） �‍� 抱东西爱用右手，抱]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO9lsMAIbJhAUNf8lS.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041270263&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/bafc-audiofreehighqps/B4/4A/GKwRIJEO9lsMAIbJhAUNf8lS.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>18:11</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】山姆烘焙供应商开店，国内谷子市场持续降温</title>
-<link>https://www.ximalaya.com/sound/1041100328</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1041100328</guid>
-<pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[立高食品很难靠一家店做大零售生意，当下开店的价值可能更多是展示产品和研发能力，吸引新的企业客户。 国内 55 个连锁谷店品牌的门店数量，已经比去年 1 月减少了四成以上。 此外，你会听到更多与日常生活息息相关的商业科技动态： 比亚迪微型电动车日本销售遇阻 阿里新模型引发二选一争议 乐高家族收购乐高乐园运营商 还有蜜雪冰城、华为、勃肯和奈飞的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 来源更正： 本期节目中关于谷子市场变化的相关内容，引用自《叁拾代》文章《市场下滑约30%，谷子生意还有机会吗？》。节目中将相关内容的来源表述为转载平台「澎湃新闻」，这一来源标注不够准确，现予以更正。感谢《叁拾代》提醒。原文见《市场下滑约30%，谷子生意还有机会吗？》（https://mp.weixin.qq.com/s/z1KCtkU2o]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO9Zv1AFFPTgUNOLR8.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041100328&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c0f0-audiofreehighqps/98/28/GKwRIUEO9Zv1AFFPTgUNOLR8.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>10:58</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【文化有限】Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？</title>
 <link>https://www.ximalaya.com/sound/1040844047</link>
 <guid isPermaLink="false">文化有限::854c1831-089c-46f8-931d-43a7b49f18e3</guid>
@@ -231,17 +272,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O9FnpAkKtzwUMwBlF.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1040837642&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/d222-audiofreehighqps/63/CB/GKwRIW4O9FnpAkKtzwUMwBlF.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:18:04</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【不开玩笑 Jokes Aside】275.人生如演戏，我也得客串：聊聊客串</title>
-<link>https://www.ximalaya.com/sound/1040271415</link>
-<guid isPermaLink="false">不开玩笑 Jokes Aside::91e43c42-7f16-4602-9395-e0718c2e036f</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[本期主播：豆豆、赵丽娜、啊鑫、万冰冰、刘仁铖、史炎 豆豆（小红书：@胡豆豆）（「Funtastalk」主播） 赵丽娜（小红书：@叫我赵赵赵丽娜）（「上下半场」主播） 啊鑫（小红书：@啊鑫BuglsFuture） 刘仁铖（小红书：@刘仁铖真不错） 万冰冰（小红书：@万冰冰） 史炎（@史炎nacl） 本期节目聊聊「客串」，影视剧、比赛、活动现场……在不同地方客串不同角色，豆豆曾经采访过库里？阿铖小时候一直客串花童？现场组乐队唱生日快乐歌？希望大家都可以尝试客串新身份，感受不一样的人生体验~ 时间轴： 00:03:48 客串一日店长 00:07:26 在影视剧里客串 00:12:49 在说唱比赛中客串选手 00:16:31 客串主持人 00:22:16 生活中的客串 00:44:05 作为嘉宾客串 01:01:20 那些影视作品中的客串演员 01:06:13 临时客串的角色 01:14:29 一]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_IYX7A0tAYaqTMS28.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>5458</itunes:duration>
-<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -361,17 +391,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO6yzdAhX40gUII_Dp.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1038856497&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/6dbd-audiofreehighqps/0F/9C/GKwRIDoO6yzdAhX40gUII_Dp.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:12:02</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【不开玩笑 Jokes Aside】274.怎么办我已经开始紧张了！！</title>
-<link>https://www.ximalaya.com/sound/1038210028</link>
-<guid isPermaLink="false">不开玩笑 Jokes Aside::01dee6b2-23f0-4839-92dd-67639981128f</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[本期主播：江梓浩、余有矿、猛哥、天一、刘仁铖、史炎 江梓浩（小红书：@江梓浩） 余有矿 （小红书：@余有矿） 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 天一（小红书：@天一 stand-up comedian） 刘仁铖（小红书：@刘仁铖真不错） 史炎（@史炎nacl） 本期节目聊聊「紧张」，主持、手术、恐高……那些听着就令人紧张的事情！猛哥一紧张坏猛就接管了！？史老师为了回交大主持都穿塑形衣了？听友离婚在猫头鹰办仪式？！紧张不完全是坏事，希望大家都能和适度的紧张做朋友~ 时间轴： 00:04:26 那些容易紧张的时刻 00:12:15 梓浩曝曾被沈清“欺负” 00:17:06 令人紧张的卡点 00:26:39 那些容易紧张的场合 00:42:24 天一主持听友离婚仪式 00:56:04 面对检查与手术时的紧张 01:02:18 对于天生恐惧事物的紧张 01:09:30 打游戏]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_LM5QxzHZvQ35Re3Q.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>7732</itunes:duration>
-<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -535,17 +554,6 @@
 <enclosure url="https://rio.xyzcdn.net/crazycapital/ep153.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>5990</itunes:duration>
 <itunes:author>疯投圈</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【不开玩笑 Jokes Aside】273.聚是一团火、散是满天星：聊聊组团、组队</title>
-<link>https://www.ximalaya.com/sound/1035981804</link>
-<guid isPermaLink="false">不开玩笑 Jokes Aside::a4bbd4be-62cf-4cb1-8d96-5093e66d4e65</guid>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[本期主播：那日苏、旱獭、猛哥、天一、大雄、史炎 那日苏（小红书：@小公主那日苏） 旱獭（@软糖旱獭 ） 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 天一（小红书：@天一 stand-up comedian） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「组团组队」，天一和大雄组过漫才叫“驴肉火烧”，那日苏组的摇滚乐队叫泥菩萨，团队起名真的很重要！猛哥还加入过“杀人”社？！如果是和朋友组队的话，就算是干“蠢事”也很快乐呀！ 时间轴： 00:04:59 喜剧组合 00:10:20 那日苏组摇滚乐队 00:16:31 猛哥参加“杀人”社团 00:18:40 史老师参加相声社团 00:22:00 天一参加cosplay社团 00:24:40 旱獭“被迫”参加足球队和篮球队 00:30:04 因为热爱桌游成立了公司 00:38:32 自由搏击的训练与应用 00:45]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_eMtpoV4FKiFxQej6.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>6950</itunes:duration>
-<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -937,17 +945,6 @@
 <enclosure url="https://chrt.fm/track/6AGABB/r.typlog.com/eyJzIjozNTIsImUiOjg2NTMwLCJ0IjoxfQ.VYoujhDyu7i12pxy864snb_tFEU/pythonhunter/8226494223_026583.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:27:05</itunes:duration>
 <itunes:author>捕蛇者说</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【UX Coffee 设计咖】99. 与其在 AI 宇宙里画大饼，我更想在非遗世界里做学徒（「三生万序」策展人花花）</title>
-<link>https://uxcoffee.com/episodes/99</link>
-<guid isPermaLink="false">UX Coffee 设计咖::https://uxcoffee.com/episodes/99</guid>
-<pubDate>Fri, 27 Feb 2026 01:59:11 +0000</pubDate>
-<description><![CDATA[两个月前，Hoka 和 Riceman 回上海度假，在前滩太古里商场偶然走进了一个非遗展览。 不同于传统博物馆里的非遗展，这里除了精致的大师作品，也有很多让非遗贴近日常生活的尝试：风趣的大漆现代画、轻盈的女书刺绣、女书造型的首饰，还有李子柒登上春晚时穿的植物染礼服。 看完展览，来自东北的「结账阿姨」热情地跟我们搭话，突然说策展人是她女儿，此刻就在展厅里。就这样，我们见到了花花。 见面才发现，花花和我们是同龄人，这是她第一次办展览。在这之前，她和我们一样是打工人，做的是 marketing，不是艺术科班出身，也不是非遗专家，从事非遗至今只有两年。开始策展时，花花不认识任何一个来参展的非遗大师，没有任何场地资源，只有一个她和大学毕业生组成的三人小团队。 这就让我们很好奇，一个策展「素人」，怎样从零到一地做出来了这个非遗展览？ 节目里提到的部分展品 （图右）漆画《双休日》（吕晓慧） 大漆茶具套装]]></description>
-<enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjg2MzQ0LCJ0IjoxfQ.Grm4PgC1PIBAzA5vYKVCP4xpa2I/uxcoffee/8227843459_014566.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>53:14</itunes:duration>
-<itunes:author>UX Coffee 设计咖</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
