@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 22:38:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:55:44 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、声东击西、All Ears English Podcast、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅、文化有限</itunes:summary>
+<itunes:summary>聚合节目：Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、声东击西、All Ears English Podcast、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/cd/70/21cd70cc-dcfc-92b9-a9ea-4a5157c51492/mza_7676498698769175882.jpeg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/cd/70/21cd70cc-dcfc-92b9-a9ea-4a5157c51492/mza_7676498698769175882.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【Steve说】史蒂夫说482期 - 如果你是一颗种子，愤怒就是破土而出的力量</title>
+<link>https://steveshuo.com/484</link>
+<guid isPermaLink="false">Steve说::c5a51789-7dd5-43df-b71d-b1aaf191923d</guid>
+<pubDate>Sat, 19 Dec 2026 11:00:00 +0800</pubDate>
+<description><![CDATA[This episode is dedicated to Jacky Liang 本期节目我受到播客《一块心病》主播王丫米的邀请，围绕愤怒这种情绪进行了心理科普分享，具体话题包括： 2:01 愤怒是“重要性标志情绪”：我们只对在乎的事愤怒 5:44 主动型与被型愤怒：被阻碍的愤怒与保护欲触发的愤怒 9:19 有规则撑腰才能愤怒，没有规则的时候呢？ 18:08 不愤怒的代价：关系里被“邀请”着让渡利益 30:02 谦让被文化奖励，却让人丧失自由与机会 42:14 不敢愤怒是成长环境的适应结果 55:31 生活里缺少建设性愤怒的示范，大众对愤怒普遍羞耻 64:22 关键区分：要避免破坏性表达，而非源头“我在意”的动机 72:06 抑郁是愤怒转向自身吗？不被允许的野心变成自我挑剔 节目里提到的拳击x心理社群INNER WILD是我在上海创办的线下社群，也是中国首个将拳击和心理成长相结合，以个人成]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/c5a51789-7dd5-43df-b71d-b1aaf191923d.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:22:21</itunes:duration>
+<itunes:author>Steve说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【UX Coffee 设计咖】102. 一个中年 strong man，重新定义 strong（重访曾浩）</title>
 <link>https://uxcoffee.com/episodes/102</link>
@@ -632,17 +643,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO0u5aBYV76AT9If7-.m4a?channel=rss&amp;album_id=67531569&amp;track_id=1033283651&amp;uid=403479618&amp;jt=https://podcast.xmcdn.com/storages/5009-audiofreehighqps/28/CE/GKwRIMAO0u5aBYV76AT9If7-.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3:10:43</itunes:duration>
 <itunes:author>纵横四海</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Steve说】史蒂夫说479期 - 我们都可能被PUA，或者PUA别人 | 反情感操纵心理科普</title>
-<link>https://steveshuo.com/481</link>
-<guid isPermaLink="false">Steve说::e27c0946-5db3-4ed4-bf07-bc9b60604499</guid>
-<pubDate>Sun, 15 Nov 2026 22:00:00 +0800</pubDate>
-<description><![CDATA[本期节目是我的单口，是对情感操纵行为的心理学科普。有别于大部分的防PUA科普，我的着眼点不在那些最严重的典型案例上，而是回到日常生活里，去和你一起看见所有关系里都有可能散布着难以识别的情感操纵行为。在绝大部分情况下，操纵者不一定有明确的恶意，但有没有恶意和有没有操纵是两回事，因此搞清楚情感操纵的细节，尤其是看清这是一件我们每个人都有可能去做的事情，是有效应对情感操纵的重要步骤。 本期节目具体话题包括： 0:30 当前反情感操纵科普的漏洞：只看最严重案例 6:28 一个暴论：每个人都有可能被PUA，也有可能PUA别人 10:09 所有关系里都有权力博弈，但博弈方式有健康与不健康之分 14:01 情感操纵的本质：抢夺对现实的解释权 17:20 情感操纵的六大常见行为 27:11 什么样的人容易在关系博弈里失权？ 31:32 如何判断自己被情感操纵了？ 46:18 中式批判式教育为我们被操纵打下]]></description>
-<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/e27c0946-5db3-4ed4-bf07-bc9b60604499.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1:24:01</itunes:duration>
-<itunes:author>Steve说</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
