@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:56:56 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 17:29:25 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM</itunes:summary>
+<itunes:summary>聚合节目：没理想编辑部、All Ears English Podcast、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【没理想编辑部】Vol.247 年终消费盘点！我的钱是如何被大风刮走的？</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1054675</link>
+<guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/71ef176003d6240764b4d97023652453f276b7e6</guid>
+<pubDate>Sat, 19 Dec 2026 21:59:12 +0800</pubDate>
+<description><![CDATA[💳年底了，又该聊聊这一年的消费盘点了。 每年到这个时候，总是会对着账单，大吃好几惊。明明是自己花的钱，怎么一笔笔的都没印象了呢？大风是怎么刮走我的钱的呢？ 👆收听指北💰 01:19 2026消费基调：怎么又花了这么多钱？！ 07:56 出国旅游的机票，竟然回本了 12:59 冤枉钱Top 1：有些漂亮饭我真的想报警 27:50 买车了，可以在车里向所有不文明人比中指 39:17 你舍得为哪种感受付费？ 50:46 莫名其妙的好物分享：babycare山茶花一次性内裤、Cabeau按压充气腰垫、卡姿兰眼线笔、肌酸 🎤本期主播：Jiarui、荞木、叶叶子、林蓝 🎵BGM：So Easy (To Fall in Love)-Olivia Dean; NAVER-Loco ✂️剪辑：香蕉 👏🏻欢迎关注🍠@没理想的编辑们]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/84f40083-b60f-45f5-8e5a-815aa2dfbde7.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>55:32</itunes:duration>
+<itunes:author>没理想编辑部</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE: Which or Where? Let's Make Relative Clauses Simple!</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -742,17 +753,6 @@
 <enclosure url="https://media.fom.fm/audio/uploads/928e3f55-74ac-4fff-b00b-8cf81bb00109.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1781</itunes:duration>
 <itunes:author>Full of Mind</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【没理想编辑部】Vol.244 如何成为吃喝拉撒专家？</title>
-<link>https://shop.vistopia.com.cn/article?article_id=1040325</link>
-<guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/6d56594fb269fad816481b6362c8e609513ee60c</guid>
-<pubDate>Sat, 31 Oct 2026 22:29:11 +0800</pubDate>
-<description><![CDATA[🍜最近“大水理论”风靡社交媒体，我们非常赞同，感觉是时候要踏足养生领域了（bushi）。 随着年纪增长，开始意识到身体不是消耗品，需要我们的细心维护。身体健康，也需要付出很多日复一日的努力。 发布本期的时候，我们正在全员出差广州，过着不稳定的打工生活，再次感受到养生的重要性！ 👆收听指北💦 01:50 大家都卷不动了，想活得更久一点 15:21 年纪渐长，开始理解溢价生活用品 21:04 身体突然出问题，意味着要改变生活方式了 23:00 吃喝tips：肠胃是人的第二大脑！ 31:06 拉撒tips：大水理论与大💩理论 37:56 护肤tips：人不仅需要被爱，还需要被晒 52:44 为什么都开始测血糖了？ 54:50 诸位难道都没点垃圾爱好吗？！ 💡“吃喝拉撒专家”说法来自这里👇 🎤本期主播：Jiarui、荞木、胡蝶、林蓝 🎵BGM：季候风-王菲；Love so big it hurts]]></description>
-<enclosure url="http://cdn5.vistopia.com.cn/be628c8b-4d25-4c79-864f-c641a3843f17.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>01:04:50</itunes:duration>
-<itunes:author>没理想编辑部</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
