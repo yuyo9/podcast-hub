@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:55:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:56:56 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、声东击西、All Ears English Podcast、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM、字谈字畅</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink、自习室 STUDY ROOM</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/cd/70/21cd70cc-dcfc-92b9-a9ea-4a5157c51492/mza_7676498698769175882.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/cd/70/21cd70cc-dcfc-92b9-a9ea-4a5157c51492/mza_7676498698769175882.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE: Which or Where? Let's Make Relative Clauses Simple!</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::ef32748a-e957-11f1-81a7-33ea4e3f2549</guid>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE3894430877.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1349</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【Steve说】史蒂夫说482期 - 如果你是一颗种子，愤怒就是破土而出的力量</title>
 <link>https://steveshuo.com/484</link>
@@ -66,6 +77,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O-bmPAGQZ4wUO-ylU.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041956571&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6206-audiofreehighqps/09/9D/GKwRIW4O-bmPAGQZ4wUO-ylU.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>13:30</itunes:duration>
 <itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：冰箱里的生肉，和消失的爸妈</title>
+<link>https://www.ximalaya.com/sound/1041854550</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1041854550</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 新的文字闯关游戏来啦 本次的故事《找爸爸》 主打的是家庭悬疑探案风格 一张字迹发抖的纸条 一觉醒来无人的家 满屋挥之不去的酒味 还有从外面锁死的主卧房门 爸妈为何在一夜之间不见踪影？ “肉在冰箱，别乱翻” “今天不上学…记得吃药” 看似平淡的日常下 却充满着诡异与违和 那个完全空白的“昨天” 究竟发生了什么？ BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIO-TaNAkRzigUOrYBk.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1041854550&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/4e4c-audiofreehighqps/FE/A3/GKwRIJIO-TaNAkRzigUOrYBk.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:18:19</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -190,17 +212,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE 2739: Is Being an Influencer a Real Job?</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::ab860f62-e957-11f1-a865-b74ce6f71ca8</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE4556252393.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1375</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【字谈字畅】#297：「阿文还是真爱」</title>
 <link>https://www.thetype.com/typechat/ep-297/</link>
 <guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat297-update.mp3</guid>
@@ -274,6 +285,17 @@
 <enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3138</itunes:duration>
 <itunes:author>故事FM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】志怪故事：枫树夜猿愁自断，女萝山鬼语相邀</title>
+<link>https://www.ximalaya.com/sound/1039962682</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1039962682</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 / 老张 志怪系列继续！ 在古人的故事里 鬼神精怪不只用来吓人 它更是一面照妖镜 既照苍生万物，也照人心痴怨 本期节目 有邂逅古代笔仙的致富迷局 有恋爱脑千金死而复生猛烈追爱 还有人类cos狐仙的反向操作 … 故事分别是—— 驱狐僧人 / 碧澜堂 / 狂生 / 伪托狐女 / 鄂州南市女 / 赵旭 / 逞勇遭辱 BGM：猜灯谜 - 麦振鸿]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIO8Bu5AZbMKAUKuNJl.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1039962682&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/c59a-audiofreehighqps/3A/90/GKwRIaIO8Bu5AZbMKAUKuNJl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>54:53</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -383,6 +405,17 @@
 <enclosure url="http://cdn5.vistopia.com.cn/e457c168-304a-490b-9914-632144e7f4f5.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>01:11:13</itunes:duration>
 <itunes:author>看理想电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】都市怪谈：日式恐惧！危险的好奇心与诡异的右鞠躬</title>
+<link>https://www.ximalaya.com/sound/1037882667</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1037882667</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘总 都市怪谈系列！ 这次我们聚焦日本的2ch论坛 东亚的恐怖色彩往往更加幽微 阴暗的、带着恶意的…… 深夜的山林中 举行着某种仪式的女子 平常的卧室里 突然想起的招鬼仪式…… 恐怖预警！ 胆子小的宝建议白天收听！ 高能预警：本期节目涉及部分残酷的剧情，包括动物或孩童受伤或死亡、精神创伤及恐怖或血腥描写，容易引发不适，请大家酌情收听。 故事来源：2ch论坛 故事名：《危险的好奇心》、《右鞠躬》 BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIRwO5txOAY0NSQUGQwHi.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1037882667&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/7d75-audiofreehighqps/E7/E8/GKwRIRwO5txOAY0NSQUGQwHi.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>53:34</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
