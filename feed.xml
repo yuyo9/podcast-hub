@@ -6,13 +6,79 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 20 Dec 2026 22:08:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 06:54:49 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：来都来了 | 听了再走、没理想编辑部、All Ears English Podcast、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、声动早咖啡、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、疲惫娇娃 CyberPink</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、声东击西、纵横四海、肥话连篇、声动早咖啡、商业就是这样、来都来了 | 听了再走、没理想编辑部、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside、搞钱女孩</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2742: As Long As You Listen Today, You'll Learn These Phrases</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::10828f66-eed6-11f1-aeb6-b7e8fec1732c</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE5634102063.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1484</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声东击西】#414 梁杰财案背后，少年司法的两难与美国社会的困局</title>
+<link>https://etw.fm/2235</link>
+<guid isPermaLink="false">声东击西::76591355-ad38-40a5-bff3-c15067034c41</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0800</pubDate>
+<description><![CDATA[12 月 18 日，哀悼者涌入纽约布鲁克林，参加一位素未谋面的华人厨师——梁杰财——的葬礼。他在几周前于下班回家的途中遭到三名未成年人的袭击，最终不治身亡。而他原本已经买好了回国的机票，准备与年迈的母亲和 11 岁的儿子团聚。 哀悼者为梁杰财悲伤，也为说共同面对的治安问题感到愤怒。人们密切关注导致梁杰财死亡的三名施暴者会面临什么样的司法处理和审判，这三名施暴者分别是 17 岁、15 岁和 12 岁。 严刑峻法能否遏制青少年犯罪？过去半个世纪，美国为何在保护与惩罚之间反复摇摆？那些最终走上犯罪道路的孩子，又是如何在家庭、社区与司法体系中一步步失去支持的？本期节目，我们邀请到北京师范大学刑法学副教授劳佳琦，从梁杰财案出发，聊聊这个问题背后的两难，以及为何它总是会成为一个政治问题；以及在愤怒之后，我们该怎样理解这几个几乎没有标准答案的难题。 本期人物 劳佳琦，北京师范大学刑法学副教授 徐涛，声动]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/76591355-ad38-40a5-bff3-c15067034c41.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:17:04</itunes:duration>
+<itunes:author>声东击西</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【纵横四海】EP91普通人如何穿越经济周期？从经济学中寻找人生的最优解</title>
+<link>https://www.ximalaya.com/sound/1042219755</link>
+<guid isPermaLink="false">纵横四海::xmly_track_1042219755</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description><![CDATA[本期节目由华夏基金与《纵横四海》联合制作，是《Mini MBA》系列第四期：经济学的思维方式。 明天考物理，今晚男朋友约你出去。你说要复习，他幽幽地问：“物理难道比我更重要吗？” 学了经济学，你就可以坦然地回答：“接下来这两个小时，是的。” 我们拥有的钱、时间和精力都是有限的。这个世界上值得做的事情又实在太多了。所以，比起问“这件事情值不值得做”，我们更应该问自己，“为了做这件事情，我愿意放弃什么？” 投资也是一样。比起不断猜测时点、追逐热点，更重要的是认清自己的目标和约束，衡量每个选择背后的成本与收益。借助专业分工参与社会价值创造，建立一套适合自己、能够长期执行和定期检视的投资计划，我觉得，这才是真正把经济学的思维方式用在了投资上。 这期我们一起读《经济学的思维方式》，聊聊 10 个思维方式的转变 。从日常生活中的取舍，到职业发展、投资理财，再到如何理解我们正在经历的经济周期。 希望听完]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEO-u0RBKfXlwUPbLWS.m4a?channel=rss&amp;album_id=67531569&amp;track_id=1042219755&amp;uid=403479618&amp;jt=https://podcast.xmcdn.com/storages/adde-audiofreehighqps/D3/1D/GKwRIUEO-u0RBKfXlwUPbLWS.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>2:40:49</itunes:duration>
+<itunes:author>纵横四海</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【肥话连篇】寒冷的冬天，更要过热气腾腾的日子｜VOL.253</title>
+<link>https://www.ximalaya.com/sound/1042683282</link>
+<guid isPermaLink="false">肥话连篇::xmly_track_1042683282</guid>
+<pubDate>Sun, 20 Dec 2026 23:30:00 +0000</pubDate>
+<description><![CDATA[2026年的最后一次生活分享啦，希望大家这个冬天都能过得又暖和又幸福～明年也要继续热爱生活哦！ 将会听到： 【适合窝在沙发看的好作品】 00:01:23 《信号1&2》 - 如果悬疑刑侦剧有教材，这部就是教科书 00:23:35 《我的有罪之人》 - 谁说骑白马的不能是女骑士！磕一段别样的爱情吧～ 00:33:13 《现在就出发4》 - 都第四季了依然让我笑到打鸣 【值得大快朵颐的美食】 00:41:12 广州达扬原味炖品 - 椰子里炖鸡，蒸笼边喝汤 00:54:09 四吉饭店 - 冬天来点下酒菜，让人念念不忘的酥软牛肉和滑嫩岩团 01:05:57 觅弄堂炸鸡 - 炸鸡爱好者打开新世界，没花活儿的老式炸鸡很奇妙 01:13:30 兴国宾馆水果蛋糕 - 第一次吃奶油着了迷，老辈子的手艺含金量确实高 【增加冬日幸福感的好物】 01:23:12 59.9元的打底衫 - 肥杰终于招了，仿羊绒质感性]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIMAO_YkLAuG5FgUQp5xx.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1042683282&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/727c-audiofreehighqps/38/DB/GKwRIMAO_YkLAuG5FgUQp5xx.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:39:32</itunes:duration>
+<itunes:author>肥话连篇</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】从淘宝起家的 TWOI，怎么就成为了「女装界的泡泡玛特」？</title>
+<link>https://www.ximalaya.com/sound/1042682384</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1042682384</guid>
+<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[关于 2026 年的商业世界，哪些变化真正走进了你的生活？欢迎花几分钟填写这份《早咖啡 2026 商业体感小问卷》，分享你这一年的真实观察和生活体验。 你的选择和分享，将会成为 2027 年 1 月 29 日上线 的年末特调的一部分。我们也准备了一些年末小礼物，会随机送给参与问卷的咖啡豆们。 早咖啡年末特调，期待你的参与！ 问卷链接 ：https://sourl.co/pSW7e7 从淘宝起家的国产女装品牌 TWOI，今年双十一期间一场直播的成交额就突破了 6 亿元，登上了抖音服饰内衣品牌榜第一名。他们原价几十块的发夹，一度在二手平台被炒到四百多。快闪店原价一分钱的入场资格，也被黄牛炒到了 200 元。这个品牌为什么最近一两年吸引了如此高的关注？它又为什么会被外界称为「女装界的泡泡玛特」？本期轻解读就与之相关 [06:58]。你如何看待这个风头正劲的女装品牌？你衣柜里回购次数最多的是哪个品]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO_YbEAIGc_gUQpmTh.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1042682384&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/0621-audiofreehighqps/C7/4D/GKwRIJEO_YbEAIGc_gUQpmTh.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>17:29</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】商业小样55 | A股为什么有午休？</title>
+<link>https://www.ximalaya.com/sound/1042719036</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1042719036</guid>
+<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[前段时间，美股部分交易所开始推行23小时交易制的消息，在A股市场也引发了关注。这似乎是真正意义上的“资本永不眠”，那么为什么包括A股在内、亚洲多地的证券交易所依然保留了午休呢？本期节目，我们就介绍一下这个神奇的“交易生物钟”是如何形成的。 | 主播 | 肖文杰、约小亚 | 延伸资料 | Wikipedia-上海证券交易所 沪深两市关于调整交易时间的通知 香港交易所考虑取消午休，引发部分券商质疑得不偿失 The Business Times-The unhurried lunch returns for brokers 23-Hour Stock Market: What Extended Hours Mean for Traders | 后期制作 | 潘鑫 | 声音设计 | 刘三菜 | 收听方式 | 你可以通过小宇宙、苹果播客、Spotify、喜马拉雅、网易云音乐、QQ音乐、荔枝、豆瓣等平]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:08</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【来都来了 | 听了再走】No. 316 - 2027，如何过上你想要的生活？ Let’s显化！</title>
 <link>https://www.ximalaya.com/sound/1042390671</link>
@@ -91,17 +157,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：冰箱里的生肉，和消失的爸妈</title>
-<link>https://www.ximalaya.com/sound/1041854550</link>
-<guid isPermaLink="false">TSP怪奇档案::xmly_track_1041854550</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 新的文字闯关游戏来啦 本次的故事《找爸爸》 主打的是家庭悬疑探案风格 一张字迹发抖的纸条 一觉醒来无人的家 满屋挥之不去的酒味 还有从外面锁死的主卧房门 爸妈为何在一夜之间不见踪影？ “肉在冰箱，别乱翻” “今天不上学…记得吃药” 看似平淡的日常下 却充满着诡异与违和 那个完全空白的“昨天” 究竟发生了什么？ BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIO-TaNAkRzigUOrYBk.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1041854550&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/4e4c-audiofreehighqps/FE/A3/GKwRIJIO-TaNAkRzigUOrYBk.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:18:19</itunes:duration>
-<itunes:author>TSP怪奇档案</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【声东击西】#413 线下特别现场：那些被毙掉的选题，异想天开的实验和我们没有想明白的问题丨十周年特别节目</title>
 <link>https://etw.fm/2234</link>
 <guid isPermaLink="false">声东击西::82e61eb6-ac98-4763-92ac-89d785f34e4f</guid>
@@ -146,6 +201,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【商业就是这样】Vol.286 退市的N种姿势</title>
+<link>https://www.ximalaya.com/sound/1041708457</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
+<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[11月底，连续出现三条关于退市的新闻：爱奇艺收到纳斯达克的退市警告信；恒大汽车被港交所除牌；ST卓然称为上证科创板第一家“市值退市”的公司。这触发我们关注证券市场上一个容易被忽视的环节：退市。被忽视不等于不重要，退市制度是主流交易所建立信任的重要一环，如果没有严格的退市制度，那么在主流交易所上市这件事本身，就没那么稀缺。 但是，退市制度的建立本身，并没有想象中那么容易。处理不慎，也会危及一个市场的根本。 | 主播 | 肖文杰、约小亚 | 时间轴 | 01:18 美股每年约10%的公司退市 07:13 多数交易所不考核盈利，除了A股 09:14 既然股价高低不代表公司好坏，为什么要设“1元退市线”？ 11:50 震撼香港股市的2002年仙股事件 19:56 0.5港元退市线的确立过程，形同菜市场砍价 26:38 对囚徒困境毫无感知的决策层 29:00 为什么5亿成交额能蒸发109亿市值 34]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIDoO-HbQAeBrhgUOeiSW.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1041708457&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/bf57-audiofreehighqps/90/2F/GKwRIDoO-HbQAeBrhgUOeiSW.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:49</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【半拿铁 | 商业沉浮录】No.231 中国翡翠往事：一刀天堂，一刀地狱</title>
 <link>https://www.ximalaya.com/sound/1040851817</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::75955a44-a043-46f6-8f96-4e6169b91ede</guid>
@@ -157,17 +223,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE 2740: You'll REALLY Get Into This Episode</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::c2c30900-e957-11f1-b252-531d08e6c701</guid>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE3766682154.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1234</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【疲惫娇娃 CyberPink】094｜可能的爱：我们看的是同一个月亮吗？Possible Love: Under the Same Moon</title>
 <link>https://cyberpinkfm.xyz/episodes/094-possible-love</link>
 <guid isPermaLink="false">疲惫娇娃 CyberPink::https://cyberpinkfm.xyz/episodes/094-possible-love</guid>
@@ -176,17 +231,6 @@
 <enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo5MTAzMiwidCI6MX0.g3UN3I8b3D0TPzxqY4byumRMsW0/cyberpinkfm/8202601965_446434.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:05:02</itunes:duration>
 <itunes:author>疲惫娇娃 CyberPink</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】全球最大的乐器制造商，为什么做起了舞台视觉的生意？</title>
-<link>https://www.ximalaya.com/sound/1041406120</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1041406120</guid>
-<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[《复仇者联盟5》将于 12 月 16 日全球领先上映！ 时隔七年，漫威电影宇宙将迎来迄今规模最大的英雄跨界集结。复仇者联盟、X 战警、神奇 4 侠和雷霆特工队等英雄们打破宇宙壁垒，首度汇聚大银幕。面对不同宇宙相互碰撞、走向毁灭的危机，英雄们将如何抉择？奥斯卡得主小罗伯特·唐尼也将以全新身份回归，饰演强大又迷人的反派角色「毁灭博士」杜姆。新老英雄命运交织，正邪格局重新洗牌。欢迎大家走进影院，共赴一场跨越七年的英雄之约。也希望大家能够和我们一起，尊重正版、保护原创。 全球最大的乐器制造商雅马哈，花费近 3 亿美元，收购了一家名字叫做 Disguise 的视觉科技公司。根据介绍，全球超过九成的一线艺人，都在巡演中与 Disguise 进行了合作，包括泰勒·斯威夫特、碧昂斯还有酷玩乐队等等。从钢琴、合成器到专业音响，长期围绕着声音做生意的雅马哈，为什么会想要收购这样一家专攻舞台视觉的公司？本期轻解]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO9v_FAHiVqwUN4OTg.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041406120&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/0914-audiofreehighqps/22/62/GKwRIUEO9v_FAHiVqwUN4OTg.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>16:16</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -278,6 +322,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【商业就是这样】特番｜把豆包放进车里，拢共分几步？</title>
+<link>https://www.ximalaya.com/sound/1040067961</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1040067961</guid>
+<pubDate>Fri, 11 Dec 2026 02:00:00 +0000</pubDate>
+<description><![CDATA[这是《商业就是这样》与全新梅赛德斯-奔驰长轴距GLE SUV联合推出的特别系列节目“气度之约，越见从容”。我们将前往5座城市，访谈5位技术企业的创办者、管理者，聊聊他们所处的技术浪潮、产业环境，以及身处其中的判断与选择。本期节目，我们来到北京中关村，访谈火山引擎汽车行业副总裁、具身智能工程院院长杨立伟。 大语言模型对我们生活的渗透已经不用多说，在车上的体现就是，在越来越多的车上，你可以通过语音和车载的大模型对话，提问、操控车上的各种功能。这已经成为非常重要的车上人机交互模式。这辆全新长轴距GLE SUV上的一个特点就是融合了豆包AI大模型。而杨立伟的团队就负责和奔驰的这一合作。但一个朴素的好奇是：把大模型装到车上，到底和装到你的手机上，有什么不同？以及，中国最成功的互联网公司之一，和最成功的豪华车品牌之一，两者的合作需要克服哪些挑战，需要对自己原本的做事方式做哪些调整？ *此处案例仅限测试]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIO8HDTAW9VUwUK-MbG.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1040067961&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/fd63-audiofreehighqps/77/D4/GKwRIJIO8HDTAW9VUwUK-MbG.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>49:33</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【故事FM】E920.为了给儿子找工作，我跑遍了整个县城的工厂</title>
 <guid isPermaLink="false">故事FM::56b140c6-0497-4c61-b9f3-8ce2cac83ea4</guid>
 <pubDate>Thu, 10 Dec 2026 20:51:13 +0800</pubDate>
@@ -285,17 +340,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3138</itunes:duration>
 <itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【TSP怪奇档案】志怪故事：枫树夜猿愁自断，女萝山鬼语相邀</title>
-<link>https://www.ximalaya.com/sound/1039962682</link>
-<guid isPermaLink="false">TSP怪奇档案::xmly_track_1039962682</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 / 老张 志怪系列继续！ 在古人的故事里 鬼神精怪不只用来吓人 它更是一面照妖镜 既照苍生万物，也照人心痴怨 本期节目 有邂逅古代笔仙的致富迷局 有恋爱脑千金死而复生猛烈追爱 还有人类cos狐仙的反向操作 … 故事分别是—— 驱狐僧人 / 碧澜堂 / 狂生 / 伪托狐女 / 鄂州南市女 / 赵旭 / 逞勇遭辱 BGM：猜灯谜 - 麦振鸿]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIO8Bu5AZbMKAUKuNJl.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1039962682&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/c59a-audiofreehighqps/3A/90/GKwRIaIO8Bu5AZbMKAUKuNJl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>54:53</itunes:duration>
-<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -419,17 +463,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【TSP怪奇档案】都市怪谈：日式恐惧！危险的好奇心与诡异的右鞠躬</title>
-<link>https://www.ximalaya.com/sound/1037882667</link>
-<guid isPermaLink="false">TSP怪奇档案::xmly_track_1037882667</guid>
-<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘总 都市怪谈系列！ 这次我们聚焦日本的2ch论坛 东亚的恐怖色彩往往更加幽微 阴暗的、带着恶意的…… 深夜的山林中 举行着某种仪式的女子 平常的卧室里 突然想起的招鬼仪式…… 恐怖预警！ 胆子小的宝建议白天收听！ 高能预警：本期节目涉及部分残酷的剧情，包括动物或孩童受伤或死亡、精神创伤及恐怖或血腥描写，容易引发不适，请大家酌情收听。 故事来源：2ch论坛 故事名：《危险的好奇心》、《右鞠躬》 BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIRwO5txOAY0NSQUGQwHi.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1037882667&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/7d75-audiofreehighqps/E7/E8/GKwRIRwO5txOAY0NSQUGQwHi.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>53:34</itunes:duration>
-<itunes:author>TSP怪奇档案</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【声东击西】#412 沈从乐：十年间城市的变身和未来丨十周年特别节目</title>
 <link>https://etw.fm/2233</link>
 <guid isPermaLink="false">声东击西::4b4237a9-3ed6-49b1-b00b-54bc6cd2176c</guid>
@@ -538,17 +571,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【肥话连篇】不快乐的根源，藏在我们的想法里｜VOL.250</title>
-<link>https://www.ximalaya.com/sound/1036514939</link>
-<guid isPermaLink="false">肥话连篇::xmly_track_1036514939</guid>
-<pubDate>Sun, 29 Nov 2026 23:30:00 +0000</pubDate>
-<description><![CDATA[上一期不是跟大家说我俩最近的生活不是很顺利，积累了不少负面情绪嘛。我俩也非常努力想要去积极地改善自己的情绪，为此进行了好几次关于“我们究竟为什么不快乐”的探讨。发现除了生活里出现的具体困难会影响我们的情绪外，其实很多长期存在或者经常出现的让我们不快乐的原因，是各自一些特有的想法导致的。甚至有时候一些困难之所以在我们的世界里格外难，仔细想想其实正是因为我们特殊的想法才增加了那种痛苦情绪。 我俩讨论了这个洞察后觉得很受用，所以这期想跟大家分享那些让我俩各自不快乐的一些想法，一方面希望通过这种探讨把这个新的思考模式传递给大家，另一方面我俩的这些想法保不齐大家也会有共鸣，可能我们一分析大家也会通透一些。 我们很希望自己能够改变这些困住我们、让我们不快乐的想法，也很希望大家如此，咱们都不被想法困住，过得通透和快乐一些～ 【 本期BGM：《Funko Panko》 by IamDayLight 】]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO4dkkAff71wUD7eOH.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1036514939&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/5620-audiofreehighqps/53/C6/GKwRIUEO4dkkAff71wUD7eOH.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:08:00</itunes:duration>
-<itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【没理想编辑部】Vol.246 退出优绩竞争，畅享废物人生</title>
 <link>https://shop.vistopia.com.cn/article?article_id=1048925</link>
 <guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/6347ec818fbc5b82d85d8bdc1273e842b6ff4a04</guid>
@@ -589,17 +611,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_DJUjN6rKrMDTdgz3.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>4519</itunes:duration>
 <itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声东击西】#411 钟淑如：生死存亡的菜市场，和我们与食物的关系丨十周年特别节目</title>
-<link>https://etw.fm/2232</link>
-<guid isPermaLink="false">声东击西::486d1fea-dd57-4ff1-8de9-cfea1f9de16a</guid>
-<pubDate>Thu, 26 Nov 2026 18:15:00 +0800</pubDate>
-<description><![CDATA[十年间，我们的餐桌是更丰富了，还是更单调了？本期节目是声东击西「十周年」特别系列的第七期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。本期和上一期「十周年」特别节目有一些关联：农村和小农的变化，其实正通过菜市场，和每一个城市人的日常连在了一起。 在广州，菜市场从 2017 年的六百多个，减少到如今不足四百个，按不完全统计，每年有三十多个消失。与此同时，我们动动手指，就能买到云南的菌子、春天的香椿，广东人餐桌上的菜心，也可能是宁夏种出来的。买菜越来越方便，我们的餐桌，是更丰富了，还是更单调了？ 本期的嘉宾钟淑如，是一位长期研究中国菜市场的人类学者。2014 年，一颗买到的臭海胆，让她开始好奇：在超市不断扩张的背景下，为什么菜市场始终没有消失？十年间，她的田野调查从海南延伸到全]]></description>
-<enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/486d1fea-dd57-4ff1-8de9-cfea1f9de16a.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1:16:53</itunes:duration>
-<itunes:author>声东击西</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -775,17 +786,6 @@
 <enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo4OTgzMywidCI6MX0.p6wCYEqa-A8vVVp8wKFeeFcsc4k/chizaogengxin/8209942018_431605.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>48:24</itunes:duration>
 <itunes:author>迟早更新</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【纵横四海】EP88 史上最强播客/读书笔记？</title>
-<link>https://www.ximalaya.com/sound/1017298032</link>
-<guid isPermaLink="false">纵横四海::xmly_track_1017298032</guid>
-<pubDate>Mon, 21 Sep 2026 14:07:00 +0000</pubDate>
-<description><![CDATA[事实上，这套笔记系统适用所有流过你大脑的信息，无论信息从什么地方来。而且每天只需10分钟。 记笔记的最大痛点是什么？ 在之前的征集中，集中在这两点上：1️⃣ 笔记记了很多，但用不起来（都忘了/用的时候无法调取）；2️⃣ 笔记很零碎，无法形成一个完整的知识体系。 之所以产生这些痛点，是因为：你试图用「考试型笔记」，去满足「成长」的诉求。 我们做事要以终为始、目的导向。考试型笔记的目的是提高考试成绩，它的特点就是要囊括所有重要的知识点、要知道知识点如何「在理论上」使用、要有整个知识点的架构，通常按照章节、题型、知识分类来组织笔记。这样你才能反复背诵，以期覆盖更多考点。 但成长不是为了考试啊？ 成长型笔记，必须要围绕「成长」这个目的来设计。它必须满足三个条件：轻量（所以能长期持续，成为自己人生OS的一部分）、可实操（不能知行合一的不叫真正的成长）、个性化（每一个人的成长都是独特的、不存在标准答案]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIMAOhuKbBoUGrATa9-VX.m4a?channel=rss&amp;album_id=67531569&amp;track_id=1017298032&amp;uid=403479618&amp;jt=https://podcast.xmcdn.com/storages/89f0-audiofreehighqps/D5/A6/GKwRIMAOhuKbBoUGrATa9-VX.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>3:45:12</itunes:duration>
-<itunes:author>纵横四海</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
