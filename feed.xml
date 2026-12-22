@@ -6,13 +6,46 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:39:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:12:07 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：凹凸电波、All Ears English Podcast、声东击西、纵横四海、肥话连篇、资讯早7点、商业就是这样、声动早咖啡、来都来了 | 听了再走、没理想编辑部、Steve说、UX Coffee 设计咖</itunes:summary>
+<itunes:summary>聚合节目：声动早咖啡、文化有限、资讯早7点、凹凸电波、All Ears English Podcast、声东击西、纵横四海、肥话连篇、商业就是这样、来都来了 | 听了再走、没理想编辑部、Steve说</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【声动早咖啡】图拉斯｜国内商场涌现一人食寿喜烧，三星明年或推卷轴屏手机</title>
+<link>https://www.ximalaya.com/sound/1042987443</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1042987443</guid>
+<pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[本期节目由图拉斯「最小单位的创造」特别企划赞助播出。 对熟悉日常多一分观察，记录一个突然闪现的念头，或是尝试一种不同的生活方式，都可以是创造的开始。图拉斯相信，记录是最小单位的创造。图拉斯携手品牌大使 Papi酱，发布创造态度短片 （ https://sourl.co/eECXyA ） ，一起探索日常生活中的创造。今年，图拉斯还推出第二期《超级创造者生活方式图鉴》杂志，走近易立竞、姜思达等 10 位图拉斯用户，记录那些微小的念头如何发展成新的故事，以及他们如何将兴趣、想法与热爱付诸行动，创造属于自己的生活方式。希望我们从能从身边的小事出发，让创造自然发生。 不少城市的商场里开出了一人食板前寿喜烧专门店，顾客沿吧台落座，一人一口小锅。 三星最早可能在明年推出卷轴屏手机，用户在看视频或处理文档时，可以把屏幕拉长。 此外，你会听到更多与日常生活息息相关的商业科技动态： Tims 咖啡中国业务可能]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIMAO_uf2AIJ_IAURKw_m.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1042987443&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/9448-audiofreehighqps/54/F8/GKwRIMAO_uf2AIJ_IAURKw_m.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>17:36</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
+<link>https://www.ximalaya.com/sound/1042987975</link>
+<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>8347</itunes:duration>
+<itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【资讯早7点】1222 网购“氛围棒”或被追责、英国计划打造第一代无烟者、大米年内涨91%</title>
+<link>https://www.ximalaya.com/sound/1043045525</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1043045525</guid>
+<pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月22日 星期二。 00:15 明年4月起，更多人将拥有“第二份养老金”。（21世纪经济报道） 01:27 多家银行推出年终奖理财方案。（第一财经） 02:16 大米年内涨91%，摩根大通警告：厄尔尼诺风险或仍被低估。（财联社） 02:52 全球航司单客利润，买不到一杯咖啡。（第一财经） 03:54 网购“手持氛围棒”或被追责。（21世纪经济报道） � 05:05 法国确定戴高乐机场旅客附加税额用于还贷。（新华社） 05:47 法国一银行遭“黑”，损失逾2亿欧元。（新华社） 06:08 日本中小学校园霸凌事件数量创新高。（新华社） 06:27 英国计划打造第一代无烟者。（浪涨新闻） 07:32 90岁华尔街大鳄跌落神坛，身家缩至不到10亿。（第一财经） � 08:50 冬季胃口变好 天冷后食欲旺盛总想吃东西，未必是意志力的问题，而是低温环境下身体的自然反应。 冬季体内的]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIRwO_xYOAF52bAURQ5nN.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043045525&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6abc-audiofreehighqps/D5/C8/GKwRIRwO_xYOAF52bAURQ5nN.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:44</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【凹凸电波】年度游戏推荐：下班以后，才是本宫赛博打工的开始！</title>
 <link>https://www.ximalaya.com/sound/1042867001</link>
@@ -69,14 +102,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1221 985高校出现本研倒挂、星星人成春晚吉祥物、脆皮捏捏乐海外爆单</title>
-<link>https://www.ximalaya.com/sound/1042699954</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1042699954</guid>
+<title>【声动早咖啡】从淘宝起家的 TWOI，怎么就成为了「女装界的泡泡玛特」？</title>
+<link>https://www.ximalaya.com/sound/1042682384</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1042682384</guid>
 <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月21日 星期一。 00:15 明年国家将适当提高城乡居民基础养老金和退休人员基本养老金。（央视新闻） 00:40 鸭肉串再也不能“冒充”羊肉串了。（人民日报） 01:53 大多数985高校出现本研倒挂。（21世纪经济报道） 03:00 脆皮捏捏乐海外爆单。（财闻） 03:52 苹果年薪百万招人。（经纬科创） 04:30 泡泡玛特美国首家旗舰店开业，段永平现身。（第一财经） � 05:38 印度爆发抗议，要求停止数据中心建设。（中新经纬） 06:35 法国一“毕加索画展”几乎全是赝品。（红星新闻） 07:45 伊朗禁售《GTA 6》。（东西问） 08:46 扎克伯格严禁子女漫无目的刷视频。（央视网） �‍�‍� 09:50 低熵体朋友 熵（shāng），是衡量系统无序程度的一个状态函数，通俗地说，熵是系统无序程度的度量：系统越有序，熵值越小；系统越无序，熵值越大。 “低]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO_ZvDAGX3IwUQs2pE.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1042699954&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/8c6e-audiofreehighqps/A6/62/GKwRIJEO_ZvDAGX3IwUQs2pE.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>13:45</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
+<description><![CDATA[关于 2026 年的商业世界，哪些变化真正走进了你的生活？欢迎花几分钟填写这份《早咖啡 2026 商业体感小问卷》，分享你这一年的真实观察和生活体验。 你的选择和分享，将会成为 2027 年 1 月 29 日上线 的年末特调的一部分。我们也准备了一些年末小礼物，会随机送给参与问卷的咖啡豆们。 早咖啡年末特调，期待你的参与！ 问卷链接 ：https://sourl.co/pSW7e7 从淘宝起家的国产女装品牌 TWOI，今年双十一期间一场直播的成交额就突破了 6 亿元，登上了抖音服饰内衣品牌榜第一名。他们原价几十块的发夹，一度在二手平台被炒到四百多。快闪店原价一分钱的入场资格，也被黄牛炒到了 200 元。这个品牌为什么最近一两年吸引了如此高的关注？它又为什么会被外界称为「女装界的泡泡玛特」？本期轻解读就与之相关 [06:58]。你如何看待这个风头正劲的女装品牌？你衣柜里回购次数最多的是哪个品]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO_YbEAIGc_gUQpmTh.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1042682384&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/0621-audiofreehighqps/C7/4D/GKwRIJEO_YbEAIGc_gUQpmTh.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>17:29</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -91,14 +124,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】从淘宝起家的 TWOI，怎么就成为了「女装界的泡泡玛特」？</title>
-<link>https://www.ximalaya.com/sound/1042682384</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1042682384</guid>
+<title>【资讯早7点】1221 985高校出现本研倒挂、星星人成春晚吉祥物、脆皮捏捏乐海外爆单</title>
+<link>https://www.ximalaya.com/sound/1042699954</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1042699954</guid>
 <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[关于 2026 年的商业世界，哪些变化真正走进了你的生活？欢迎花几分钟填写这份《早咖啡 2026 商业体感小问卷》，分享你这一年的真实观察和生活体验。 你的选择和分享，将会成为 2027 年 1 月 29 日上线 的年末特调的一部分。我们也准备了一些年末小礼物，会随机送给参与问卷的咖啡豆们。 早咖啡年末特调，期待你的参与！ 问卷链接 ：https://sourl.co/pSW7e7 从淘宝起家的国产女装品牌 TWOI，今年双十一期间一场直播的成交额就突破了 6 亿元，登上了抖音服饰内衣品牌榜第一名。他们原价几十块的发夹，一度在二手平台被炒到四百多。快闪店原价一分钱的入场资格，也被黄牛炒到了 200 元。这个品牌为什么最近一两年吸引了如此高的关注？它又为什么会被外界称为「女装界的泡泡玛特」？本期轻解读就与之相关 [06:58]。你如何看待这个风头正劲的女装品牌？你衣柜里回购次数最多的是哪个品]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO_YbEAIGc_gUQpmTh.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1042682384&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/0621-audiofreehighqps/C7/4D/GKwRIJEO_YbEAIGc_gUQpmTh.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>17:29</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
+<description><![CDATA[今天是2026年12月21日 星期一。 00:15 明年国家将适当提高城乡居民基础养老金和退休人员基本养老金。（央视新闻） 00:40 鸭肉串再也不能“冒充”羊肉串了。（人民日报） 01:53 大多数985高校出现本研倒挂。（21世纪经济报道） 03:00 脆皮捏捏乐海外爆单。（财闻） 03:52 苹果年薪百万招人。（经纬科创） 04:30 泡泡玛特美国首家旗舰店开业，段永平现身。（第一财经） � 05:38 印度爆发抗议，要求停止数据中心建设。（中新经纬） 06:35 法国一“毕加索画展”几乎全是赝品。（红星新闻） 07:45 伊朗禁售《GTA 6》。（东西问） 08:46 扎克伯格严禁子女漫无目的刷视频。（央视网） �‍�‍� 09:50 低熵体朋友 熵（shāng），是衡量系统无序程度的一个状态函数，通俗地说，熵是系统无序程度的度量：系统越有序，熵值越小；系统越无序，熵值越大。 “低]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO_ZvDAGX3IwUQs2pE.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1042699954&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/8c6e-audiofreehighqps/A6/62/GKwRIJEO_ZvDAGX3IwUQs2pE.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>13:45</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -168,17 +201,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1218 宇树公布“天才少年”名单、海底捞给员工发黄金奖励、湖北劲牌每周只上4.5天班</title>
-<link>https://www.ximalaya.com/sound/1041956571</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1041956571</guid>
-<pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月18日 星期五。 00:15 明年2月起，机器人将有“身份证”。（财闻） 01:02 明年或有超5000万部全新手机，用上二手存储芯片。（21世纪经济报道） 02:12 宇树公布首批“天才少年”赞助名单。（每日经济新闻） 03:17 海底捞，给员工发近亿元黄金奖励。（界面新闻） 04:16 湖北劲牌：因为AI，员工每周只上4.5天班，全员年涨薪6000元。（21世纪经济报道） � 05:20 英伟达丢的2亿美元芯片找到了。（每日经济新闻） 06:44 法拉利董事长与母争家产爆发案中案。（每日经济新闻） ️ 07:20 霍启刚当选港协暨奥委会会长。（大湾区之声） 07:45 2030年世界杯仍为48支队伍参赛。（每日经济新闻） 09:03 王菲新专辑同名艺术展开票，秒售罄。（红星新闻） � 10:00 收入英语词典的中式英语 2026年12月，《牛津英语词典》首次收录“]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O-bmPAGQZ4wUO-ylU.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041956571&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6206-audiofreehighqps/09/9D/GKwRIW4O-bmPAGQZ4wUO-ylU.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>13:30</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【声动早咖啡】咖啡豆｜山姆鱼油涨价近八成，为何这类保健品迎来涨价潮？</title>
 <link>https://www.ximalaya.com/sound/1041914815</link>
 <guid isPermaLink="false">声动早咖啡::xmly_track_1041914815</guid>
@@ -187,6 +209,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O-YtZAHOoSAUO2ut7.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041914815&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/27b5-audiofreehighqps/26/32/GKwRIW4O-YtZAHOoSAUO2ut7.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>15:36</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【资讯早7点】1218 宇树公布“天才少年”名单、海底捞给员工发黄金奖励、湖北劲牌每周只上4.5天班</title>
+<link>https://www.ximalaya.com/sound/1041956571</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1041956571</guid>
+<pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月18日 星期五。 00:15 明年2月起，机器人将有“身份证”。（财闻） 01:02 明年或有超5000万部全新手机，用上二手存储芯片。（21世纪经济报道） 02:12 宇树公布首批“天才少年”赞助名单。（每日经济新闻） 03:17 海底捞，给员工发近亿元黄金奖励。（界面新闻） 04:16 湖北劲牌：因为AI，员工每周只上4.5天班，全员年涨薪6000元。（21世纪经济报道） � 05:20 英伟达丢的2亿美元芯片找到了。（每日经济新闻） 06:44 法拉利董事长与母争家产爆发案中案。（每日经济新闻） ️ 07:20 霍启刚当选港协暨奥委会会长。（大湾区之声） 07:45 2030年世界杯仍为48支队伍参赛。（每日经济新闻） 09:03 王菲新专辑同名艺术展开票，秒售罄。（红星新闻） � 10:00 收入英语词典的中式英语 2026年12月，《牛津英语词典》首次收录“]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIW4O-bmPAGQZ4wUO-ylU.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041956571&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6206-audiofreehighqps/09/9D/GKwRIW4O-bmPAGQZ4wUO-ylU.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>13:30</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -223,17 +256,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1217 武汉大雪65年之最、冰雪大世界开园、苏州下课清空教室</title>
-<link>https://www.ximalaya.com/sound/1041691327</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1041691327</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月17日 星期四。 00:15 首个国家级低温健康风险提示发布。（新华社） 01:30 消费税征收环节调整的影响。（中新经纬） 03:52 超4000万部日本手机定位信息泄露，数据安全再敲警钟。（每日经济新闻） 04:50 12306回应“铁路小站今后只停靠1分钟”。（每日经济新闻） 各地资讯： 05:43 武汉这场雪为65年来同期最大。（长江日报） 06:36 哈尔滨冰雪大世界开园。（新华社） 07:20 苏州明确下课铃响清空教室。（苏州日报） � 08:03 威尼斯提高游客住宿税，涨幅达90%。（央视新闻） � 08:57 《欢迎来龙餐馆》入围奥斯卡国际影片15强。（界面新闻） 09:42 《复联5》半天票房超2亿元。（每日经济新闻） 10:47 TVB新版《金枝欲孽》演员阵容公布。（南方日报） � 11:28 拆石膏的电锯，是如何做到只锯石膏不锯到肉的？ 电动石膏]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO-F5YAHGI9QUOcDuZ.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1041691327&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/f881-audiofreehighqps/E6/4E/GKwRIUEO-F5YAHGI9QUOcDuZ.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>15:18</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【商业就是这样】Vol.286 退市的N种姿势</title>
 <link>https://www.ximalaya.com/sound/1041708457</link>
 <guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
@@ -242,17 +264,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO-HbQAeBrhgUOeiSW.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1041708457&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/bf57-audiofreehighqps/90/2F/GKwRIDoO-HbQAeBrhgUOeiSW.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:04:49</itunes:duration>
 <itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】中国消费品牌引发「反向代购」，新国标充电宝价格明显走高</title>
-<link>https://www.ximalaya.com/sound/1041653163</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1041653163</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[越来越多来中国旅游的外国游客，倾向于购买山下有松、Pane 以及观夏等国产消费品牌。 由于民航局逐渐收紧对充电宝的管控，市面上的新国标充电宝价格出现明显提升。 此外，你会听到更多与日常生活息息相关的商业科技动态： 欧莱雅押注医美市场 OpenAI 让用户通过语音操控电脑 张亮麻辣烫国内门店萎缩 还有 Live Nation、坦博尔、Blueglass 和一鸣食品的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者发送邮件至 business@shen]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O-DYGAF2KAQUOVpqv.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1041653163&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/6221-audiofreehighqps/E2/F7/GKwRIW4O-DYGAF2KAQUOVpqv.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>12:37</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -570,17 +581,6 @@
 <enclosure url="https://static.thetype.cloud/typechat/typechat296.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>01:14:44</itunes:duration>
 <itunes:author>字谈字畅</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【文化有限】Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？</title>
-<link>https://www.ximalaya.com/sound/1036733802</link>
-<guid isPermaLink="false">文化有限::8768f431-fbf0-4c7b-87aa-53c921f10dfa</guid>
-<pubDate>Tue, 01 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[本期节目我们读《手机上瘾》，作者 费伊 · 贝格蒂。 现今手机业已成为 人体 的新“器官”， 其便捷与效率令我们一刻也离不开它 。 但与此同时，我们的生活也深受其扰，使用手机可能会导致注意力不集中、打断专注、影响睡眠甚至上瘾等症状。我们常常担心： 手机玩多了，会导致大脑萎缩，引发心理疾病吗？ 戒不掉手机，是因为意志力不够吗？ 屏幕上的蓝光，是不是在影响睡眠？ 放下手机后，注意力仍无法集中怎么办？《手机上瘾》 揭示了使用手机习惯背后的科学原理，为我们破解手机上瘾提供了一套行之有效的说明与方案。既剖析了人们的主动选择，也解读了自动行为模式，同时澄清了关于“手机上瘾”的常见误区， 提供一套简单、实用、科学的管理技巧，帮你建立符合自己生活节奏的使用习惯，让你能够恢复脑力、活力与松弛力。 费伊·贝格蒂（1988-），英国神经科学家。 剑桥大学神经科学博士，神经科执业医师。在神经内科接诊患者，同时从事]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_pigJeSeXmwAtyGig.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>6009</itunes:duration>
-<itunes:author>文化有限</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
