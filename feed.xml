@@ -6,13 +6,44 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 01:12:07 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:49:20 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：声动早咖啡、文化有限、资讯早7点、凹凸电波、All Ears English Podcast、声东击西、纵横四海、肥话连篇、商业就是这样、来都来了 | 听了再走、没理想编辑部、Steve说</itunes:summary>
+<itunes:summary>聚合节目：Round Table China、All Ears English Podcast、声动早咖啡、资讯早7点、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部、Steve说、UX Coffee 设计咖</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【Round Table China】Birdwatching's young wave</title>
+<guid isPermaLink="false">Round Table China::1_2766747</guid>
+<pubDate>Tue, 22 Dec 2026 08:52:00 +0000</pubDate>
+<description><![CDATA[Winter is a prime season for birdwatching in China, as migratory birds flock to lakes, wetlands, rivers and urban parks across the country. Once seen as a pastime for older people and professional photographers, the hobby is now drawing in a younger generation. / The hidden risks of false eyelashes (17:29). On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097929555444.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1656</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】The world's biggest ice park just got bigger and smarter</title>
+<guid isPermaLink="false">Round Table China::1_2766744</guid>
+<pubDate>Tue, 22 Dec 2026 08:50:00 +0000</pubDate>
+<description><![CDATA[Harbin Ice-Snow World returns bigger than ever, with a record-breaking wonderland of more than 1,000 ice and snow sculptures. Beyond the ice, Harbin is upgrading transport, payment options and multilingual services for international visitors. What's new at this year's festival, and how is the city turning its winter wonderland into a global tourism destination? On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097929453909.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1506</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【All Ears English Podcast】AEE 2743: Just a Sec! 4 Ways Native Speakers Use "Just"</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::b9d0fbac-eed6-11f1-a10b-efbbfe7d34ae</guid>
+<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE6090443648.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1185</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【声动早咖啡】图拉斯｜国内商场涌现一人食寿喜烧，三星明年或推卷轴屏手机</title>
 <link>https://www.ximalaya.com/sound/1042987443</link>
@@ -22,17 +53,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO_uf2AIJ_IAURKw_m.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1042987443&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/9448-audiofreehighqps/54/F8/GKwRIMAO_uf2AIJ_IAURKw_m.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>17:36</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
-<link>https://www.ximalaya.com/sound/1042987975</link>
-<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>8347</itunes:duration>
-<itunes:author>文化有限</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -47,6 +67,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
+<link>https://www.ximalaya.com/sound/1042987975</link>
+<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>8347</itunes:duration>
+<itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【凹凸电波】年度游戏推荐：下班以后，才是本宫赛博打工的开始！</title>
 <link>https://www.ximalaya.com/sound/1042867001</link>
 <guid isPermaLink="false">凹凸电波::xmly_track_1042867001</guid>
@@ -55,6 +86,16 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO_nQsAZl-UgUQ7zw8.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1042867001&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/d4da-audiofreehighqps/BF/34/GKwRIJEO_nQsAZl-UgUQ7zw8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>55:15</itunes:duration>
 <itunes:author>凹凸电波</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】Can your power bank fly?</title>
+<guid isPermaLink="false">Round Table China::1_2766735</guid>
+<pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[Power banks are fetching eye-watering prices, and even a valid 3C mark might not get you through airport security much longer. A new draft regulation is now open for public comment, leaving anyone who replaced their power bank last year to wonder whether they will have to buy yet another one. / The apple candy that turned on its own fans (18:42). On the show: Steve, Yushun & Xingyu]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097842049899.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1675</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -113,17 +154,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【商业就是这样】商业小样55 | A股为什么有午休？</title>
-<link>https://www.ximalaya.com/sound/1042719036</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1042719036</guid>
-<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[前段时间，美股部分交易所开始推行23小时交易制的消息，在A股市场也引发了关注。这似乎是真正意义上的“资本永不眠”，那么为什么包括A股在内、亚洲多地的证券交易所依然保留了午休呢？本期节目，我们就介绍一下这个神奇的“交易生物钟”是如何形成的。 | 主播 | 肖文杰、约小亚 | 延伸资料 | Wikipedia-上海证券交易所 沪深两市关于调整交易时间的通知 香港交易所考虑取消午休，引发部分券商质疑得不偿失 The Business Times-The unhurried lunch returns for brokers 23-Hour Stock Market: What Extended Hours Mean for Traders | 后期制作 | 潘鑫 | 声音设计 | 刘三菜 | 收听方式 | 你可以通过小宇宙、苹果播客、Spotify、喜马拉雅、网易云音乐、QQ音乐、荔枝、豆瓣等平]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>12:08</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1221 985高校出现本研倒挂、星星人成春晚吉祥物、脆皮捏捏乐海外爆单</title>
 <link>https://www.ximalaya.com/sound/1042699954</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1042699954</guid>
@@ -132,17 +162,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO_ZvDAGX3IwUQs2pE.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1042699954&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/8c6e-audiofreehighqps/A6/62/GKwRIJEO_ZvDAGX3IwUQs2pE.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>13:45</itunes:duration>
 <itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 316 - 2027，如何过上你想要的生活？ Let’s显化！</title>
-<link>https://www.ximalaya.com/sound/1042390671</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1042390671</guid>
-<pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[年初许下的愿望，你都实现了吗？许愿怎么样才会成功几率大一些呢？“向宇宙下订单”也有科学方法吗？ 新的一年即将到来，又到了回望与畅想的时刻。 这次我们来聊聊最近很热的—— “显化”：2027，如何过上你想要的生活？ 我们也复盘了2026年初那些愿望，有些超预期完成了，有些被默默搁置了。然后我们发现一件事，当你开始认同自己想成为的那个人，所有的代办都会变得轻松，因为你只是在自我实现的路上。 所以不要再写to do list了，写一写你想成为的样子吧。 还有就是推荐大家去读《显化》这本书！里面谈到的七个方法又简洁又清晰，把飘在空中的概念变成了可以指导生活的原则。超实用！ 2027年，尽管大胆许愿吧！也许你会发现，自己比想象中更有能力，让愿望一一成真。 02:30 心愿务实派：四个方向，每个都很具体 07:49 心愿抽象派：不断畅想下一阶段的自己 13:50 代办事项有压力，但“身份认同感”让我轻]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO-9W-AcanTQUP2io7.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1042390671&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/3134-audiofreehighqps/0B/A3/GKwRIJEO-9W-AcanTQUP2io7.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:01:20</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -234,17 +253,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE 2741: Want to Get More Bang For Your Buck?</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::daef4872-e957-11f1-a52e-3bac7fe33cf8</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE6076547369.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1314</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【搞钱女孩】软柿子社会化必修课！如何做一个不讨好、不吃亏、能成事的大人</title>
 <link>https://www.ximalaya.com/sound/1041639513</link>
 <guid isPermaLink="false">搞钱女孩::xmly_track_1041639513</guid>
@@ -253,17 +261,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO-CT1AqZAWgUOTUW1.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1041639513&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/e3df-audiofreehighqps/C1/0E/GKwRIJEO-CT1AqZAWgUOTUW1.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:31:30</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【商业就是这样】Vol.286 退市的N种姿势</title>
-<link>https://www.ximalaya.com/sound/1041708457</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[11月底，连续出现三条关于退市的新闻：爱奇艺收到纳斯达克的退市警告信；恒大汽车被港交所除牌；ST卓然称为上证科创板第一家“市值退市”的公司。这触发我们关注证券市场上一个容易被忽视的环节：退市。被忽视不等于不重要，退市制度是主流交易所建立信任的重要一环，如果没有严格的退市制度，那么在主流交易所上市这件事本身，就没那么稀缺。 但是，退市制度的建立本身，并没有想象中那么容易。处理不慎，也会危及一个市场的根本。 | 主播 | 肖文杰、约小亚 | 时间轴 | 01:18 美股每年约10%的公司退市 07:13 多数交易所不考核盈利，除了A股 09:14 既然股价高低不代表公司好坏，为什么要设“1元退市线”？ 11:50 震撼香港股市的2002年仙股事件 19:56 0.5港元退市线的确立过程，形同菜市场砍价 26:38 对囚徒困境毫无感知的决策层 29:00 为什么5亿成交额能蒸发109亿市值 34]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO-HbQAeBrhgUOeiSW.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1041708457&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/bf57-audiofreehighqps/90/2F/GKwRIDoO-HbQAeBrhgUOeiSW.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:04:49</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -286,17 +283,6 @@
 <enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo5MTAzMiwidCI6MX0.g3UN3I8b3D0TPzxqY4byumRMsW0/cyberpinkfm/8202601965_446434.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:05:02</itunes:duration>
 <itunes:author>疲惫娇娃 CyberPink</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【自习室 STUDY ROOM】116 高性价比人生指南｜如何用最少的钱、时间、精力，换最多的寿命、金钱和自由？</title>
-<link>https://www.ximalaya.com/sound/1041399643</link>
-<guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1041399643</guid>
-<pubDate>Tue, 15 Dec 2026 12:49:07 +0000</pubDate>
-<description><![CDATA[最近我们读了一本“互联网神书”《高性价比人生指南》（How to Live Better）。这份在GitHub上持续更新的人生手册，有一个让人非常心动的主题：用最少的钱、时间、精力和意志力，换回最多的寿命、金钱和人生自由。 书里还给出了很多可执行的巧妙策略。比如培养几乎零成本的习惯来延长寿命，减少非必要精力消耗的方法，合理地分配时间和金钱的方案，甚至还有高性价比谈恋爱的技巧。看完只想感慨，关于过日子，我们还有太多相见恨晚的常识。 当然，人生也值得保留一些低性价比的时刻。和旅途中遇到的陌生人闲聊，在亲情和友谊中花费一些看似没有收益的时间，享受那些无法被技术和互联网压缩的经历。年末将至，大家一起给过日子的知识做次以旧换新的大扫除吧！ �Highlights（*为引用） 用最少的钱、时间、精力和意志力，换回最多的寿命、金钱、时间和人生自由。* 不要把自己的注意力和响应速度变成别人可以随时调用的资]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O9vrwAmbSagUN3fmw.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1041399643&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/786e-audiofreehighqps/11/DA/GKwRIW4O9vrwAmbSagUN3fmw.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:22:57</itunes:duration>
-<itunes:author>自习室 STUDY ROOM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -355,17 +341,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【来都来了 | 听了再走】No. 315 - 不必被迫孤独，我们值得更深度的关系与深层的满足</title>
-<link>https://www.ximalaya.com/sound/1040576288</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1040576288</guid>
-<pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[我们花很多时间练习社会化、效率，而处理关系、表达脆弱，似乎变成了我们越来越回避的事情。 最近纽约的朋友发信息说，“我觉得整个系统、工作都在不停地压榨我”。于是我问她：“那你什么时候会觉得，自己有被照顾到？”几乎同一时间，另一位身处管理层的朋友也说，虽然她抵达了理想位置，但却仍然时常感到沮丧。 这令我不禁开始思考：如果短期无法解决系统性困境，我们要如何照顾自己，才能让自己感觉更好一些？ 那些工作里咽下的话，关系里回避的事，深夜里还留存的情绪，要怎么样才能流走？ 本期节目我们借助斯坦福商学院最受欢迎的课程touchy feely以及《深度关系：建立信任到彼此成就》一书来聊聊日常生活中，我们如何才能把职场、家庭、朋友等关系处理得舒适、自然，更重要地，把自己内心深处的需求照顾好，让自己感觉到被支持、被理解，以及，被爱。 04:20 年末了，朋友们不约而同地开始表达孤独 08:34 黄仁勋：未来的聪]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO8uquAa6i-gUMHSAu.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1040576288&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/72f3-audiofreehighqps/C3/BE/GKwRIDoO8uquAa6i-gUMHSAu.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>58:06</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【不开玩笑 Jokes Aside】275.人生如演戏，我也得客串：聊聊客串</title>
 <link>https://www.ximalaya.com/sound/1040271415</link>
 <guid isPermaLink="false">不开玩笑 Jokes Aside::91e43c42-7f16-4602-9395-e0718c2e036f</guid>
@@ -374,17 +349,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_IYX7A0tAYaqTMS28.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>5458</itunes:duration>
 <itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【商业就是这样】特番｜把豆包放进车里，拢共分几步？</title>
-<link>https://www.ximalaya.com/sound/1040067961</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1040067961</guid>
-<pubDate>Fri, 11 Dec 2026 02:00:00 +0000</pubDate>
-<description><![CDATA[这是《商业就是这样》与全新梅赛德斯-奔驰长轴距GLE SUV联合推出的特别系列节目“气度之约，越见从容”。我们将前往5座城市，访谈5位技术企业的创办者、管理者，聊聊他们所处的技术浪潮、产业环境，以及身处其中的判断与选择。本期节目，我们来到北京中关村，访谈火山引擎汽车行业副总裁、具身智能工程院院长杨立伟。 大语言模型对我们生活的渗透已经不用多说，在车上的体现就是，在越来越多的车上，你可以通过语音和车载的大模型对话，提问、操控车上的各种功能。这已经成为非常重要的车上人机交互模式。这辆全新长轴距GLE SUV上的一个特点就是融合了豆包AI大模型。而杨立伟的团队就负责和奔驰的这一合作。但一个朴素的好奇是：把大模型装到车上，到底和装到你的手机上，有什么不同？以及，中国最成功的互联网公司之一，和最成功的豪华车品牌之一，两者的合作需要克服哪些挑战，需要对自己原本的做事方式做哪些调整？ *此处案例仅限测试]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIO8HDTAW9VUwUK-MbG.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1040067961&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/fd63-audiofreehighqps/77/D4/GKwRIJIO8HDTAW9VUwUK-MbG.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>49:33</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -441,17 +405,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【自习室 STUDY ROOM】115 当你觉得自己快输了，其实可能正在赢｜关于逆境的12个感悟</title>
-<link>https://www.ximalaya.com/sound/1039396723</link>
-<guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1039396723</guid>
-<pubDate>Tue, 08 Dec 2026 09:36:07 +0000</pubDate>
-<description><![CDATA[当看不到自己有任何优势，甚至觉得大势已去的时候，还有可能逆风翻盘吗？ 一个打球平平无奇的运动员，如何赢下世界顶尖高手？ 又或者是郑钦文在所有人都觉得她快要输掉比赛的时候，是如何保持赢球的心态，一分一分打回来的？ 还有那些看似糟糕的外部环境，能不能成为我们独特的竞争优势？ 这次Guxi和Weiya在《Winning Ugly》和《弦理论》两本书里，收获了许多关于进步的领悟。我们从网球出发，分析了5种可以用在工作和生活中的顶级心态：逆风翻盘、借势、投资劣势、边修车边开车，以及苟到最后。 我们常常对自己如何努力、如何进步有着很多美好的预设，也习惯于欣赏别人的制胜时刻。但当我们设身处地的置身于成长的过程里，难免会有退步、失误、狼狈和滑稽。那不妨可以这么想，我们可以允许自己赢得不那么漂亮，也对做不好的事多点耐心。因为只要还在场上，你就有机会打出下一拍。 � 挥拍，为的是更好的自己。 � Highli]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO7ZM9AgmmngUJKV_h.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1039396723&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/6cb4-audiofreehighqps/89/D4/GKwRIUEO7ZM9AgmmngUJKV_h.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:10:23</itunes:duration>
-<itunes:author>自习室 STUDY ROOM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【文化有限】Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？</title>
 <link>https://www.ximalaya.com/sound/1039142968</link>
 <guid isPermaLink="false">文化有限::6b8e3b6b-bc8e-48e3-9c0b-e68ea9f73e66</guid>
@@ -482,17 +435,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoO6yzdAhX40gUII_Dp.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1038856497&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/6dbd-audiofreehighqps/0F/9C/GKwRIDoO6yzdAhX40gUII_Dp.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:12:02</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 314 - 动起来，用热爱为人生开路，找回“活着”的感觉！</title>
-<link>https://www.ximalaya.com/sound/1038508999</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1038508999</guid>
-<pubDate>Sat, 05 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[你有没有一种“我好想干点什么”，但是又实际什么都没干的感觉？ 你是否感受到疲惫、无意义、恐惧，而无法燃烧自己的热情？ 对于丸子来说，网球是一个意外的精神出口。曾经从不爱运动的人，因为网球，重新拾起了运动的快乐。通过一次次走进球场，挥拍、奔跑、调整和重新开始，我发现运动带给我的远不止身体上的变化，它更给了我可以暂时放下脑海里的各种念头、真正回到当下的空间。 我开始重新感受到专注，热情，想要拥抱全世界的感觉，还建立了一些意想不到的信心。所以这一期，我们想从网球聊起，聊聊一个人在迷惘、疲惫或者暂时失去人生方向的时候，如何陪伴自己度过这段时期，如何找到适合自己的运动，如何在运动中重新建立与身体、与自我的连接，以及如何重新找回那种久违的、想要投入生活、想要燃烧起来的感觉。 也许，热爱并不是等到我们找到了人生方向才出现的。恰恰相反，有时候是热爱先为我们打开了一条路，让我们重新看见生活的可能性。 01:]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4O6YGoAYpCJwUHX0kc.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1038508999&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/2be6-audiofreehighqps/F0/D4/GKwRIW4O6YGoAYpCJwUHX0kc.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>53:11</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -548,17 +490,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_BU7IMoZ76NnPiHxE.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>8361</itunes:duration>
 <itunes:author>半拿铁 | 商业沉浮录</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【自习室 STUDY ROOM】114 人类训练身体的历史｜从古希腊到古罗马，从苏格拉底到塞涅卡</title>
-<link>https://www.ximalaya.com/sound/1037154913</link>
-<guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1037154913</guid>
-<pubDate>Tue, 01 Dec 2026 12:56:52 +0000</pubDate>
-<description><![CDATA[历史故事会系列来了！苏格拉底喜欢跳舞，华佗也健身...关于身体审美、训练强度、身体与心智的关系，你根本想不到古人进行了多少有趣的思考。 这期Weiya从人类训练史讲起，和大家一起穿梭到古希腊和古罗马。挖出那个时代的职业运动员、赛事赞助商、女子运动会，甚至还有堪比今天F1赛车手的体育明星。 今天的我们可以自由地选择喜欢的运动，享受身体一点点变强的快乐。放在人类漫长的历史中，这其实是一件相当奢侈的事。我们把历史和当下的生活再连接起来，去看看古人是如何理解身体、追求卓越、探索自身潜能的。也许他们曾经思考过的问题，恰好是今天的我们正在寻找的答案。 人类训练史分为上下两期，下期将由weiya和她的老搭档姥爷一起录制，并在友台《故事会》中播出，请大家关注支持~ � Highlights（*为引用） 举办赛事以及拼尽全力地去跑步、去跳远，这件事本身是郑重到可以用来敬神的。* 就算不参加比赛的人，仍然有责]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO5Ie_AlXHsgUFQuno.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1037154913&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/c595-audiofreehighqps/04/5F/GKwRIJEO5Ie_AlXHsgUFQuno.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:20:39</itunes:duration>
-<itunes:author>自习室 STUDY ROOM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
