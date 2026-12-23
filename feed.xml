@@ -6,13 +6,54 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 06:53:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 14:39:53 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、声动早咖啡、资讯早7点、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside</itunes:summary>
+<itunes:summary>聚合节目：半拿铁 | 商业沉浮录、Round Table China、All Ears English Podcast、声动早咖啡、资讯早7点、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部、Steve说</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
+<link>https://www.ximalaya.com/sound/1043563452</link>
+<guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
+<pubDate>Wed, 23 Dec 2026 20:00:00 +0800</pubDate>
+<description><![CDATA[主播 | 刘飞 潇磊 前段时间去纽约，我在曼哈顿南部溜达，走到了可能是全世界最有名的一条街，华尔街。 街的一头是纽约证券交易所，斜对面站着美国第一任总统华盛顿的铜像。再往西走几步，有一座三一教堂，教堂旁边的墓地里，埋着一个跟这三处地方都有莫大关系的人。 这个人出生在加勒比海的一个小岛上，是个私生子，十几岁就成了孤儿，在一家杂货店里给人打工。如果没有一场突如其来的飓风，他可能一辈子都不会来到纽约。 而纽约乃至美国的历史，可能也会因此改写。 他叫亚历山大·汉密尔顿。 如果你之前没听说过这个名字，恭喜你。建议先别搜他是谁，也先别往下看 shownotes。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_SFh72pm8qzNF4rG8.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>11499</itunes:duration>
+<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】IN VIDEO: The paradox of China's aviation boom</title>
+<guid isPermaLink="false">Round Table China::1_02766757</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[China is pouring money into enormous airports, with some cities even planning second or third hubs. At the same time, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand doesn't add up, why does the building boom keep going? On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098023445892.mp4" type="audio/mpeg" length="0"/>
+<itunes:duration>2223</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】The paradox of China's aviation boom</title>
+<guid isPermaLink="false">Round Table China::1_2766720</guid>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<description><![CDATA[Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand doesn't add up, why does the building boom keep going? On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2180</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】IN VIDEO: Will AI make interns a thing of the past?</title>
+<guid isPermaLink="false">Round Table China::1_02766756</guid>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<description><![CDATA[A major Chinese e-commerce platform has reportedly given AI "workers" their own performance ratings, and some are beating human interns. As machines absorb the routine tasks that used to train newcomers, young people face a more difficult path to their first real experience. On the show: Steve, Fei Fei & Yushan]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098018835072.mp4" type="audio/mpeg" length="0"/>
+<itunes:duration>1744</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2744: Are You a Day Late and a Dollar Short?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -452,17 +493,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【半拿铁 | 商业沉浮录】No.229 中国相机简史：从排队买海鸥，到镜头跟人走</title>
-<link>https://www.ximalaya.com/sound/1037555892</link>
-<guid isPermaLink="false">半拿铁 | 商业沉浮录::028cdc99-ebfe-4b49-a030-07fefc6d2241</guid>
-<pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
-<description><![CDATA[主播 | 潇磊 刘飞 ———— — 本期节目由 � OBSBOT 寻影 � 赞助播出 — OBSBOT 寻影 创立于 2016 年，是影像自动化的全球先行者。 寻影相信，影像应该主动适应人。依托 AI 算法、运动控制与光学协同等技术，持续拓展影像自动化的能力与应用范围，让原本需要人工完成的拍摄与制作逐步由智能体自主感知、规划与决策，去操控影像设备与软件工具协同完成，让人更自由地表达、创造与分享，最终实现人类影像自由。 产品已应用于电竞、体育、电商、播客、会议及创作等领域，为遍布全球 150 多个国家和地区的数百万用户带来更自动、更轻量的专业级影像体验。从推出全球首台 AI 自导演摄影机，到开创 AI PTZ 摄像头全新品类；从斩获《时代周刊》“2019 年度最佳发明奖”，到成为全球顶尖赛事的影像技术合作伙伴，寻影持续突破技术边界，探索下一代影像方式，定义影像的未来。 ———— 上世纪七十年]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_BU7IMoZ76NnPiHxE.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>8361</itunes:duration>
-<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【纵横四海】EP90 Mini MBA 战略管理：不要用战术性勤奋，掩盖战略性懒惰</title>
 <link>https://www.ximalaya.com/sound/1036998272</link>
 <guid isPermaLink="false">纵横四海::xmly_track_1036998272</guid>
@@ -591,17 +621,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【Full of Mind】我的「隐性内耗」有解吗？</title>
-<link>https://fom.fm/20/</link>
-<guid isPermaLink="false">Full of Mind::6babb912-b5e8-4b5b-a01c-810c5ebb2b58</guid>
-<pubDate>Tue, 17 Nov 2026 23:54:00 +0000</pubDate>
-<description><![CDATA[主播 小果汁 大家好，欢迎收听 Full of Mind 播客，我是主播小果汁。 在社交网络上，我们经常看到这样的集体自嘲：「白天是个情绪稳定的成年人，晚上躺在被窝里开始自我审判」；「把情绪价值留给工位，把精神内耗留给自己」。 这种被社会美德与道德自豪感层层包装的内耗，我们称之为「隐性内耗」。 它最危险的地方，在于它的高度自洽： 你甚至会为自己能咽下委屈、能带病硬撑感到一种悲壮。所以哪怕身体已经开始用失眠、头痛消极罢工，理智依然觉得抽向自己的每一记鞭子，都正义凛然。 这期节目，我想跟大家聊聊这种被社会掌声包裹的隐性内耗，它和普通内耗有什么区别？脑海里那个苛刻的法官究竟从何而来？当身体已经开始用症状消极罢工时，我们又该从哪里，给自己松一松绑？ 愿听完这期节目的你，在今晚能卸下白天的盔甲，安稳地睡个好觉。 [00:09] 引言，什么是隐性内耗？ [04:48] 越无力，为什么越会苛责自己？ []]></description>
-<enclosure url="https://media.fom.fm/audio/uploads/1d84c8f2-2cc5-4132-a58a-6072fbaa2609.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>2430</itunes:duration>
-<itunes:author>Full of Mind</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【疯投圈】152 ✪ 韩国考察回顾：文化乘数赋能消费品牌</title>
 <link>https://crazy.capital/152</link>
 <guid isPermaLink="false">疯投圈::https://crazy.capital/152</guid>
@@ -687,28 +706,6 @@
 <enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo5MDUzNywidCI6MX0.hrPChBpabPw9VKITF3suUcxh_sY/chizaogengxin/8206247965_646769.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>43:56</itunes:duration>
 <itunes:author>迟早更新</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Full of Mind】从“淡人”到“老鼠人”：心力破产时代的集体防御</title>
-<link>https://fom.fm/19/</link>
-<guid isPermaLink="false">Full of Mind::6e8bf9d7-21ae-47e2-b45a-a2c13fb634a9</guid>
-<pubDate>Wed, 04 Nov 2026 00:04:00 +0000</pubDate>
-<description><![CDATA[主播 小果汁 这两年，你一定在社交平台上频繁刷到过两个词：工位上情绪波澜不惊、低反应度的“淡人”，以及昼伏夜出、自嘲“鼠鼠我啊”的“老鼠人”。据统计，相关话题在全网的浏览量已经突破了数十亿次。 表面上看，一个是在工位上把对外心理反应调到最低，另一个是在生活里把物理活动空间收缩到最小。但如果从心理动力学的视角看，你会发现它们其实在行使同一种隐秘的心理功能——在心力严重透支的现实里，为自己构筑一座低能耗的安全岛。 一个人要能够表达愤怒，需要有清晰的问责客体，需要敢于承担对抗的代价，更需要在潜意识里相信“我的表达能够带来改变”。当这些前提在现实中变得遥不可及，在我们的心理预算表里，最先被删掉的支出就是愤怒。而那些无处安放的攻击性，最终只能调转枪头，化作向内自嘲的叹息。 今天这一期，我想陪大家一起抽丝剥茧：我们究竟是在怎样的现实处境里，才会把“让自己变小、变淡”当成最划算的生存策略？这套防御替我们]]></description>
-<enclosure url="https://media.fom.fm/audio/uploads/928e3f55-74ac-4fff-b00b-8cf81bb00109.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1781</itunes:duration>
-<itunes:author>Full of Mind</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Full of Mind】毕业以后，我还没准备好长大</title>
-<link>https://fom.fm/18/</link>
-<guid isPermaLink="false">Full of Mind::cc7c54c3-27ec-4c89-8252-64d43feb247f</guid>
-<pubDate>Sun, 25 Oct 2026 13:56:00 +0000</pubDate>
-<description><![CDATA[主播 小果汁 “我也不知道，我现在算什么。”这是很多刚毕业一两年的年轻人，在咨询室里会说出的同一句话。学校的身份没了，熟悉的人散到了不同的城市，社会上好像也没有哪个位置，是专门留给“还在路上”的人的。这一期，我们借发展心理学和精神分析的视角，一起聊聊这段“被默认已经长大”的日子：它从哪里来，人在里面会经历什么，以及我们可以怎样重新理解“长大”这件事。 [00:08] 毕业了，我现在算什么？ [03:22] 心里还没长大，正常吗？ [11:09] 该自己硬撑，还是退回父母身边？ [17:48] 总觉得对自己不满意，很内耗？ [22:51] 越需要帮助越难开口，怎么办？ [28:52] 一回家就焦虑，这对吗？ [32:04] 怎样才算真正长大？ 链接 关于我 联系我们 hi@fom.fm 订阅方式 参考资料 陶喆（2002）《二十二》，收录于专辑《黑色柳丁》 《从“青”守护、向“心”而行，20]]></description>
-<enclosure url="https://media.fom.fm/audio/uploads/6f1dedc7-050c-47db-b03a-3913fd9e3020.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>2194</itunes:duration>
-<itunes:author>Full of Mind</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
