@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 23:40:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:53:30 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：声动早咖啡、资讯早7点、Round Table China、All Ears English Podcast、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部、Steve说、UX Coffee 设计咖</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、声动早咖啡、资讯早7点、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部、Steve说、UX Coffee 设计咖、不开玩笑 Jokes Aside</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2744: Are You a Day Late and a Dollar Short?</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::d97f5714-eed6-11f1-814b-0701021d2c84</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE6519748774.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>875</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【声动早咖啡】卖铜关公、铜葫芦也能上市，小众的铜摆件生意是如何做大的？</title>
 <link>https://www.ximalaya.com/sound/1043356594</link>
@@ -33,26 +44,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPACr5AJRzUwURnv0v.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043349093&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/fdcc-audiofreehighqps/08/F5/GKwRIJEPACr5AJRzUwURnv0v.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>20:01</itunes:duration>
 <itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Birdwatching's young wave</title>
-<guid isPermaLink="false">Round Table China::1_2766747</guid>
-<pubDate>Tue, 22 Dec 2026 08:52:00 +0000</pubDate>
-<description><![CDATA[Winter is a prime season for birdwatching in China, as migratory birds flock to lakes, wetlands, rivers and urban parks across the country. Once seen as a pastime for older people and professional photographers, the hobby is now drawing in a younger generation. / The hidden risks of false eyelashes (17:29). On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097929555444.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1656</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】The world's biggest ice park just got bigger and smarter</title>
-<guid isPermaLink="false">Round Table China::1_2766744</guid>
-<pubDate>Tue, 22 Dec 2026 08:50:00 +0000</pubDate>
-<description><![CDATA[Harbin Ice-Snow World returns bigger than ever, with a record-breaking wonderland of more than 1,000 ice and snow sculptures. Beyond the ice, Harbin is upgrading transport, payment options and multilingual services for international visitors. What's new at this year's festival, and how is the city turning its winter wonderland into a global tourism destination? On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097929453909.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1506</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -78,17 +69,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
-<link>https://www.ximalaya.com/sound/1042987975</link>
-<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>8347</itunes:duration>
-<itunes:author>文化有限</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1222 网购“氛围棒”或被追责、英国计划打造第一代无烟者、大米年内涨91%</title>
 <link>https://www.ximalaya.com/sound/1043045525</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1043045525</guid>
@@ -100,6 +80,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
+<link>https://www.ximalaya.com/sound/1042987975</link>
+<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>8347</itunes:duration>
+<itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【凹凸电波】年度游戏推荐：下班以后，才是本宫赛博打工的开始！</title>
 <link>https://www.ximalaya.com/sound/1042867001</link>
 <guid isPermaLink="false">凹凸电波::xmly_track_1042867001</guid>
@@ -108,16 +99,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO_nQsAZl-UgUQ7zw8.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1042867001&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/d4da-audiofreehighqps/BF/34/GKwRIJEO_nQsAZl-UgUQ7zw8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>55:15</itunes:duration>
 <itunes:author>凹凸电波</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Can your power bank fly?</title>
-<guid isPermaLink="false">Round Table China::1_2766735</guid>
-<pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[Power banks are fetching eye-watering prices, and even a valid 3C mark might not get you through airport security much longer. A new draft regulation is now open for public comment, leaving anyone who replaced their power bank last year to wonder whether they will have to buy yet another one. / The apple candy that turned on its own fans (18:42). On the show: Steve, Yushun & Xingyu]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097842049899.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1675</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -195,17 +176,6 @@
 <enclosure url="http://cdn5.vistopia.com.cn/84f40083-b60f-45f5-8e5a-815aa2dfbde7.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>55:32</itunes:duration>
 <itunes:author>没理想编辑部</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【All Ears English Podcast】AEE: Which or Where? Let's Make Relative Clauses Simple!</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::ef32748a-e957-11f1-81a7-33ea4e3f2549</guid>
-<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE3894430877.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1349</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
