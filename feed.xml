@@ -6,13 +6,34 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 24 Dec 2026 07:02:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:24:25 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、搞钱女孩、声动早咖啡、资讯早7点、商业就是这样、半拿铁 | 商业沉浮录、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部</itunes:summary>
+<itunes:summary>聚合节目：故事FM、声东击西、All Ears English Podcast、搞钱女孩、声动早咖啡、资讯早7点、商业就是这样、半拿铁 | 商业沉浮录、文化有限、凹凸电波、纵横四海、肥话连篇</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【故事FM】E921.那时候，你有喜欢过我吗？</title>
+<guid isPermaLink="false">故事FM::87a82889-3c0f-43d7-aaf1-34be57494592</guid>
+<pubDate>Thu, 24 Dec 2026 23:19:59 +0800</pubDate>
+<description><![CDATA[爱哲按： 前不久播出的青春往事节目《 原来，那时候你喜欢我 》，非常受大家的喜爱，所以我们加急做出了今天这期青春往事的续集。在上一期节目里，我提到了岩井俊二的电影《情书》。在《情书》里，还有一个同样让人难以忘记的画面。 清晨的雪山上，女主角渡边博子面向白色山谷，用尽全身力气反复大喊：「 你好吗？我很好 ！」 山谷很静，雪光很亮，没有人回答她。 直到很多年以后我们才明白，博子其实并不是在等山谷里的回音，她只是在用这句话，给那段再也回不去的过去，画上一个体面的句号。 如果说上一集，我们翻开的是那张「没来得及看清的借书卡」，那么在很多人的青春里，其实还藏着这样一句「没能等来回音的追问」。 十几岁的年纪里，我们自卑、小心翼翼，总是习惯把 喜欢 藏得很深，把 对方 放得很高。我们攒了满肚子的委屈、试探和疑问——「你有没有喜欢过我？」「当年你为什么不说话？」——可那些话在喉咙里绕了一圈又一圈，最终还是]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_DEv4leXTRrjwkQon.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>5055</itunes:duration>
+<itunes:author>故事FM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声东击西】#415 请收下这枚记录 2026 年的声音时光胶囊</title>
+<link>https://etw.fm/2236</link>
+<guid isPermaLink="false">声东击西::82da302d-3c87-4e95-a776-c65737f3ef9f</guid>
+<pubDate>Thu, 24 Dec 2026 16:00:00 +0800</pubDate>
+<description><![CDATA[“旧秩序不会回来了。” 这是加拿大总理马克·卡尼 2026 年年初在达沃斯世界经济论坛演讲中的一句话。他当时谈论的是一个这个正在发生深刻变化的世界，以及那些曾经支撑国际秩序、如今却正逐渐失去效力的规则。 而这一年，我们似乎在不断见证这句话成为现实。 AI 开始挑战人类积累了数百年的知识；战争让远方的危机影响眼前的生活；熟悉的行业和生活方式，也在经历意想不到的变化。我们似乎正在习惯一些曾经难以想象的事情，也在不断学习如何面对一个不再熟悉的世界。 和过去六年一样，我们将 2026 的故事浓缩进了这一枚声音时光胶囊。这里收录了过去这一年，从个体到时代，那些值得被记住和珍藏的声音。 受限于篇幅，还有很多声音未能收入其中，但我们依然期待这些声音，能帮你重新走过这一年，也陪伴我们一起走向一个尚未被定义的未来。 和往年一样，你也可以在微信公众号里找到这期「声音时光胶囊」，欢迎把它分享给更多人！你也可以在]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/82da302d-3c87-4e95-a776-c65737f3ef9f.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>30:55</itunes:duration>
+<itunes:author>声东击西</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2745: Are You Toast? Six Ways to Describe Disaster</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -135,17 +156,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1222 网购“氛围棒”或被追责、英国计划打造第一代无烟者、大米年内涨91%</title>
-<link>https://www.ximalaya.com/sound/1043045525</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1043045525</guid>
-<pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月22日 星期二。 00:15 明年4月起，更多人将拥有“第二份养老金”。（21世纪经济报道） 01:27 多家银行推出年终奖理财方案。（第一财经） 02:16 大米年内涨91%，摩根大通警告：厄尔尼诺风险或仍被低估。（财联社） 02:52 全球航司单客利润，买不到一杯咖啡。（第一财经） 03:54 网购“手持氛围棒”或被追责。（21世纪经济报道） � 05:05 法国确定戴高乐机场旅客附加税额用于还贷。（新华社） 05:47 法国一银行遭“黑”，损失逾2亿欧元。（新华社） 06:08 日本中小学校园霸凌事件数量创新高。（新华社） 06:27 英国计划打造第一代无烟者。（浪涨新闻） 07:32 90岁华尔街大鳄跌落神坛，身家缩至不到10亿。（第一财经） � 08:50 冬季胃口变好 天冷后食欲旺盛总想吃东西，未必是意志力的问题，而是低温环境下身体的自然反应。 冬季体内的]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIRwO_xYOAF52bAURQ5nN.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043045525&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6abc-audiofreehighqps/D5/C8/GKwRIRwO_xYOAF52bAURQ5nN.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>12:44</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
 <link>https://www.ximalaya.com/sound/1042987975</link>
 <guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
@@ -154,6 +164,17 @@
 <enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>8347</itunes:duration>
 <itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【资讯早7点】1222 网购“氛围棒”或被追责、英国计划打造第一代无烟者、大米年内涨91%</title>
+<link>https://www.ximalaya.com/sound/1043045525</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1043045525</guid>
+<pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月22日 星期二。 00:15 明年4月起，更多人将拥有“第二份养老金”。（21世纪经济报道） 01:27 多家银行推出年终奖理财方案。（第一财经） 02:16 大米年内涨91%，摩根大通警告：厄尔尼诺风险或仍被低估。（财联社） 02:52 全球航司单客利润，买不到一杯咖啡。（第一财经） 03:54 网购“手持氛围棒”或被追责。（21世纪经济报道） � 05:05 法国确定戴高乐机场旅客附加税额用于还贷。（新华社） 05:47 法国一银行遭“黑”，损失逾2亿欧元。（新华社） 06:08 日本中小学校园霸凌事件数量创新高。（新华社） 06:27 英国计划打造第一代无烟者。（浪涨新闻） 07:32 90岁华尔街大鳄跌落神坛，身家缩至不到10亿。（第一财经） � 08:50 冬季胃口变好 天冷后食欲旺盛总想吃东西，未必是意志力的问题，而是低温环境下身体的自然反应。 冬季体内的]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIRwO_xYOAF52bAURQ5nN.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043045525&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/6abc-audiofreehighqps/D5/C8/GKwRIRwO_xYOAF52bAURQ5nN.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:44</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -485,17 +506,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声东击西】#412 沈从乐：十年间城市的变身和未来丨十周年特别节目</title>
-<link>https://etw.fm/2233</link>
-<guid isPermaLink="false">声东击西::4b4237a9-3ed6-49b1-b00b-54bc6cd2176c</guid>
-<pubDate>Thu, 03 Dec 2026 19:00:00 +0800</pubDate>
-<description><![CDATA[过去十多年，中国城市经历了一场怎样的变化？本期节目是声东击西「十周年」特别系列的第八期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 2013 年，武汉同时有五座万达在建，一座商场从拿地到开业只要十八个月。十年之后，大规模建设的时代已经过去，新建的商业体和写字楼，只有当年的一半，最少时只有 2013 年的 15%。 当大规模城市建设逐渐放缓，人口、空间和资源进入存量阶段，城市发展的逻辑也在发生变化。过去，我们习惯用 GDP、商业规模和人口增长衡量一座城市；如今，网红街区的客流能代表城市的活力吗？相似的产业规划能带来真正的竞争力吗？当扩张不再是增长的主要方式，一座城市又该如何找到自己的方向？ 本期节目，徐涛邀请第一财经城市研究所主编沈从乐，回看她十余年来对中国城市的观察。我们]]></description>
-<enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1:09:15</itunes:duration>
-<itunes:author>声东击西</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【纵横四海】EP90 Mini MBA 战略管理：不要用战术性勤奋，掩盖战略性懒惰</title>
 <link>https://www.ximalaya.com/sound/1036998272</link>
 <guid isPermaLink="false">纵横四海::xmly_track_1036998272</guid>
@@ -568,16 +578,6 @@
 <enclosure url="https://rio.xyzcdn.net/crazycapital/ep153.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>5990</itunes:duration>
 <itunes:author>疯投圈</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【故事FM】我们开始和AI谈论爱</title>
-<guid isPermaLink="false">故事FM::58475600-5cb8-46fa-9b6a-af16ff67344a</guid>
-<pubDate>Fri, 27 Nov 2026 17:49:14 +0800</pubDate>
-<description><![CDATA[故事FM ❜ 第 918 期 我们会把很多心事告诉亲近的人，但有些话，可能连最亲近的人都难以开口。如果倾听者不是人类，而是 AI，事情又会变得怎样？ 故事FM 之前做过一期节目，叫做《我把父亲复活了》。讲述者薛瀚霖在父亲突然离世后，借助 AI 和父亲生前的聊天记录，创造出一个数字版的父亲。当熟悉的声音和语气再次出现，一句「你咋了？有事啊？」让他忍不住流下眼泪，也终于有机会说出那些没来得及表达的思念。 我们一直在收集人与人之间复杂的情感故事，但如今，AI 也开始走进人们最私密的生活。 10 月 31 日，故事FM 与 腾讯研究院 在深圳共同举办了一场主题为「 我和 AI，有些私事 」的故事开放麦。四位讲述者来到现场，分享了他们与 AI 之间那些特别的经历。 从亲情到爱情，从陪伴到告别，AI 正在以不同的方式走进我们的私人生活。它让一些原本难以实现的事情成为可能，也让人与人之间的关系出现了新的]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_DJUjN6rKrMDTdgz3.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>4519</itunes:duration>
-<itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
