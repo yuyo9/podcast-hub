@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T23:39:17.808378+00:00",
-  "total_items": 102,
-  "ok_sources": 34,
+  "generated_at": "2026-12-24T07:02:39.734199+00:00",
+  "total_items": 105,
+  "ok_sources": 35,
   "total_sources": 60,
   "shows": [
     {
@@ -294,10 +294,10 @@
     },
     {
       "show": "Full of Mind",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 3,
       "feed": "https://fom.fm/rss",
-      "error": "抓取失败：HTTPError",
+      "error": "",
       "author": "Full of Mind"
     },
     {
@@ -357,12 +357,28 @@
       "author": "霓达播台NidaMedia"
     },
     {
+      "show": "资讯早7点",
+      "ok": true,
+      "count": 3,
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
+      "error": "",
+      "author": "王子zzz"
+    },
+    {
       "show": "肥话连篇",
       "ok": true,
       "count": 3,
       "feed": "http://www.ximalaya.com/album/56109512.xml",
       "error": "",
       "author": "肥杰"
+    },
+    {
+      "show": "三个火呛手",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "思宇_XgEd"
     },
     {
       "show": "知行小酒馆",
@@ -381,12 +397,20 @@
       "author": "颜晓静Athena"
     },
     {
-      "show": "三个火呛手",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/7fcrf8d7cmcr",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "思宇_XgEd"
+      "show": "半拿铁 | 商业沉浮录",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/caffebreve.xml",
+      "error": "",
+      "author": "潇磊&刘飞"
+    },
+    {
+      "show": "All Ears English Podcast",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.megaphone.fm/allearsenglish",
+      "error": "",
+      "author": "Lindsay McMahon and Michelle Kaplan"
     },
     {
       "show": "纵横四海",
@@ -405,22 +429,6 @@
       "author": "文化有限"
     },
     {
-      "show": "All Ears English Podcast",
-      "ok": true,
-      "count": 3,
-      "feed": "https://feeds.megaphone.fm/allearsenglish",
-      "error": "",
-      "author": "Lindsay McMahon and Michelle Kaplan"
-    },
-    {
-      "show": "资讯早7点",
-      "ok": true,
-      "count": 3,
-      "feed": "https://www.ximalaya.com/album/109369793.xml",
-      "error": "",
-      "author": "王子zzz"
-    },
-    {
       "show": "正经叭叭",
       "ok": false,
       "count": 0,
@@ -429,20 +437,20 @@
       "author": "惊讶喜剧"
     },
     {
-      "show": "半拿铁 | 商业沉浮录",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/caffebreve.xml",
-      "error": "",
-      "author": "潇磊&刘飞"
-    },
-    {
       "show": "无聊斋",
       "ok": false,
       "count": 0,
       "feed": "https://feed.xyzfm.space/njwyhpcjqn9t",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "教主_单口喜剧"
+    },
+    {
+      "show": "商业就是这样",
+      "ok": true,
+      "count": 3,
+      "feed": "http://www.ximalaya.com/album/46587439.xml",
+      "error": "",
+      "author": "商业就是这样"
     },
     {
       "show": "不吱声",
@@ -461,28 +469,20 @@
       "author": "不开玩笑JokesAside"
     },
     {
-      "show": "谭立人",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "谭立人"
-    },
-    {
-      "show": "思文，败类",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/7bjvvcn8bwlq",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "思文败类"
-    },
-    {
       "show": "Round Table China",
-      "ok": true,
-      "count": 3,
+      "ok": false,
+      "count": 0,
       "feed": "https://aezfm.meldingcloud.com/rss/program/11",
-      "error": "",
+      "error": "抓取失败：IncompleteRead",
       "author": "China Plus"
+    },
+    {
+      "show": "摸鱼早报",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/p3uyn6vmyxn3",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "夏昂"
     }
   ]
 }

@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 23:39:17 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:02:39 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：搞钱女孩、声动早咖啡、资讯早7点、半拿铁 | 商业沉浮录、Round Table China、All Ears English Podcast、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、搞钱女孩、声动早咖啡、资讯早7点、商业就是这样、半拿铁 | 商业沉浮录、文化有限、凹凸电波、声东击西、纵横四海、肥话连篇、没理想编辑部</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2745: Are You Toast? Six Ways to Describe Disaster</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::0364eac6-eed7-11f1-aa04-336b1d5310a9</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE1039797156.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1148</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【搞钱女孩】对话薛兆丰：可以错过，但不要做错！用经济学把自己重新养一遍</title>
 <link>https://www.ximalaya.com/sound/1043725519</link>
@@ -47,6 +58,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【商业就是这样】Vol.287 2026失意大公司·国内篇</title>
+<link>https://www.ximalaya.com/sound/1043689874</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1043689874</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[再次来到《商业就是这样》“2026年终大盘点季”。这是连续三期特别节目中的第一期——2026失意大公司·国内篇。我们选取了五家公司，展开叙述它们过去一年来的失意。 这一年马上就要风驰电掣般地过去了，但打工人们可能并不怀念它。AI让一切都变化都来得很剧烈，总是来不及适应。即使是大公司，也很难从容地应对这样的节奏。 | 主播 | 肖文杰、约小亚 | 时间轴 | 02:00 追觅：“生态化反”的又一次破灭 13:55 珠海华发：城投刚兑信仰差点崩塌 24:20 小米：主业缺芯、汽车失速 34:37 腾讯：刚上AI的船就漏水了，怎么办 44:45 爱奇艺：“中国版奈飞”碰上AI时代 | 延伸资料 | 国务院办公厅 - 国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见（国办函〔2026〕54号） 春光科技 - 关于公司提起诉讼的公告 财新网 - 追觅+天空工场的融资故事 与地方国]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1043689874&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>55:41</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
 <link>https://www.ximalaya.com/sound/1043563452</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
@@ -55,36 +77,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_SFh72pm8qzNF4rG8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>11499</itunes:duration>
 <itunes:author>半拿铁 | 商业沉浮录</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】IN VIDEO: The paradox of China's aviation boom</title>
-<guid isPermaLink="false">Round Table China::1_02766757</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[China is pouring money into enormous airports, with some cities even planning second or third hubs. At the same time, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand doesn't add up, why does the building boom keep going? On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098023445892.mp4" type="audio/mpeg" length="0"/>
-<itunes:duration>2223</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】The paradox of China's aviation boom</title>
-<guid isPermaLink="false">Round Table China::1_2766720</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<description><![CDATA[Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand doesn't add up, why does the building boom keep going? On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>2180</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】IN VIDEO: Will AI make interns a thing of the past?</title>
-<guid isPermaLink="false">Round Table China::1_02766756</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<description><![CDATA[A major Chinese e-commerce platform has reportedly given AI "workers" their own performance ratings, and some are beating human interns. As machines absorb the routine tasks that used to train newcomers, young people face a more difficult path to their first real experience. On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098018835072.mp4" type="audio/mpeg" length="0"/>
-<itunes:duration>1744</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -143,17 +135,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
-<link>https://www.ximalaya.com/sound/1042987975</link>
-<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>8347</itunes:duration>
-<itunes:author>文化有限</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1222 网购“氛围棒”或被追责、英国计划打造第一代无烟者、大米年内涨91%</title>
 <link>https://www.ximalaya.com/sound/1043045525</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1043045525</guid>
@@ -165,6 +146,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【文化有限】Vol.366 冬日特辑：幸好还有这些东西可以喜欢</title>
+<link>https://www.ximalaya.com/sound/1042987975</link>
+<guid isPermaLink="false">文化有限::16cdc1d5-874e-4b6a-9599-0299eff97661</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[本期作品清单： 1）音乐 超哥： 《半途而废》-王菲 大壹：《万花千蕊慈母悲哀》- 珂拉琪 星光： 《Starting From Zero》-Justice / Michael McDonald / Grand Theft Auto VI 2）电影 大壹：《大濛》 星光：《You Can See Everything》（《一切如你所见》） 超哥：《悲惨世界》（2026） 3）电视剧 星光：《踮起脚尖》 超哥：《足球教练》 大壹：《摩登家庭》 4）书 超哥：《里斯本的冬天》 大壹：《那些忧伤的年轻人 》新版 星光：《鼎革之气： 法国大革命前夕的巴黎，1748一178 9 》 片头曲：上天桥 片尾曲：今宵多珍重 主播：星光 / 超哥 / 大壹]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_l6KGROAQJLOxBS2D.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>8347</itunes:duration>
+<itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【凹凸电波】年度游戏推荐：下班以后，才是本宫赛博打工的开始！</title>
 <link>https://www.ximalaya.com/sound/1042867001</link>
 <guid isPermaLink="false">凹凸电波::xmly_track_1042867001</guid>
@@ -173,17 +165,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO_nQsAZl-UgUQ7zw8.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1042867001&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/d4da-audiofreehighqps/BF/34/GKwRIJEO_nQsAZl-UgUQ7zw8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>55:15</itunes:duration>
 <itunes:author>凹凸电波</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【All Ears English Podcast】AEE 2742: As Long As You Listen Today, You'll Learn These Phrases</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::10828f66-eed6-11f1-aeb6-b7e8fec1732c</guid>
-<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE5634102063.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1484</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -217,6 +198,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO_YkLAuG5FgUQp5xx.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1042683282&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/727c-audiofreehighqps/38/DB/GKwRIMAO_YkLAuG5FgUQp5xx.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:39:32</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】商业小样55 | A股为什么有午休？</title>
+<link>https://www.ximalaya.com/sound/1042719036</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1042719036</guid>
+<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[前段时间，美股部分交易所开始推行23小时交易制的消息，在A股市场也引发了关注。这似乎是真正意义上的“资本永不眠”，那么为什么包括A股在内、亚洲多地的证券交易所依然保留了午休呢？本期节目，我们就介绍一下这个神奇的“交易生物钟”是如何形成的。 | 主播 | 肖文杰、约小亚 | 延伸资料 | Wikipedia-上海证券交易所 沪深两市关于调整交易时间的通知 香港交易所考虑取消午休，引发部分券商质疑得不偿失 The Business Times-The unhurried lunch returns for brokers 23-Hour Stock Market: What Extended Hours Mean for Traders | 后期制作 | 潘鑫 | 声音设计 | 刘三菜 | 收听方式 | 你可以通过小宇宙、苹果播客、Spotify、喜马拉雅、网易云音乐、QQ音乐、荔枝、豆瓣等平]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:08</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -283,6 +275,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO-CT1AqZAWgUOTUW1.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1041639513&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/e3df-audiofreehighqps/C1/0E/GKwRIJEO-CT1AqZAWgUOTUW1.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:31:30</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】Vol.286 退市的N种姿势</title>
+<link>https://www.ximalaya.com/sound/1041708457</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
+<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[11月底，连续出现三条关于退市的新闻：爱奇艺收到纳斯达克的退市警告信；恒大汽车被港交所除牌；ST卓然称为上证科创板第一家“市值退市”的公司。这触发我们关注证券市场上一个容易被忽视的环节：退市。被忽视不等于不重要，退市制度是主流交易所建立信任的重要一环，如果没有严格的退市制度，那么在主流交易所上市这件事本身，就没那么稀缺。 但是，退市制度的建立本身，并没有想象中那么容易。处理不慎，也会危及一个市场的根本。 | 主播 | 肖文杰、约小亚 | 时间轴 | 01:18 美股每年约10%的公司退市 07:13 多数交易所不考核盈利，除了A股 09:14 既然股价高低不代表公司好坏，为什么要设“1元退市线”？ 11:50 震撼香港股市的2002年仙股事件 19:56 0.5港元退市线的确立过程，形同菜市场砍价 26:38 对囚徒困境毫无感知的决策层 29:00 为什么5亿成交额能蒸发109亿市值 34]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIDoO-HbQAeBrhgUOeiSW.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1041708457&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/bf57-audiofreehighqps/90/2F/GKwRIDoO-HbQAeBrhgUOeiSW.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:49</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -621,6 +624,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【Full of Mind】我的「隐性内耗」有解吗？</title>
+<link>https://fom.fm/20/</link>
+<guid isPermaLink="false">Full of Mind::6babb912-b5e8-4b5b-a01c-810c5ebb2b58</guid>
+<pubDate>Tue, 17 Nov 2026 23:54:00 +0000</pubDate>
+<description><![CDATA[主播 小果汁 大家好，欢迎收听 Full of Mind 播客，我是主播小果汁。 在社交网络上，我们经常看到这样的集体自嘲：「白天是个情绪稳定的成年人，晚上躺在被窝里开始自我审判」；「把情绪价值留给工位，把精神内耗留给自己」。 这种被社会美德与道德自豪感层层包装的内耗，我们称之为「隐性内耗」。 它最危险的地方，在于它的高度自洽： 你甚至会为自己能咽下委屈、能带病硬撑感到一种悲壮。所以哪怕身体已经开始用失眠、头痛消极罢工，理智依然觉得抽向自己的每一记鞭子，都正义凛然。 这期节目，我想跟大家聊聊这种被社会掌声包裹的隐性内耗，它和普通内耗有什么区别？脑海里那个苛刻的法官究竟从何而来？当身体已经开始用症状消极罢工时，我们又该从哪里，给自己松一松绑？ 愿听完这期节目的你，在今晚能卸下白天的盔甲，安稳地睡个好觉。 [00:09] 引言，什么是隐性内耗？ [04:48] 越无力，为什么越会苛责自己？ []]></description>
+<enclosure url="https://media.fom.fm/audio/uploads/1d84c8f2-2cc5-4132-a58a-6072fbaa2609.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2430</itunes:duration>
+<itunes:author>Full of Mind</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【疯投圈】152 ✪ 韩国考察回顾：文化乘数赋能消费品牌</title>
 <link>https://crazy.capital/152</link>
 <guid isPermaLink="false">疯投圈::https://crazy.capital/152</guid>
@@ -706,6 +720,28 @@
 <enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo5MDUzNywidCI6MX0.hrPChBpabPw9VKITF3suUcxh_sY/chizaogengxin/8206247965_646769.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>43:56</itunes:duration>
 <itunes:author>迟早更新</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Full of Mind】从“淡人”到“老鼠人”：心力破产时代的集体防御</title>
+<link>https://fom.fm/19/</link>
+<guid isPermaLink="false">Full of Mind::6e8bf9d7-21ae-47e2-b45a-a2c13fb634a9</guid>
+<pubDate>Wed, 04 Nov 2026 00:04:00 +0000</pubDate>
+<description><![CDATA[主播 小果汁 这两年，你一定在社交平台上频繁刷到过两个词：工位上情绪波澜不惊、低反应度的“淡人”，以及昼伏夜出、自嘲“鼠鼠我啊”的“老鼠人”。据统计，相关话题在全网的浏览量已经突破了数十亿次。 表面上看，一个是在工位上把对外心理反应调到最低，另一个是在生活里把物理活动空间收缩到最小。但如果从心理动力学的视角看，你会发现它们其实在行使同一种隐秘的心理功能——在心力严重透支的现实里，为自己构筑一座低能耗的安全岛。 一个人要能够表达愤怒，需要有清晰的问责客体，需要敢于承担对抗的代价，更需要在潜意识里相信“我的表达能够带来改变”。当这些前提在现实中变得遥不可及，在我们的心理预算表里，最先被删掉的支出就是愤怒。而那些无处安放的攻击性，最终只能调转枪头，化作向内自嘲的叹息。 今天这一期，我想陪大家一起抽丝剥茧：我们究竟是在怎样的现实处境里，才会把“让自己变小、变淡”当成最划算的生存策略？这套防御替我们]]></description>
+<enclosure url="https://media.fom.fm/audio/uploads/928e3f55-74ac-4fff-b00b-8cf81bb00109.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1781</itunes:duration>
+<itunes:author>Full of Mind</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Full of Mind】毕业以后，我还没准备好长大</title>
+<link>https://fom.fm/18/</link>
+<guid isPermaLink="false">Full of Mind::cc7c54c3-27ec-4c89-8252-64d43feb247f</guid>
+<pubDate>Sun, 25 Oct 2026 13:56:00 +0000</pubDate>
+<description><![CDATA[主播 小果汁 “我也不知道，我现在算什么。”这是很多刚毕业一两年的年轻人，在咨询室里会说出的同一句话。学校的身份没了，熟悉的人散到了不同的城市，社会上好像也没有哪个位置，是专门留给“还在路上”的人的。这一期，我们借发展心理学和精神分析的视角，一起聊聊这段“被默认已经长大”的日子：它从哪里来，人在里面会经历什么，以及我们可以怎样重新理解“长大”这件事。 [00:08] 毕业了，我现在算什么？ [03:22] 心里还没长大，正常吗？ [11:09] 该自己硬撑，还是退回父母身边？ [17:48] 总觉得对自己不满意，很内耗？ [22:51] 越需要帮助越难开口，怎么办？ [28:52] 一回家就焦虑，这对吗？ [32:04] 怎样才算真正长大？ 链接 关于我 联系我们 hi@fom.fm 订阅方式 参考资料 陶喆（2002）《二十二》，收录于专辑《黑色柳丁》 《从“青”守护、向“心”而行，20]]></description>
+<enclosure url="https://media.fom.fm/audio/uploads/6f1dedc7-050c-47db-b03a-3913fd9e3020.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>2194</itunes:duration>
+<itunes:author>Full of Mind</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
