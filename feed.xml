@@ -6,22 +6,31 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 07:24:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:12:38 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：声动早咖啡、资讯早7点、故事FM、Round Table China、声东击西、All Ears English Podcast、搞钱女孩、商业就是这样、半拿铁 | 商业沉浮录、文化有限、凹凸电波、纵横四海</itunes:summary>
+<itunes:summary>聚合节目：Round Table China、资讯早7点、声动早咖啡、故事FM、TSP怪奇档案、声东击西、All Ears English Podcast、搞钱女孩、商业就是这样、半拿铁 | 商业沉浮录、文化有限、凹凸电波</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/34/9a/7e349ad8-b7e9-ecfe-0dd8-4a20a0b53792/mza_5801733478590312553.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/df/e5/47/dfe547ef-339e-df3b-6286-b5864238865a/mza_8940796662846356781.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
 <item>
-<title>【声动早咖啡】咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？</title>
-<link>https://www.ximalaya.com/sound/1043935560</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043935560</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[� 感谢这一年与我们分享好奇的你，也感谢图拉斯对日常创造的支持与鼓励。 在 2026 年的尾声，我们携手图拉斯发起「最小单位的创造」阅读共创活动，邀请 30 位听友共读《超级创造者生活方式图鉴》，为杂志写下属于早咖啡的「听友续页」。� 点击报名问卷（https://sourl.co/5DhEYg），让我们一起为这一年，画上圆满的句号。 感谢图拉斯对本期咖啡豆的支持！图拉斯《超级创造者生活方式图鉴》 （ https://sourl.co/NrMPeX ） 聚焦「记录」，收录了易立竞、姜思达、康堤、张骏等 10 位创造者的深度专访、手机相册里的影像故事，以及真实的日常生活切片。跟随他们的视角，或许能收获将日常记录变为创造的新灵感。 恭喜本期的咖啡豆「 蒙多哟 」获得由图拉斯送出的 《超级创造者生活方式图鉴》杂志 。希望在图拉斯的陪伴下，去发现记录有趣的商业现象。 2020 年，源氏木语在全国还]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043935560&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>17:20</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
+<title>【Round Table China】IN VIDEO: Smart homes, smarter settings</title>
+<guid isPermaLink="false">Round Table China::1_02766782</guid>
+<pubDate>Fri, 25 Dec 2026 09:03:00 +0000</pubDate>
+<description><![CDATA[A house that dims the lights, warms the room and cleans the floor before you ask sounds like the future we were promised. Instead, smart homes have left many of us juggling glitchy gadgets and settings nobody understands. So where does genuinely clever end and over-engineered begin? On the show: Steve, Yushan & Yushun]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098189443816.mp4" type="audio/mpeg" length="0"/>
+<itunes:duration>2111</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【Round Table China】Smart homes, smarter settings</title>
+<guid isPermaLink="false">Round Table China::1_2766764</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[A house that dims the lights, warms the room and cleans the floor before you ask sounds like the future we were promised. Instead, smart homes have left many of us juggling glitchy gadgets and settings nobody understands. So where does genuinely clever end and over-engineered begin? On the show: Steve, Yushan & Yushun]]></description>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098099812083.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1932</itunes:duration>
+<itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -36,13 +45,35 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【声动早咖啡】咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？</title>
+<link>https://www.ximalaya.com/sound/1043935560</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1043935560</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[� 感谢这一年与我们分享好奇的你，也感谢图拉斯对日常创造的支持与鼓励。 在 2026 年的尾声，我们携手图拉斯发起「最小单位的创造」阅读共创活动，邀请 30 位听友共读《超级创造者生活方式图鉴》，为杂志写下属于早咖啡的「听友续页」。� 点击报名问卷（https://sourl.co/5DhEYg），让我们一起为这一年，画上圆满的句号。 感谢图拉斯对本期咖啡豆的支持！图拉斯《超级创造者生活方式图鉴》 （ https://sourl.co/NrMPeX ） 聚焦「记录」，收录了易立竞、姜思达、康堤、张骏等 10 位创造者的深度专访、手机相册里的影像故事，以及真实的日常生活切片。跟随他们的视角，或许能收获将日常记录变为创造的新灵感。 恭喜本期的咖啡豆「 蒙多哟 」获得由图拉斯送出的 《超级创造者生活方式图鉴》杂志 。希望在图拉斯的陪伴下，去发现记录有趣的商业现象。 2020 年，源氏木语在全国还]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043935560&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>17:20</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【故事FM】E921.那时候，你有喜欢过我吗？</title>
 <guid isPermaLink="false">故事FM::87a82889-3c0f-43d7-aaf1-34be57494592</guid>
 <pubDate>Thu, 24 Dec 2026 23:19:59 +0800</pubDate>
 <description><![CDATA[爱哲按： 前不久播出的青春往事节目《 原来，那时候你喜欢我 》，非常受大家的喜爱，所以我们加急做出了今天这期青春往事的续集。在上一期节目里，我提到了岩井俊二的电影《情书》。在《情书》里，还有一个同样让人难以忘记的画面。 清晨的雪山上，女主角渡边博子面向白色山谷，用尽全身力气反复大喊：「 你好吗？我很好 ！」 山谷很静，雪光很亮，没有人回答她。 直到很多年以后我们才明白，博子其实并不是在等山谷里的回音，她只是在用这句话，给那段再也回不去的过去，画上一个体面的句号。 如果说上一集，我们翻开的是那张「没来得及看清的借书卡」，那么在很多人的青春里，其实还藏着这样一句「没能等来回音的追问」。 十几岁的年纪里，我们自卑、小心翼翼，总是习惯把 喜欢 藏得很深，把 对方 放得很高。我们攒了满肚子的委屈、试探和疑问——「你有没有喜欢过我？」「当年你为什么不说话？」——可那些话在喉咙里绕了一圈又一圈，最终还是]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_DEv4leXTRrjwkQon.m4a" type="audio/mpeg" length="0"/>
+<enclosure url="https://tk.wavpub.com/WPTK_DEv4leXTRrjwkQon-284099616537.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>5055</itunes:duration>
 <itunes:author>故事FM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：半人高的酒坛，和枕下的剔骨刀，一家团聚了</title>
+<link>https://www.ximalaya.com/sound/1043912163</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1043912163</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 《找爸爸》的结局篇来了！ 所有伏笔即将揭开 幕后真凶浮出水面 打开反锁的主卧房门 你究竟看到了什么？ 枕头下为何埋着剔骨尖刀？ 阳台上的酒缸藏着什么秘密？ 轮番登门的熟人又有何目的？ “屋里酒味太冲 盖不住里头的腥气 还有，家里的烂肉 记得丢” 回忆正在一点点复苏 门外突然响起最后的敲门声 这一次 ——你，要开门吗？ BGM：MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPAqigAveoZAUSbYcw.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1043912163&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/f174-audiofreehighqps/D6/A3/GKwRIaIPAqigAveoZAUSbYcw.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:42:30</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -52,16 +83,6 @@
 <description><![CDATA[A milk tea. A bowl of rice. A sleepless night. What if each one left a clue about your health? Young people are now wearing tiny arm sensors that read blood sugar all day and night, turning everyday habits into data. Some find freedom in the numbers. Others can't stop staring at them. / Don't let labels define you (16:06). On the show: Fei Fei，Steve & Yushun]]></description>
 <enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098104096078.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1377</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Round Table China】Turning down the city's noise</title>
-<guid isPermaLink="false">Round Table China::1_2766770</guid>
-<pubDate>Thu, 24 Dec 2026 09:20:00 +0000</pubDate>
-<description><![CDATA[City life has a soundtrack: traffic, construction, people going about their day. But when sounds land in the wrong place or at the wrong time, they become noise. In China, complaints are climbing. Late-night construction and noisy neighbors are familiar culprits. Wind turbines and delivery drones are adding new layers. On the show: Fei Fei，Steve & Yushun]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098104031200.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1778</itunes:duration>
 <itunes:author>Round Table China</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
@@ -99,17 +120,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】小红书计划上线众筹功能，耐克考虑与当家球星解约</title>
-<link>https://www.ximalaya.com/sound/1043672136</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043672136</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[小红书预计将在 2027 年 1 月上线众筹功能，首期活动已开始公开征集科技硬件、文创衍生等领域的项目。 NBA 球星勒布朗·詹姆斯投资的一项篮球联赛与耐克旗下的青年篮球联赛存在竞争，耐克可能会取消詹姆斯的终身代言人身份。 此外，你会听到更多与日常生活息息相关的商业科技动态： 脆皮捏捏乐带火义乌外贸 韩国游客带动薛记红薯干销量 丹东草莓价格大幅下跌 还有 SpaceX、月之暗面、美特斯邦威和涪陵榨菜的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4PAZqEAFJRvgUSG86d.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043672136&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c67c-audiofreehighqps/20/7F/GKwRIW4PAZqEAFJRvgUSG86d.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>11:06</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1224 王虹再获奖、全球网安厂商爆单、“懂你意思”、马拉多纳死亡案宣判</title>
 <link>https://www.ximalaya.com/sound/1043683697</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1043683697</guid>
@@ -118,6 +128,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJIPAadJAHXDMwUSIdhD.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043683697&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/eb36-audiofreehighqps/85/78/GKwRIJIPAadJAHXDMwUSIdhD.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>15:53</itunes:duration>
 <itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】小红书计划上线众筹功能，耐克考虑与当家球星解约</title>
+<link>https://www.ximalaya.com/sound/1043672136</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1043672136</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[小红书预计将在 2027 年 1 月上线众筹功能，首期活动已开始公开征集科技硬件、文创衍生等领域的项目。 NBA 球星勒布朗·詹姆斯投资的一项篮球联赛与耐克旗下的青年篮球联赛存在竞争，耐克可能会取消詹姆斯的终身代言人身份。 此外，你会听到更多与日常生活息息相关的商业科技动态： 脆皮捏捏乐带火义乌外贸 韩国游客带动薛记红薯干销量 丹东草莓价格大幅下跌 还有 SpaceX、月之暗面、美特斯邦威和涪陵榨菜的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIW4PAZqEAFJRvgUSG86d.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043672136&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c67c-audiofreehighqps/20/7F/GKwRIW4PAZqEAFJRvgUSG86d.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>11:06</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -143,16 +164,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【Round Table China】IN VIDEO: The paradox of China's aviation boom</title>
-<guid isPermaLink="false">Round Table China::1_02766757</guid>
-<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[China is pouring money into enormous airports, with some cities even planning second or third hubs. At the same time, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand doesn't add up, why does the building boom keep going? On the show: Steve, Fei Fei & Yushan]]></description>
-<enclosure url="https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098023445892.mp4" type="audio/mpeg" length="0"/>
-<itunes:duration>2223</itunes:duration>
-<itunes:author>Round Table China</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【All Ears English Podcast】AEE 2744: Are You a Day Late and a Dollar Short?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
 <guid isPermaLink="false">All Ears English Podcast::d97f5714-eed6-11f1-814b-0701021d2c84</guid>
@@ -164,17 +175,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】卖铜关公、铜葫芦也能上市，小众的铜摆件生意是如何做大的？</title>
-<link>https://www.ximalaya.com/sound/1043356594</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043356594</guid>
-<pubDate>Tue, 22 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[从铜葫芦、铜马到铜关公，商场里专卖铜制工艺品的门店越来越多。靠着卖这些摆件，铜师傅已经登陆港交所，朱炳仁·铜的年营收也从 2023 年的 4.8 亿元涨到了 2025 年的 10 亿元以上。为什么有人愿意花几百上千元，甚至上万元，买一件铜制工艺品？本期轻解读就与之相关 [05:18]。你买过铜制工艺品吗？平时给人送礼，你一般会选什么？在评论区和我们一起聊聊吧。 本期还有关于 DeepSeek、OpenAI、SpaceX 和追觅的新动态 [01:15]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 加入听友群 节目专属听友群开放中，这里会有节目动态、「周五限定」的社群活动和突然掉落的专属福利，扫码添加声小音企业微信�并发送「早咖啡」，拉你入群。 点击链接查看二维码：https://eg76rdcl6g.feishu.cn/wiki]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEPADHBAG86pwURoo5T.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043356594&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/d6cd-audiofreehighqps/9C/C9/GKwRIJEPADHBAG86pwURoo5T.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>15:00</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1223 图拉斯｜京东注资追觅、基金投教短剧登上红果、“Token自由岛”落地浙江黄龙岛</title>
 <link>https://www.ximalaya.com/sound/1043349093</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1043349093</guid>
@@ -183,6 +183,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPACr5AJRzUwURnv0v.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043349093&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/fdcc-audiofreehighqps/08/F5/GKwRIJEPACr5AJRzUwURnv0v.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>20:01</itunes:duration>
 <itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】卖铜关公、铜葫芦也能上市，小众的铜摆件生意是如何做大的？</title>
+<link>https://www.ximalaya.com/sound/1043356594</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1043356594</guid>
+<pubDate>Tue, 22 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[从铜葫芦、铜马到铜关公，商场里专卖铜制工艺品的门店越来越多。靠着卖这些摆件，铜师傅已经登陆港交所，朱炳仁·铜的年营收也从 2023 年的 4.8 亿元涨到了 2025 年的 10 亿元以上。为什么有人愿意花几百上千元，甚至上万元，买一件铜制工艺品？本期轻解读就与之相关 [05:18]。你买过铜制工艺品吗？平时给人送礼，你一般会选什么？在评论区和我们一起聊聊吧。 本期还有关于 DeepSeek、OpenAI、SpaceX 和追觅的新动态 [01:15]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 加入听友群 节目专属听友群开放中，这里会有节目动态、「周五限定」的社群活动和突然掉落的专属福利，扫码添加声小音企业微信�并发送「早咖啡」，拉你入群。 点击链接查看二维码：https://eg76rdcl6g.feishu.cn/wiki]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEPADHBAG86pwURoo5T.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043356594&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/d6cd-audiofreehighqps/9C/C9/GKwRIJEPADHBAG86pwURoo5T.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>15:00</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -293,6 +304,17 @@
 <enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjkxMDQ1LCJ0IjoxfQ.vkwJLkLbai77x4UB8xthiK9nB5o/uxcoffee/8202442858_688679.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>51:30</itunes:duration>
 <itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：冰箱里的生肉，和消失的爸妈</title>
+<link>https://www.ximalaya.com/sound/1041854550</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1041854550</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 新的文字闯关游戏来啦 本次的故事《找爸爸》 主打的是家庭悬疑探案风格 一张字迹发抖的纸条 一觉醒来无人的家 满屋挥之不去的酒味 还有从外面锁死的主卧房门 爸妈为何在一夜之间不见踪影？ “肉在冰箱，别乱翻” “今天不上学…记得吃药” 看似平淡的日常下 却充满着诡异与违和 那个完全空白的“昨天” 究竟发生了什么？ BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIO-TaNAkRzigUOrYBk.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1041854550&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/4e4c-audiofreehighqps/FE/A3/GKwRIJIO-TaNAkRzigUOrYBk.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:18:19</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -413,6 +435,17 @@
 <enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3138</itunes:duration>
 <itunes:author>故事FM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】志怪故事：枫树夜猿愁自断，女萝山鬼语相邀</title>
+<link>https://www.ximalaya.com/sound/1039962682</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1039962682</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 / 老张 志怪系列继续！ 在古人的故事里 鬼神精怪不只用来吓人 它更是一面照妖镜 既照苍生万物，也照人心痴怨 本期节目 有邂逅古代笔仙的致富迷局 有恋爱脑千金死而复生猛烈追爱 还有人类cos狐仙的反向操作 … 故事分别是—— 驱狐僧人 / 碧澜堂 / 狂生 / 伪托狐女 / 鄂州南市女 / 赵旭 / 逞勇遭辱 BGM：猜灯谜 - 麦振鸿]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIO8Bu5AZbMKAUKuNJl.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1039962682&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/c59a-audiofreehighqps/3A/90/GKwRIaIO8Bu5AZbMKAUKuNJl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>54:53</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
