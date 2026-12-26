@@ -6,10 +6,10 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 14:04:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:38:16 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、故事FM、TSP怪奇档案、声东击西、搞钱女孩、商业就是这样、半拿铁 | 商业沉浮录、文化有限</itunes:summary>
+<itunes:summary>聚合节目：没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、故事FM、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、文化有限、凹凸电波</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
@@ -145,17 +145,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【商业就是这样】Vol.287 2026失意大公司·国内篇</title>
-<link>https://www.ximalaya.com/sound/1043689874</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1043689874</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[再次来到《商业就是这样》“2026年终大盘点季”。这是连续三期特别节目中的第一期——2026失意大公司·国内篇。我们选取了五家公司，展开叙述它们过去一年来的失意。 这一年马上就要风驰电掣般地过去了，但打工人们可能并不怀念它。AI让一切都变化都来得很剧烈，总是来不及适应。即使是大公司，也很难从容地应对这样的节奏。 | 主播 | 肖文杰、约小亚 | 时间轴 | 02:00 追觅：“生态化反”的又一次破灭 13:55 珠海华发：城投刚兑信仰差点崩塌 24:20 小米：主业缺芯、汽车失速 34:37 腾讯：刚上AI的船就漏水了，怎么办 44:45 爱奇艺：“中国版奈飞”碰上AI时代 | 延伸资料 | 国务院办公厅 - 国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见（国办函〔2026〕54号） 春光科技 - 关于公司提起诉讼的公告 财新网 - 追觅+天空工场的融资故事 与地方国]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1043689874&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>55:41</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
 <link>https://www.ximalaya.com/sound/1043563452</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
@@ -255,17 +244,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【商业就是这样】商业小样55 | A股为什么有午休？</title>
-<link>https://www.ximalaya.com/sound/1042719036</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1042719036</guid>
-<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[前段时间，美股部分交易所开始推行23小时交易制的消息，在A股市场也引发了关注。这似乎是真正意义上的“资本永不眠”，那么为什么包括A股在内、亚洲多地的证券交易所依然保留了午休呢？本期节目，我们就介绍一下这个神奇的“交易生物钟”是如何形成的。 | 主播 | 肖文杰、约小亚 | 延伸资料 | Wikipedia-上海证券交易所 沪深两市关于调整交易时间的通知 香港交易所考虑取消午休，引发部分券商质疑得不偿失 The Business Times-The unhurried lunch returns for brokers 23-Hour Stock Market: What Extended Hours Mean for Traders | 后期制作 | 潘鑫 | 声音设计 | 刘三菜 | 收听方式 | 你可以通过小宇宙、苹果播客、Spotify、喜马拉雅、网易云音乐、QQ音乐、荔枝、豆瓣等平]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>12:08</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【没理想编辑部】Vol.247 年终消费盘点！我的钱是如何被大风刮走的？</title>
 <link>https://shop.vistopia.com.cn/article?article_id=1054675</link>
 <guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/71ef176003d6240764b4d97023652453f276b7e6</guid>
@@ -340,17 +318,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO-CT1AqZAWgUOTUW1.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1041639513&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/e3df-audiofreehighqps/C1/0E/GKwRIJEO-CT1AqZAWgUOTUW1.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:31:30</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【商业就是这样】Vol.286 退市的N种姿势</title>
-<link>https://www.ximalaya.com/sound/1041708457</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1041708457</guid>
-<pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[11月底，连续出现三条关于退市的新闻：爱奇艺收到纳斯达克的退市警告信；恒大汽车被港交所除牌；ST卓然称为上证科创板第一家“市值退市”的公司。这触发我们关注证券市场上一个容易被忽视的环节：退市。被忽视不等于不重要，退市制度是主流交易所建立信任的重要一环，如果没有严格的退市制度，那么在主流交易所上市这件事本身，就没那么稀缺。 但是，退市制度的建立本身，并没有想象中那么容易。处理不慎，也会危及一个市场的根本。 | 主播 | 肖文杰、约小亚 | 时间轴 | 01:18 美股每年约10%的公司退市 07:13 多数交易所不考核盈利，除了A股 09:14 既然股价高低不代表公司好坏，为什么要设“1元退市线”？ 11:50 震撼香港股市的2002年仙股事件 19:56 0.5港元退市线的确立过程，形同菜市场砍价 26:38 对囚徒困境毫无感知的决策层 29:00 为什么5亿成交额能蒸发109亿市值 34]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO-HbQAeBrhgUOeiSW.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1041708457&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/bf57-audiofreehighqps/90/2F/GKwRIDoO-HbQAeBrhgUOeiSW.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:04:49</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
