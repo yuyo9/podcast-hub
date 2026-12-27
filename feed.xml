@@ -6,10 +6,10 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 22:38:16 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 06:51:56 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、资讯早7点、故事FM、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、文化有限、凹凸电波</itunes:summary>
+<itunes:summary>聚合节目：没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、文化有限、凹凸电波、纵横四海</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
@@ -55,17 +55,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043935560&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>17:20</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【资讯早7点】1225 抓娃娃列入博彩规管、“抗癌针”可报销、马尔代夫重启死刑</title>
-<link>https://www.ximalaya.com/sound/1044017752</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1044017752</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月25日 星期五。 00:15 黄金或创13年来最大年度跌幅。（21世纪经济报道） 01:20 腾讯龙虾正式停运。（界面新闻、财闻） 02:00 追觅再获新融资。（每日经济新闻） 02:58 “抗癌针”CAR-T可报销了。（21世纪经济报道） 各地资讯： 05:10 香港把抓娃娃列入博彩规管。（南方日报） 06:18 冰雪雕刻师日薪千元。（央视财经） � 06:57 Anthropic在东亚收书超850吨，扫描后全部销毁。（界面新闻） 08:39 首尔大学拟定向培养半导体人才。（每日经济新闻） 09:48 日本黄瓜价格，比金枪鱼还高了。（财联社） 11:12 巴西里约热内卢首次进入最高级别高温预警。（新华社） 11:50 马尔代夫重启死刑。（红星新闻） � 12:37 华谊兄弟宣布拍《狄仁杰之持械入唐》电影。（每日经济新闻） � 13:55 电池弹跳测试 把电池的负极朝]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoPAwJXAIqebwUSnBH9.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1044017752&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/b6b2-audiofreehighqps/63/DD/GKwRIDoPAwJXAIqebwUSnBH9.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>18:42</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -134,17 +123,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1224 王虹再获奖、全球网安厂商爆单、“懂你意思”、马拉多纳死亡案宣判</title>
-<link>https://www.ximalaya.com/sound/1043683697</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1043683697</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月24日 星期四。 00:15 个税专项附加扣除确认即将截止。 00:32 男性用户线上买金变多了。（第一财经） 02:11 我国微短剧用户规模7.7亿人。（第一财经） 03:04 机票价格“大跳水”。（每日经济新闻） 04:42 中国数学家王虹再获国际大奖。（新华社） 05:53 全球网安厂商爆单了。（财联社） 07:06 B站2026年度弹幕公布。（红星新闻） 各地资讯： 7:54 上海将发放词元补贴。（上海证券报） � 08:57 欧洲多家企业和机构近期接连遭遇网络攻击。（新华社） 09:22 某AI公司推“工作禁令”：原则上禁止不借助AI工作。（中新经纬） ️ 10:35 马拉多纳死亡案宣判。（界面新闻） � 11:28 适量吃豆有助于降低高尿酸风险 越来越多的研究显示：豆制品根本不是“尿酸推手”，豆制品吃对了反而能帮着降低高尿酸风险。 复旦大学研究发现：适量吃]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIPAadJAHXDMwUSIdhD.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043683697&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/eb36-audiofreehighqps/85/78/GKwRIJIPAadJAHXDMwUSIdhD.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>15:53</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
 <link>https://www.ximalaya.com/sound/1043563452</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
@@ -175,17 +153,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPADHBAG86pwURoo5T.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043356594&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/d6cd-audiofreehighqps/9C/C9/GKwRIJEPADHBAG86pwURoo5T.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>15:00</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【资讯早7点】1223 图拉斯｜京东注资追觅、基金投教短剧登上红果、“Token自由岛”落地浙江黄龙岛</title>
-<link>https://www.ximalaya.com/sound/1043349093</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1043349093</guid>
-<pubDate>Tue, 22 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月23日 星期三。 本期节目是与 图拉斯 共同呈现的特别企划「最小单位的创造」系列节目之一。 00:22 今年我国快递业务量已突破2000亿件，创历史新高。（每日经济新闻） 01:12 清华2026届就业数据出炉。（财闻） 02:29 基金投教短剧登上红果。（财联社） 03:15 京东：决定向追觅科技注资。（华尔街见闻） 04:02 小红书将上线众筹功能。（界面新闻） 04:36 拼多多客服热线：60岁以上老人来电，优先转人工。（新华社） 各地资讯： 05:20 全国首个“Token自由岛”落地浙江黄龙岛。（财闻） � 06:35 马斯克赠送的股票到账了，920万美国儿童，每人300美元。（第一财经） 07:21 意大利西西里岛一小镇新规：禁止在黑手党墓前拍照、录像或直播。（央视新闻） 08:45 东京房价创21年来最大跌幅。（界面新闻） � 09:20 耐克终止与杜兰]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEPACr5AJRzUwURnv0v.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043349093&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/fdcc-audiofreehighqps/08/F5/GKwRIJEPACr5AJRzUwURnv0v.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>20:01</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
