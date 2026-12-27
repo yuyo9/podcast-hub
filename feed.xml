@@ -6,13 +6,34 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 14:14:34 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:46:31 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：来都来了 | 听了再走、没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录、文化有限、凹凸电波</itunes:summary>
+<itunes:summary>聚合节目：疯投圈、津津乐道、来都来了 | 听了再走、没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【疯投圈】155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼</title>
+<link>https://crazy.capital/155</link>
+<guid isPermaLink="false">疯投圈::https://crazy.capital/155</guid>
+<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
+<description><![CDATA[2026年末最后一期节目，我们沿着黄海作品《趋势红利》重点阐述、也在往期节目中多次探讨过的「圈层化」趋势，聊聊两门百亿级的生意：小天才和泡泡玛特。 圈层化的代表人群是「一老一小」：过往我们聊过多次银发经济，这次先看看小学生手腕上的小玩意儿。小天才一年能卖百亿元的儿童手表，跟它自带的聊天工具「微聊」有什么关系？孩子戴上小天才，碰一碰就能加同学，而微信则被小天才生态拒之门外。华为、小米的儿童手表可以装儿童版微信，孩子能进微信群，谁来加好友由家长审核。戴表的是孩子，买单的是家长。两类产品各自打动了谁？ 再看另一个圈层生意的典型：泡泡玛特。过去一年多，泡泡玛特经历了势如破竹的破圈过程，但破圈的后遗症也显而易见：2026年第三季度的销售额比前年同期翻了一倍，却比去年同期少了将近一半。Labubu爆火后在海外快速退潮，星星人的增长能补上多少？北京的泡泡玛特城市乐园打造沉浸式体验，能让多少人从买一次玩偶]]></description>
+<enclosure url="https://rio.xyzcdn.net/crazycapital/ep155.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>4595</itunes:duration>
+<itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【津津乐道】从全民养虾到 AI 短剧，2026 年的 AI 圈到底发生了什么？</title>
+<guid isPermaLink="false">津津乐道::bb525822-c73f-4e66-badb-5b1a5cc4fdf9</guid>
+<pubDate>Sun, 27 Dec 2026 23:09:37 +0800</pubDate>
+<description><![CDATA[一转眼来到 2026 年底，按照惯例，我们来做一期年终盘点。 如果今年只是把发了什么新模型、出了什么新功能按时间线念一遍，直接问 AI 可能总结得比我们还好。 但 2026 年最大的变化，是很多东西真真切切地走进了我们的工作和生活，把过去十几年的习惯与认知反复打碎。 本期节目，我们携手 知乎 2026 年度盘点「2026，重新认识一下？」 ，试着回答那个年度之问：“2026 的哪个瞬间，让你重新认识了世界，也重新认识了自己？” 这一期，我们从年初全民抢购 Mac mini “养虾”破圈聊起，盘点了 AI 短剧冲击横店、Vibe Coding 与“一人公司”的商业真相、企业落地的现实骨感、国产开源模型与算力账本，还有老黄的“十一天”——最终，又回到了 AI 时代下“人”的价值。 “这一年，需要重置的或许不只是 AI 的额度，还有身处 AI 时代的我们自己。” 【本期互动】 欢迎在评论区或前往]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_2vM4NWsIAwWuSbTy.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>6122</itunes:duration>
+<itunes:author>津津乐道</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【来都来了 | 听了再走】No. 317 - 6个改变我们人生的习惯，一定要带去2027！</title>
 <link>https://www.ximalaya.com/sound/1044523272</link>
@@ -592,16 +613,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【津津乐道】拆解 AI 时代的内容创作流水线，哪些环节在提效，哪些正在贬值？ | 狂喜播客节</title>
-<guid isPermaLink="false">津津乐道::808e8dec-bf3f-49cf-a867-e4dc7afe83ba</guid>
-<pubDate>Mon, 23 Nov 2026 23:00:00 +0800</pubDate>
-<description><![CDATA[当算法与大模型逐步接管内容生产里的标准化“行活”，我们熟悉的那条创作流水线，正在经历一场静默却剧烈的重塑。 技术不断把行业的水位线与及格线推向高处—— 过去依赖苦力堆砌、单点技能或信息差换取红利的环节，正在以肉眼可见的速度失去溢价； 而那些曾经被视作“低效、冗长、甚至有些笨拙”的真实瞬间，却在算力洪流中显露出前所未有的稀缺性。 本期节目录制与狂喜播客节现场，围绕“AI 时代的内容创作”展开了一场线下现场对谈。 我们从一线创作者的真实账本出发，逐一拆解这条正在被改写的流水线：从多模态出图、辅助剪辑与视频切片，到制作人思维、定价权博弈，再到碳基生命独有的“活人感”与情感连接。 当 AI 已经能轻松交出一份 80 分的标准化答卷，创作者该如何安放自己的时间、审美与偏见？ 希望这场充满坦诚与交锋的对话，能为你提供一份清醒而笃定的创作坐标。 本期主播与对谈嘉宾 朱峰 ：《津津乐道》播客创始人、声湃（]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_vAi0Ca5dsV7Dr5l5.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>5090</itunes:duration>
-<itunes:author>津津乐道</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【文化土豆】调戏汤姆·斯托帕德的「利奥波德城」</title>
 <link>https://shows.acast.com/culturepotato/episodes/6b01b099c2063ef6309a9984</link>
 <guid isPermaLink="false">文化土豆::6b01b099c2063ef6309a9984</guid>
@@ -643,17 +654,6 @@
 <enclosure url="https://media.fom.fm/audio/uploads/1d84c8f2-2cc5-4132-a58a-6072fbaa2609.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>2430</itunes:duration>
 <itunes:author>Full of Mind</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【疯投圈】152 ✪ 韩国考察回顾：文化乘数赋能消费品牌</title>
-<link>https://crazy.capital/152</link>
-<guid isPermaLink="false">疯投圈::https://crazy.capital/152</guid>
-<pubDate>Tue, 17 Nov 2026 22:00:00 +0000</pubDate>
-<description><![CDATA[疯投圈首期韩国游学考察归来，我们分享下感受与收获，特别是和之前五次日本考察的对比。日韩商业气质差异鲜明：日本企业重视产品和长期主义；韩国商业更像一个巨大的秀场，重视表达、包装、流量。韩流的「文化乘数」效应让韩国消费品牌获得了极大助益。 文化影响力为什么是一门好生意？如何溢出到其他产业？ 中国企业从韩流的影响力中，可以借用什么能力？ 韩流四大娱乐公司营收加起来不如腾讯音乐，为何其影响力远超自身体量？ 圣水洞月租百万的沿街店铺，竟然不是零售而是传播？ K-Beauty风靡全球：中国品牌虽然产品和运营都很强，但在海外业绩远逊于韩国品牌，差在哪？ 霸王茶姬在韩国走红：弱化中国元素反而可能是国际化的有效方法？ 「产品学日本、营销学韩国」，那成长期企业应该先学谁？ 疯投圈韩国考察 疯投圈第二期韩国考察计划于2027年春季进行，感兴趣的朋友请微信搜索「疯投圈」服务号，发送关键词「韩国」预约了解。 疯投圈]]></description>
-<enclosure url="https://rio.xyzcdn.net/crazycapital/ep152.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>4315</itunes:duration>
-<itunes:author>疯投圈</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
