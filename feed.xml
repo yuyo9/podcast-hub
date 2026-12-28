@@ -6,13 +6,68 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 22:46:31 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 07:44:34 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：疯投圈、津津乐道、来都来了 | 听了再走、没理想编辑部、All Ears English Podcast、不开玩笑 Jokes Aside、声动早咖啡、故事FM、TSP怪奇档案、声东击西、搞钱女孩、半拿铁 | 商业沉浮录</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、肥话连篇、声动早咖啡、资讯早7点、商业就是这样、疯投圈、津津乐道、来都来了 | 听了再走、没理想编辑部、不开玩笑 Jokes Aside、故事FM、声东击西</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2746: How Much Should You Tip in the U.S.?</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::c760186c-f2cc-11f1-a833-0f6f3e8d7996</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE4711426289.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1435</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【肥话连篇】管他呢，大喊一声“明年会比今年好”！｜VOL.254</title>
+<link>https://www.ximalaya.com/sound/1044822706</link>
+<guid isPermaLink="false">肥话连篇::xmly_track_1044822706</guid>
+<pubDate>Sun, 27 Dec 2026 23:30:00 +0000</pubDate>
+<description><![CDATA[2026年的最后一期节目了，很希望大家能跟着我俩一起为自己的2026圆满收个尾。 我们一直不喜欢做那种很常规的年度总结和盘点，所以每年都很努力去想一些有意思的点子来带大家以不一样的视角回看自己的一年，今年也是如此，我们想通过一次「假设性问答」来跟大家一起回顾咱们的2026。（正好很多听友也很期待假设性问答主题了）我们想了一些能引导我们回顾过去这一年的有趣的假设，希望能帮大家唤醒一些不一样的记忆。欢迎大家一边听一边把你的答案分享在评论区～ 假设1：带着记忆重回1月1日，不能改变任何事情，你是否愿意再过一遍2026年？ 假设2：如有有一台对讲机可以和2026年1月1日的自己简短通话，你想说什么？ 假设3：2026年有一天可以被存档保留不断重温，你会选哪一天？ 假设4：2026年又有哪一天的记忆和感受你想彻底删除？ 假设5：如果可以体验任何人的2026，你想魂穿到谁身上？ 假设6：如果让AI帮你]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIDoPBuXcAregPgUUMibv.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1044822706&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/4a4a-audiofreehighqps/5C/77/GKwRIDoPBuXcAregPgUUMibv.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:33:51</itunes:duration>
+<itunes:author>肥话连篇</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】不产榴莲的山东临沂，怎么做起了全国的榴莲千层生意？</title>
+<link>https://www.ximalaya.com/sound/1044788618</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1044788618</guid>
+<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[与辉同行自有品牌的榴莲千层蛋糕，美团旗下小象超市销售的苏丹王榴莲千层，以及河南连锁超市鲜风生活销售的猫山王榴莲千层，都出自山东临沂的工厂。榴莲的主要产地基本都在东南亚，位于山东的临沂为什么会做起了榴莲千层蛋糕的生意？本期轻解读就与之相关 [06:06]。你会在意买到的蛋糕是冷冻之后再解冻的吗？ 购买商超的自有品牌产品时，你会特意翻看一下生产商到底是谁吗？在评论区和我们一起聊聊吧。 本期还有关于麦当劳、拉面说、字节跳动和亚马逊的新动态 [01:45]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPBsHoAHr4iwUUGF98.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1044788618&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/726e-audiofreehighqps/D3/E5/GKwRIaIPBsHoAHr4iwUUGF98.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>16:35</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【资讯早7点】1228 北京4小时8分直达上海、家政行业缺人、超九成微短剧AI做、AI办公的效率悖论</title>
+<link>https://www.ximalaya.com/sound/1044806143</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1044806143</guid>
+<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月28日 星期一。 00:15 多所高校就校园网络安全风险防范工作发布紧急通知。（澎湃新闻） 01:13 家政行业当前月薪过万，急缺人。（央视财经） 02:14 全国日均词元调用量超1200万亿，全国日均词元调用量3年涨1200倍。（新浪科技） 02:40 前10月微短剧产量同比大涨1600%，超九成是AI做的。（央视新闻） 各地资讯： 03:04 北京4小时8分一站直达上海。（央视网） 04:00 京冀首条跨省地铁22号线开通。（北京日报） 05:00 熊猫主题列车正式投入运营。（人民日报） � 05:45 韩国超六成录取生放弃半导体专业，选医的考生很多。（中新经纬） 07:00 AI办公的效率悖论：干活越来越快，下班却未必更早。（财联社） � 07:47 剧版《哈利·波特》开播，JK罗琳力挺黑人斯内普演员。（观察者网综合） � 08:40 冬季洗澡 洗得太勤是冬季皮]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIPBtGZAGIa3wUUI-mG.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1044806143&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/fd5f-audiofreehighqps/9D/F9/GKwRIJIPBtGZAGIa3wUUI-mG.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>13:14</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】城市就是这样 23 | 高崎机场搬走之后，厦门还能变多大？</title>
+<link>https://www.ximalaya.com/sound/1044836084</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1044836084</guid>
+<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[从厦大出发，20分钟就能到航站楼登机，这是属于厦门独特的城市便利。2027年初翔安新机场启用在即，服役40余年的高崎机场也将谢幕。为什么厦门没保留双机场，而是彻底关停它？ 1982年，急于招商的厦门借来外资贷款，22个月建成高崎机场，更凭单跑道创下近3000万人次年客流的纪录。但长期浓缩在岛内的特区红利，造就人均经济奇迹的同时，也让158平方公里的本岛面临土地见顶、高房价与“人不出岛”的困局。 如今鹭岛外已承载厦门全市六成人口，以及新能源、平板显示、半导体等产业。告别高崎，更像是厦门的一次精神“断奶”。本期《城市就是这样》，我们就从一座机场的搬迁聊起，看厦门如何逐渐走出鹭岛。 | 主播 | 肖文杰、约小亚 | 嘉宾 | 沈从乐，第一财经城市研究所主编 | 时间轴 | 03:15 从厦大开车出发，20分钟就能登机的极速体验 08:41 22个月工期，造出一条近3000万客流的机场跑道 14:]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEPBvbHAOKQeQUUO8Zb.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1044836084&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/cba6-audiofreehighqps/C7/71/GKwRIJEPBvbHAOKQeQUUO8Zb.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>30:34</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【疯投圈】155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼</title>
 <link>https://crazy.capital/155</link>
@@ -90,6 +145,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【资讯早7点】1225 抓娃娃列入博彩规管、“抗癌针”可报销、马尔代夫重启死刑</title>
+<link>https://www.ximalaya.com/sound/1044017752</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1044017752</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月25日 星期五。 00:15 黄金或创13年来最大年度跌幅。（21世纪经济报道） 01:20 腾讯龙虾正式停运。（界面新闻、财闻） 02:00 追觅再获新融资。（每日经济新闻） 02:58 “抗癌针”CAR-T可报销了。（21世纪经济报道） 各地资讯： 05:10 香港把抓娃娃列入博彩规管。（南方日报） 06:18 冰雪雕刻师日薪千元。（央视财经） � 06:57 Anthropic在东亚收书超850吨，扫描后全部销毁。（界面新闻） 08:39 首尔大学拟定向培养半导体人才。（每日经济新闻） 09:48 日本黄瓜价格，比金枪鱼还高了。（财联社） 11:12 巴西里约热内卢首次进入最高级别高温预警。（新华社） 11:50 马尔代夫重启死刑。（红星新闻） � 12:37 华谊兄弟宣布拍《狄仁杰之持械入唐》电影。（每日经济新闻） � 13:55 电池弹跳测试 把电池的负极朝]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIDoPAwJXAIqebwUSnBH9.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1044017752&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/b6b2-audiofreehighqps/63/DD/GKwRIDoPAwJXAIqebwUSnBH9.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>18:42</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【故事FM】E921.那时候，你有喜欢过我吗？</title>
 <guid isPermaLink="false">故事FM::87a82889-3c0f-43d7-aaf1-34be57494592</guid>
 <pubDate>Thu, 24 Dec 2026 23:19:59 +0800</pubDate>
@@ -97,17 +163,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_DEv4leXTRrjwkQon-284099616537.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>5055</itunes:duration>
 <itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：半人高的酒坛，和枕下的剔骨刀，一家团聚了</title>
-<link>https://www.ximalaya.com/sound/1043912163</link>
-<guid isPermaLink="false">TSP怪奇档案::xmly_track_1043912163</guid>
-<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 《找爸爸》的结局篇来了！ 所有伏笔即将揭开 幕后真凶浮出水面 打开反锁的主卧房门 你究竟看到了什么？ 枕头下为何埋着剔骨尖刀？ 阳台上的酒缸藏着什么秘密？ 轮番登门的熟人又有何目的？ “屋里酒味太冲 盖不住里头的腥气 还有，家里的烂肉 记得丢” 回忆正在一点点复苏 门外突然响起最后的敲门声 这一次 ——你，要开门吗？ BGM：MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPAqigAveoZAUSbYcw.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1043912163&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/f174-audiofreehighqps/D6/A3/GKwRIaIPAqigAveoZAUSbYcw.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:42:30</itunes:duration>
-<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -155,6 +210,28 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【资讯早7点】1224 王虹再获奖、全球网安厂商爆单、“懂你意思”、马拉多纳死亡案宣判</title>
+<link>https://www.ximalaya.com/sound/1043683697</link>
+<guid isPermaLink="false">资讯早7点::xmly_track_1043683697</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[今天是2026年12月24日 星期四。 00:15 个税专项附加扣除确认即将截止。 00:32 男性用户线上买金变多了。（第一财经） 02:11 我国微短剧用户规模7.7亿人。（第一财经） 03:04 机票价格“大跳水”。（每日经济新闻） 04:42 中国数学家王虹再获国际大奖。（新华社） 05:53 全球网安厂商爆单了。（财联社） 07:06 B站2026年度弹幕公布。（红星新闻） 各地资讯： 7:54 上海将发放词元补贴。（上海证券报） � 08:57 欧洲多家企业和机构近期接连遭遇网络攻击。（新华社） 09:22 某AI公司推“工作禁令”：原则上禁止不借助AI工作。（中新经纬） ️ 10:35 马拉多纳死亡案宣判。（界面新闻） � 11:28 适量吃豆有助于降低高尿酸风险 越来越多的研究显示：豆制品根本不是“尿酸推手”，豆制品吃对了反而能帮着降低高尿酸风险。 复旦大学研究发现：适量吃]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIPAadJAHXDMwUSIdhD.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043683697&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/eb36-audiofreehighqps/85/78/GKwRIJIPAadJAHXDMwUSIdhD.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>15:53</itunes:duration>
+<itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】Vol.287 2026失意大公司·国内篇</title>
+<link>https://www.ximalaya.com/sound/1043689874</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1043689874</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[再次来到《商业就是这样》“2026年终大盘点季”。这是连续三期特别节目中的第一期——2026失意大公司·国内篇。我们选取了五家公司，展开叙述它们过去一年来的失意。 这一年马上就要风驰电掣般地过去了，但打工人们可能并不怀念它。AI让一切都变化都来得很剧烈，总是来不及适应。即使是大公司，也很难从容地应对这样的节奏。 | 主播 | 肖文杰、约小亚 | 时间轴 | 02:00 追觅：“生态化反”的又一次破灭 13:55 珠海华发：城投刚兑信仰差点崩塌 24:20 小米：主业缺芯、汽车失速 34:37 腾讯：刚上AI的船就漏水了，怎么办 44:45 爱奇艺：“中国版奈飞”碰上AI时代 | 延伸资料 | 国务院办公厅 - 国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见（国办函〔2026〕54号） 春光科技 - 关于公司提起诉讼的公告 财新网 - 追觅+天空工场的融资故事 与地方国]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1043689874&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>55:41</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
 <link>https://www.ximalaya.com/sound/1043563452</link>
 <guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
@@ -163,28 +240,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_SFh72pm8qzNF4rG8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>11499</itunes:duration>
 <itunes:author>半拿铁 | 商业沉浮录</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【All Ears English Podcast】AEE 2744: Are You a Day Late and a Dollar Short?</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::d97f5714-eed6-11f1-814b-0701021d2c84</guid>
-<pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE6519748774.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>875</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】卖铜关公、铜葫芦也能上市，小众的铜摆件生意是如何做大的？</title>
-<link>https://www.ximalaya.com/sound/1043356594</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043356594</guid>
-<pubDate>Tue, 22 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[从铜葫芦、铜马到铜关公，商场里专卖铜制工艺品的门店越来越多。靠着卖这些摆件，铜师傅已经登陆港交所，朱炳仁·铜的年营收也从 2023 年的 4.8 亿元涨到了 2025 年的 10 亿元以上。为什么有人愿意花几百上千元，甚至上万元，买一件铜制工艺品？本期轻解读就与之相关 [05:18]。你买过铜制工艺品吗？平时给人送礼，你一般会选什么？在评论区和我们一起聊聊吧。 本期还有关于 DeepSeek、OpenAI、SpaceX 和追觅的新动态 [01:15]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 加入听友群 节目专属听友群开放中，这里会有节目动态、「周五限定」的社群活动和突然掉落的专属福利，扫码添加声小音企业微信�并发送「早咖啡」，拉你入群。 点击链接查看二维码：https://eg76rdcl6g.feishu.cn/wiki]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEPADHBAG86pwURoo5T.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043356594&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/d6cd-audiofreehighqps/9C/C9/GKwRIJEPADHBAG86pwURoo5T.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>15:00</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -243,6 +298,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【商业就是这样】商业小样55 | A股为什么有午休？</title>
+<link>https://www.ximalaya.com/sound/1042719036</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1042719036</guid>
+<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[前段时间，美股部分交易所开始推行23小时交易制的消息，在A股市场也引发了关注。这似乎是真正意义上的“资本永不眠”，那么为什么包括A股在内、亚洲多地的证券交易所依然保留了午休呢？本期节目，我们就介绍一下这个神奇的“交易生物钟”是如何形成的。 | 主播 | 肖文杰、约小亚 | 延伸资料 | Wikipedia-上海证券交易所 沪深两市关于调整交易时间的通知 香港交易所考虑取消午休，引发部分券商质疑得不偿失 The Business Times-The unhurried lunch returns for brokers 23-Hour Stock Market: What Extended Hours Mean for Traders | 后期制作 | 潘鑫 | 声音设计 | 刘三菜 | 收听方式 | 你可以通过小宇宙、苹果播客、Spotify、喜马拉雅、网易云音乐、QQ音乐、荔枝、豆瓣等平]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:08</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【来都来了 | 听了再走】No. 316 - 2027，如何过上你想要的生活？ Let’s显化！</title>
 <link>https://www.ximalaya.com/sound/1042390671</link>
 <guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1042390671</guid>
@@ -295,17 +361,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_3jB5xNtCvx5Hx4xx.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>7623</itunes:duration>
 <itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：冰箱里的生肉，和消失的爸妈</title>
-<link>https://www.ximalaya.com/sound/1041854550</link>
-<guid isPermaLink="false">TSP怪奇档案::xmly_track_1041854550</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 新的文字闯关游戏来啦 本次的故事《找爸爸》 主打的是家庭悬疑探案风格 一张字迹发抖的纸条 一觉醒来无人的家 满屋挥之不去的酒味 还有从外面锁死的主卧房门 爸妈为何在一夜之间不见踪影？ “肉在冰箱，别乱翻” “今天不上学…记得吃药” 看似平淡的日常下 却充满着诡异与违和 那个完全空白的“昨天” 究竟发生了什么？ BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIO-TaNAkRzigUOrYBk.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1041854550&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/4e4c-audiofreehighqps/FE/A3/GKwRIJIO-TaNAkRzigUOrYBk.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:18:19</itunes:duration>
-<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -440,17 +495,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【TSP怪奇档案】志怪故事：枫树夜猿愁自断，女萝山鬼语相邀</title>
-<link>https://www.ximalaya.com/sound/1039962682</link>
-<guid isPermaLink="false">TSP怪奇档案::xmly_track_1039962682</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 / 老张 志怪系列继续！ 在古人的故事里 鬼神精怪不只用来吓人 它更是一面照妖镜 既照苍生万物，也照人心痴怨 本期节目 有邂逅古代笔仙的致富迷局 有恋爱脑千金死而复生猛烈追爱 还有人类cos狐仙的反向操作 … 故事分别是—— 驱狐僧人 / 碧澜堂 / 狂生 / 伪托狐女 / 鄂州南市女 / 赵旭 / 逞勇遭辱 BGM：猜灯谜 - 麦振鸿]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIO8Bu5AZbMKAUKuNJl.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1039962682&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/c59a-audiofreehighqps/3A/90/GKwRIaIO8Bu5AZbMKAUKuNJl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>54:53</itunes:duration>
-<itunes:author>TSP怪奇档案</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【搞钱女孩】不靠玄学也能显显显化！如何养成敢想、敢说、敢做的大佬特质？</title>
 <link>https://www.ximalaya.com/sound/1039808813</link>
 <guid isPermaLink="false">搞钱女孩::xmly_track_1039808813</guid>
@@ -513,17 +557,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIUEO7CNHAZZFEAUIej8e.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1039063523&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/8e20-audiofreehighqps/9D/87/GKwRIUEO7CNHAZZFEAUIej8e.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>54:48</itunes:duration>
 <itunes:author>凹凸电波</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【肥话连篇】人生是与值得信赖的朋友同行的旅程｜VOL.251</title>
-<link>https://www.ximalaya.com/sound/1038856497</link>
-<guid isPermaLink="false">肥话连篇::xmly_track_1038856497</guid>
-<pubDate>Sun, 06 Dec 2026 23:30:00 +0000</pubDate>
-<description><![CDATA[今年由于我俩的生活进入了全新阶段，遇到了很多陌生的挑战，但幸运的是身边的朋友给予了我们很多支持和力量，让我们感慨有朋友的感觉真好！所以今天这期我俩想跟大家聊一聊我们为什么需要朋友，以及友谊对我们的重要意义。 如果我们的探讨激起了大家有关友谊的记忆，或者对于友谊你有自己的感悟，欢迎大家在评论区跟我们分享。祝愿大家生命中都能遇到双向奔赴、真诚以待的好朋友，所遇皆好事，所识皆好人！ 另外，得知我们这一期是聊友谊，咱们的好朋友「榜一大哥」也通过自己的品牌「溪木源」为肥话连篇的听友们带来了专属福利。秋冬换季天气多变，照顾好自己的皮肤会帮我们更好地度过季节交替时的不适，每年这段时期我俩都非常信任溪木源的产品。如果你和我们一样也是溪木源的老用户想囤囤货，或者听了我们的分享后很感兴趣，欢迎大家前往 【溪木源官方旗舰店】 跟客服报暗号 【肥话连篇】 ，领取听友专属优惠券下单体验。同时提醒大家下单后记得 【备]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO6yzdAhX40gUII_Dp.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1038856497&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/6dbd-audiofreehighqps/0F/9C/GKwRIDoO6yzdAhX40gUII_Dp.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:12:02</itunes:duration>
-<itunes:author>肥话连篇</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
