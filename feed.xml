@@ -6,13 +6,35 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 07:44:34 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:12:16 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、肥话连篇、声动早咖啡、资讯早7点、商业就是这样、疯投圈、津津乐道、来都来了 | 听了再走、没理想编辑部、不开玩笑 Jokes Aside、故事FM、声东击西</itunes:summary>
+<itunes:summary>聚合节目：声动早咖啡、凹凸电波、All Ears English Podcast、肥话连篇、资讯早7点、商业就是这样、疯投圈、黑猫侦探社、津津乐道、来都来了 | 听了再走、没理想编辑部、不开玩笑 Jokes Aside</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【声动早咖啡】贺岁档票房表现低迷，Booking 调整中国业务重心</title>
+<link>https://www.ximalaya.com/sound/1045101029</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1045101029</guid>
+<pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[由于缺少商业大片，目前国内贺岁档的票房约为 17 亿元，而去年整个贺岁档的票房达到 53 亿元。 2027 年 1 月 1 日起，位于中国内地的用户，将无法再通过 Booking 平台预订中国内地的住宿。 此外，你会听到更多与日常生活息息相关的商业科技动态： 安踏与 NBA 球星杰伦·布朗达成合作 50 多家支付机构遭到 AI 攻击 用 AI 制作广告图片的小商家增加 还有茅台、月之暗面、必胜客和三元股份的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIPCATPAFkz3QUUs4jS.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1045101029&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/20b4-audiofreehighqps/E7/CA/GKwRIJIPCATPAFkz3QUUs4jS.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>12:01</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【凹凸电波】元旦歌友会：有时候我也想跪下来求我们停手吧</title>
+<link>https://www.ximalaya.com/sound/1045036528</link>
+<guid isPermaLink="false">凹凸电波::xmly_track_1045036528</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 / 刘总 / 老张 嘉宾：siri酱 姐妹们！马上就要跨年啦！ 阔别许久的歌友会今天来啦！ 鉴于以前的玩法实在玩得太久了 大家也都觉得有些许乏味了 所以这次我们对歌友会进行了全面升级！ 全新三大玩法，吵闹程度直接翻倍！ 第一趴——情歌对唱 怎么唱着唱着变成了4爱大宣传？ 第二趴——翻译念歌词 各地土话和塑料外语齐上阵，误入了某人的打歌现场？ 第三趴——换词大挑战 全员使坏，我真的没有多余的肺泡陪大家笑了！ 咱们话不多说，元旦歌友会，开！唱！ 2027马上来啦！提前祝大家新年快乐呀！ BGM： やっはろー! - 石濱翔]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIPB9NKAg8JewUUixI9.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1045036528&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/4c63-audiofreehighqps/2B/05/GKwRIJIPB9NKAg8JewUUixI9.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:11:06</itunes:duration>
+<itunes:author>凹凸电波</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2746: How Much Should You Tip in the U.S.?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -33,17 +55,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoPBuXcAregPgUUMibv.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1044822706&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/4a4a-audiofreehighqps/5C/77/GKwRIDoPBuXcAregPgUUMibv.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:33:51</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】不产榴莲的山东临沂，怎么做起了全国的榴莲千层生意？</title>
-<link>https://www.ximalaya.com/sound/1044788618</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1044788618</guid>
-<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[与辉同行自有品牌的榴莲千层蛋糕，美团旗下小象超市销售的苏丹王榴莲千层，以及河南连锁超市鲜风生活销售的猫山王榴莲千层，都出自山东临沂的工厂。榴莲的主要产地基本都在东南亚，位于山东的临沂为什么会做起了榴莲千层蛋糕的生意？本期轻解读就与之相关 [06:06]。你会在意买到的蛋糕是冷冻之后再解冻的吗？ 购买商超的自有品牌产品时，你会特意翻看一下生产商到底是谁吗？在评论区和我们一起聊聊吧。 本期还有关于麦当劳、拉面说、字节跳动和亚马逊的新动态 [01:45]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPBsHoAHr4iwUUGF98.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1044788618&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/726e-audiofreehighqps/D3/E5/GKwRIaIPBsHoAHr4iwUUGF98.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>16:35</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -69,6 +80,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【声动早咖啡】不产榴莲的山东临沂，怎么做起了全国的榴莲千层生意？</title>
+<link>https://www.ximalaya.com/sound/1044788618</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1044788618</guid>
+<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[与辉同行自有品牌的榴莲千层蛋糕，美团旗下小象超市销售的苏丹王榴莲千层，以及河南连锁超市鲜风生活销售的猫山王榴莲千层，都出自山东临沂的工厂。榴莲的主要产地基本都在东南亚，位于山东的临沂为什么会做起了榴莲千层蛋糕的生意？本期轻解读就与之相关 [06:06]。你会在意买到的蛋糕是冷冻之后再解冻的吗？ 购买商超的自有品牌产品时，你会特意翻看一下生产商到底是谁吗？在评论区和我们一起聊聊吧。 本期还有关于麦当劳、拉面说、字节跳动和亚马逊的新动态 [01:45]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPBsHoAHr4iwUUGF98.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1044788618&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/726e-audiofreehighqps/D3/E5/GKwRIaIPBsHoAHr4iwUUGF98.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>16:35</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【疯投圈】155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼</title>
 <link>https://crazy.capital/155</link>
 <guid isPermaLink="false">疯投圈::https://crazy.capital/155</guid>
@@ -77,6 +99,16 @@
 <enclosure url="https://rio.xyzcdn.net/crazycapital/ep155.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>4595</itunes:duration>
 <itunes:author>疯投圈</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【黑猫侦探社】咪仔X小伙子：《她的罪名》和私底下的聊天。（S4E29）</title>
+<guid isPermaLink="false">黑猫侦探社::c1fffa5d-a73a-4cb3-bf44-49a9d77b841c</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[黑猫出书了！速速来围观，手慢无！！！ 这里有7个犯罪的故事，它们都和「女性」相关。这是7个真实的极端决策，黑猫跳出传统悬疑叙事，首次将目光聚焦于那些“被定罪的她们”。 整书 正反颠倒 设计，让命运暗面的另一个选择重现天日。从个体悲剧到制度追问，看见她们背后的深渊。 【限量版】亲签本抢购链接： https://xhslink.com/m/9DmzVnoHKta 本期主播：咪仔，小伙子（日谈公园） 剪辑：璐璐 商务：肖刷刷 黑猫微博： 黑猫侦探社咪仔 咪仔小红书： 黑猫侦探社咪仔 您也可以在国内外各大播客平台上找到我们： RSS Feed: https://feeds.heymeowfm.com/heymeow.xml 合作邮箱：blackcatpodcast@163.com 如何进群聊天：在公众号「黑猫侦探社Podcast」发送关键字 “我要进群” 就可以啦！]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_KBLQjWeuFIzhVbgx.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>3511</itunes:duration>
+<itunes:author>黑猫侦探社</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -134,17 +166,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？</title>
-<link>https://www.ximalaya.com/sound/1043935560</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043935560</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[� 感谢这一年与我们分享好奇的你，也感谢图拉斯对日常创造的支持与鼓励。 在 2026 年的尾声，我们携手图拉斯发起「最小单位的创造」阅读共创活动，邀请 30 位听友共读《超级创造者生活方式图鉴》，为杂志写下属于早咖啡的「听友续页」。� 点击报名问卷（https://sourl.co/5DhEYg），让我们一起为这一年，画上圆满的句号。 感谢图拉斯对本期咖啡豆的支持！图拉斯《超级创造者生活方式图鉴》 （ https://sourl.co/NrMPeX ） 聚焦「记录」，收录了易立竞、姜思达、康堤、张骏等 10 位创造者的深度专访、手机相册里的影像故事，以及真实的日常生活切片。跟随他们的视角，或许能收获将日常记录变为创造的新灵感。 恭喜本期的咖啡豆「 蒙多哟 」获得由图拉斯送出的 《超级创造者生活方式图鉴》杂志 。希望在图拉斯的陪伴下，去发现记录有趣的商业现象。 2020 年，源氏木语在全国还]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043935560&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>17:20</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【资讯早7点】1225 抓娃娃列入博彩规管、“抗癌针”可报销、马尔代夫重启死刑</title>
 <link>https://www.ximalaya.com/sound/1044017752</link>
 <guid isPermaLink="false">资讯早7点::xmly_track_1044017752</guid>
@@ -153,6 +174,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIDoPAwJXAIqebwUSnBH9.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1044017752&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/b6b2-audiofreehighqps/63/DD/GKwRIDoPAwJXAIqebwUSnBH9.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>18:42</itunes:duration>
 <itunes:author>资讯早7点</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？</title>
+<link>https://www.ximalaya.com/sound/1043935560</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1043935560</guid>
+<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[� 感谢这一年与我们分享好奇的你，也感谢图拉斯对日常创造的支持与鼓励。 在 2026 年的尾声，我们携手图拉斯发起「最小单位的创造」阅读共创活动，邀请 30 位听友共读《超级创造者生活方式图鉴》，为杂志写下属于早咖啡的「听友续页」。� 点击报名问卷（https://sourl.co/5DhEYg），让我们一起为这一年，画上圆满的句号。 感谢图拉斯对本期咖啡豆的支持！图拉斯《超级创造者生活方式图鉴》 （ https://sourl.co/NrMPeX ） 聚焦「记录」，收录了易立竞、姜思达、康堤、张骏等 10 位创造者的深度专访、手机相册里的影像故事，以及真实的日常生活切片。跟随他们的视角，或许能收获将日常记录变为创造的新灵感。 恭喜本期的咖啡豆「 蒙多哟 」获得由图拉斯送出的 《超级创造者生活方式图鉴》杂志 。希望在图拉斯的陪伴下，去发现记录有趣的商业现象。 2020 年，源氏木语在全国还]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043935560&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>17:20</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -166,7 +198,7 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声东击西】#415 请收下这枚记录 2026 年的声音时光胶囊</title>
+<title>【声东击西】#415 我们正在告别和迎接一个怎样的世界？｜2026 声音时光胶囊</title>
 <link>https://etw.fm/2236</link>
 <guid isPermaLink="false">声东击西::82da302d-3c87-4e95-a776-c65737f3ef9f</guid>
 <pubDate>Thu, 24 Dec 2026 16:00:00 +0800</pubDate>
@@ -196,17 +228,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPAcvOAgFMygUSKozL.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1043725519&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/bcd4-audiofreehighqps/11/A1/GKwRIJEPAcvOAgFMygUSKozL.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:09:15</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】小红书计划上线众筹功能，耐克考虑与当家球星解约</title>
-<link>https://www.ximalaya.com/sound/1043672136</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043672136</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[小红书预计将在 2027 年 1 月上线众筹功能，首期活动已开始公开征集科技硬件、文创衍生等领域的项目。 NBA 球星勒布朗·詹姆斯投资的一项篮球联赛与耐克旗下的青年篮球联赛存在竞争，耐克可能会取消詹姆斯的终身代言人身份。 此外，你会听到更多与日常生活息息相关的商业科技动态： 脆皮捏捏乐带火义乌外贸 韩国游客带动薛记红薯干销量 丹东草莓价格大幅下跌 还有 SpaceX、月之暗面、美特斯邦威和涪陵榨菜的最新变化，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：声动早咖啡等节目商业合作持续招募中，或者]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIW4PAZqEAFJRvgUSG86d.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043672136&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/c67c-audiofreehighqps/20/7F/GKwRIW4PAZqEAFJRvgUSG86d.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>11:06</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -495,6 +516,16 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【黑猫侦探社】华人的命也是命！梁杰财案背后的美国残酷真相（S4E28加更）</title>
+<guid isPermaLink="false">黑猫侦探社::3bae99a1-f5ad-4571-a2c2-01fdb2e2d45d</guid>
+<pubDate>Thu, 10 Dec 2026 13:33:02 +0800</pubDate>
+<description><![CDATA[这一集是临时的突然加更，新闻素材截止时间为写稿当日，也就是12月9日。 这个令人心梗的案件本身我们今天不赘述，按照黑猫的惯例，我们来看—— /在美国的华人，作为少数族裔，他们究竟过着什么样的生活？各个阶层的他们都有着怎样的困局？ /美国历史中长久以来对华人的歧视从何而来，而为什么主流社会经常既看不上华人，却又还不断夸华人呢？ /论嚷嚷没黑人声量大，论主流无法跟白人对抗，美国亚裔及华人陷入了一个怪圈：他们既被看到又不被看到。被需要的时候他们算作是白人一类，不被需要的时候变成了隐身的中间夹层。 这一切，都是一笔美国主流社会的利益得失经济账。follow the money，一眼就能看清楚。 美国主流社会的这些人，是不会主动改变的。 这冰山的一角，在那天晚上的纽约地铁站台上，露出了它极其丑陋的一面。 而水面之下，暗流已经涌动了百年。 文稿：咪仔 主播：咪仔 拍摄录制：咪仔 剪辑&后期制作：咪仔 ]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_LssV52RTYyZMma4J.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>2768</itunes:duration>
+<itunes:author>黑猫侦探社</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【搞钱女孩】不靠玄学也能显显显化！如何养成敢想、敢说、敢做的大佬特质？</title>
 <link>https://www.ximalaya.com/sound/1039808813</link>
 <guid isPermaLink="false">搞钱女孩::xmly_track_1039808813</guid>
@@ -549,14 +580,13 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【凹凸电波】为您展示我的奇妙泪点：眼睛怎么随时随地就尿了两滴？！</title>
-<link>https://www.ximalaya.com/sound/1039063523</link>
-<guid isPermaLink="false">凹凸电波::xmly_track_1039063523</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[主播：TAKO / 黄瓜 / 刘总 嘉宾：貘貘 平时看个苦情剧 或者听首失恋歌掉眼泪 大家都觉得挺正常的对吧 但是我们……有些莫名其妙的…… 或者是说出口会有点羞耻感的 迷之泪点！！ 在座各位的泪腺实在是生得蹊跷！ 亲密时刻不小心被碰到“小妹”突然愁绪万千 在便利店吼完一嗓子反被自己感动到泪如雨下 换床单看着小猫胡子突然悲从中来 玩种田游戏玩出浓烈乡愁，泪落两行 刷到机器人摔跤的搞笑视频居然也能看哭？ 世界之大，无奇不有！ 但说不定再奇妙的泪点也会有懂它的人哦！ BGM： Newport Nights - Theo Bishop]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEO7CNHAZZFEAUIej8e.m4a?channel=rss&amp;album_id=19206382&amp;track_id=1039063523&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/8e20-audiofreehighqps/9D/87/GKwRIUEO7CNHAZZFEAUIej8e.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>54:48</itunes:duration>
-<itunes:author>凹凸电波</itunes:author>
+<title>【黑猫侦探社】杀死一个人的心魔：美国纽约州三角网恋谋杀案（S4E27）</title>
+<guid isPermaLink="false">黑猫侦探社::c41718a4-cb29-42da-a2fc-cf127abf12cf</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[你可以扮演任何角色，任何年龄，任何性别，说出任何的故事，因为在互联网上，没有人知道你是谁，在哪里，在做什么。 但你不可以杀人。 哪怕现实再让你无可逃避，哪怕事情的发展如何失去控制，哪怕哪怕，一切。 你都不可以杀人。 文稿：咪仔 主播：咪仔 剪辑：璐璐 后期：咪仔 片尾曲：Lin-Manuel Miranda & Ben Platt - Found/Tonight 🎙️本期播客由「 小雨伞保险经纪」 特别赞助播出 「小雨伞保险经纪」 成立于2013年，是全国性保险经纪平台，以严选+定制的方式为用户提供从家庭风险分析、保险方案配置、协助理赔等一站式的保险服务，已累计完成12.26亿元的理赔。 🌟小雨伞为大家准备了两个 「独家福利」 ： ①原价68元，限时1分钱，即可享受专业保险咨询服务 戳这里 👉 https://www.xiaoyusan.com/shk/wkpage/mid/index.b]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_ixEGipDf3UIpwMKl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>4597</itunes:duration>
+<itunes:author>黑猫侦探社</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>

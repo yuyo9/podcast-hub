@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T07:44:34.821544+00:00",
-  "total_items": 108,
-  "ok_sources": 36,
+  "generated_at": "2026-12-28T23:12:16.409993+00:00",
+  "total_items": 111,
+  "ok_sources": 37,
   "total_sources": 60,
   "shows": [
     {
@@ -169,7 +169,7 @@
       "ok": false,
       "count": 0,
       "feed": "https://anyway.fm/rss.xml",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "error": "抓取失败：RemoteDisconnected",
       "author": "Anyway.FM"
     },
     {
@@ -201,7 +201,7 @@
       "ok": false,
       "count": 0,
       "feed": "http://bowuzhi.fm/feed/audio.xml",
-      "error": "抓取失败：URLError",
+      "error": "源地址已失效（404）",
       "author": "博物志"
     },
     {
@@ -357,20 +357,20 @@
       "author": "杨天真本真"
     },
     {
-      "show": "知行小酒馆",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/j8yp8gxkmgqr",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "有知有行"
-    },
-    {
       "show": "肥话连篇",
       "ok": true,
       "count": 3,
       "feed": "http://www.ximalaya.com/album/56109512.xml",
       "error": "",
       "author": "肥杰"
+    },
+    {
+      "show": "知行小酒馆",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/j8yp8gxkmgqr",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "有知有行"
     },
     {
       "show": "三个火呛手",
@@ -389,20 +389,12 @@
       "author": "颜晓静Athena"
     },
     {
-      "show": "不开玩笑 Jokes Aside",
-      "ok": true,
-      "count": 3,
-      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
-      "error": "",
-      "author": "不开玩笑JokesAside"
-    },
-    {
-      "show": "资讯早7点",
-      "ok": true,
-      "count": 3,
-      "feed": "https://www.ximalaya.com/album/109369793.xml",
-      "error": "",
-      "author": "王子zzz"
+      "show": "无聊斋",
+      "ok": false,
+      "count": 0,
+      "feed": "https://feed.xyzfm.space/njwyhpcjqn9t",
+      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
+      "author": "教主_单口喜剧"
     },
     {
       "show": "谭立人",
@@ -411,6 +403,14 @@
       "feed": "https://feed.xyzfm.space/nh9mphjxn8u7",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "谭立人"
+    },
+    {
+      "show": "不开玩笑 Jokes Aside",
+      "ok": true,
+      "count": 3,
+      "feed": "https://proxy.wavpub.com/jokes-aside.xml",
+      "error": "",
+      "author": "不开玩笑JokesAside"
     },
     {
       "show": "半拿铁 | 商业沉浮录",
@@ -427,14 +427,6 @@
       "feed": "https://feeds.megaphone.fm/allearsenglish",
       "error": "",
       "author": "Lindsay McMahon and Michelle Kaplan"
-    },
-    {
-      "show": "无聊斋",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/njwyhpcjqn9t",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "教主_单口喜剧"
     },
     {
       "show": "商业就是这样",
@@ -461,20 +453,12 @@
       "author": "来都来了_"
     },
     {
-      "show": "文化有限",
+      "show": "资讯早7点",
       "ok": true,
       "count": 3,
-      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "feed": "https://www.ximalaya.com/album/109369793.xml",
       "error": "",
-      "author": "文化有限"
-    },
-    {
-      "show": "摸鱼早报",
-      "ok": false,
-      "count": 0,
-      "feed": "https://feed.xyzfm.space/p3uyn6vmyxn3",
-      "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
-      "author": "夏昂"
+      "author": "王子zzz"
     },
     {
       "show": "霓达故事",
@@ -483,6 +467,22 @@
       "feed": "https://feed.xyzfm.space/xb8p6aql9nna",
       "error": "源站返回 403（拒绝境外 IP），国内网络可正常抓",
       "author": "霓达播客NidaMedia"
+    },
+    {
+      "show": "文化有限",
+      "ok": true,
+      "count": 3,
+      "feed": "https://s1.proxy.wavpub.com/weknownothing.xml",
+      "error": "",
+      "author": "文化有限"
+    },
+    {
+      "show": "黑猫侦探社",
+      "ok": true,
+      "count": 3,
+      "feed": "https://feeds.heymeowfm.com/heymeow.xml",
+      "error": "",
+      "author": "黑猫侦探社"
     }
   ]
 }
