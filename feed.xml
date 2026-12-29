@@ -6,13 +6,46 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 23:12:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:54:07 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：声动早咖啡、凹凸电波、All Ears English Podcast、肥话连篇、资讯早7点、商业就是这样、疯投圈、黑猫侦探社、津津乐道、来都来了 | 听了再走、没理想编辑部、不开玩笑 Jokes Aside</itunes:summary>
+<itunes:summary>聚合节目：字谈字畅、All Ears English Podcast、文化有限、声动早咖啡、凹凸电波、肥话连篇、资讯早7点、商业就是这样、疯投圈、津津乐道、没理想编辑部、不开玩笑 Jokes Aside</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【字谈字畅】#298：「真的很有异域风情」</title>
+<link>https://www.thetype.com/typechat/ep-298/</link>
+<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat298.mp3</guid>
+<pubDate>Tue, 29 Dec 2026 06:42:15 +0000</pubDate>
+<description><![CDATA[ATypI 2026 Sharjah 系列访谈第三期，我们特别请到了 ATypI 秘书长程训昌，为大家分享自己的演讲内容，介绍会议期间的文化交流与学术展示，以及参与组织 ATypI 大会的感受。 参考链接 “Lost in Translation: The Transference of Typographic Books from Content to Form” ，Eric 在 ATypI 2026 Sharja 的演讲 ATypI 2026 Sharja 悼念约斯特·霍胡利 “Evolution of Chinese typography: the dilemma of Chinese characters in the Mechanical Age and opportunity in the Digital Age, 1940s–1990” ，程训昌在 ATypI 2026 Sh]]></description>
+<enclosure url="https://static.thetype.cloud/typechat/typechat298.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:16:28</itunes:duration>
+<itunes:author>字谈字畅</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【All Ears English Podcast】AEE 2747: Get Fired Up About Your English</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::da9b9550-f2cc-11f1-a6ef-4f74789959f6</guid>
+<pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE9507670375.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1011</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【文化有限】Vol.367 异类：天才为什么总是扎堆出现？</title>
+<link>https://www.ximalaya.com/sound/1044196991</link>
+<guid isPermaLink="false">文化有限::99f8d6dc-3e71-4b72-9962-e2f9cdeb319c</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[感谢 “ 华夏基金 ” 对本期节目的支持。本期节目我们读 《异类：不一样的成功启示录》 ，作者马尔科姆·格拉德威尔。 《异类：不一样的成功启示录》 于2008年 出版，作者 格拉德威尔 带我们走进成功人士的世界，揭开一连串令人惊异的统计结果： 为什么大多数加拿大冰球 运动员都出生在每年的头几个月？ 比尔•盖茨和史蒂夫•乔布斯都生于1955年，这对他们的成功意味着什么？为什么纽约很多著名律所的开创者都是犹太人后裔，且其祖辈大多在纽约服装行业谋生？The Beat les乐队如何成为人类历史上最成功的音乐团体之一？这些奇才异类除了个人天赋与努力外，也要感谢机遇、文化、环境因素的眷顾，否则即使智商超过爱因斯坦，也只能做一份平庸的工作。 格拉德威尔指出：“人们对成功最大的误解在于，我们仅仅依靠自己的聪明才智、雄心壮志、拼搏精神和辛勤工作就能获得成功。”。他希望表明，影响个人成功的因素远比社会愿意承]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_GZ2Cka8XI3XvQGTl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>7341</itunes:duration>
+<itunes:author>文化有限</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【声动早咖啡】贺岁档票房表现低迷，Booking 调整中国业务重心</title>
 <link>https://www.ximalaya.com/sound/1045101029</link>
@@ -102,16 +135,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【黑猫侦探社】咪仔X小伙子：《她的罪名》和私底下的聊天。（S4E29）</title>
-<guid isPermaLink="false">黑猫侦探社::c1fffa5d-a73a-4cb3-bf44-49a9d77b841c</guid>
-<pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[黑猫出书了！速速来围观，手慢无！！！ 这里有7个犯罪的故事，它们都和「女性」相关。这是7个真实的极端决策，黑猫跳出传统悬疑叙事，首次将目光聚焦于那些“被定罪的她们”。 整书 正反颠倒 设计，让命运暗面的另一个选择重现天日。从个体悲剧到制度追问，看见她们背后的深渊。 【限量版】亲签本抢购链接： https://xhslink.com/m/9DmzVnoHKta 本期主播：咪仔，小伙子（日谈公园） 剪辑：璐璐 商务：肖刷刷 黑猫微博： 黑猫侦探社咪仔 咪仔小红书： 黑猫侦探社咪仔 您也可以在国内外各大播客平台上找到我们： RSS Feed: https://feeds.heymeowfm.com/heymeow.xml 合作邮箱：blackcatpodcast@163.com 如何进群聊天：在公众号「黑猫侦探社Podcast」发送关键字 “我要进群” 就可以啦！]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_KBLQjWeuFIzhVbgx.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>3511</itunes:duration>
-<itunes:author>黑猫侦探社</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【津津乐道】从全民养虾到 AI 短剧，2026 年的 AI 圈到底发生了什么？</title>
 <guid isPermaLink="false">津津乐道::bb525822-c73f-4e66-badb-5b1a5cc4fdf9</guid>
 <pubDate>Sun, 27 Dec 2026 23:09:37 +0800</pubDate>
@@ -119,17 +142,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_2vM4NWsIAwWuSbTy.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6122</itunes:duration>
 <itunes:author>津津乐道</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 317 - 6个改变我们人生的习惯，一定要带去2027！</title>
-<link>https://www.ximalaya.com/sound/1044523272</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1044523272</guid>
-<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[2026最后一期节目咯！这期节目我们想和大家聊聊改变人生的几个习惯。 想把生活过得更清醒、更有掌控感，往往始于几个微小但是关键的改变。 这一期，我们从过去一年真正帮助自己成长的习惯聊起，梳理了6个亲测有效的成长心法与生活准则。 新的一年即将到来，希望这些小方法能够给你一些灵感，帮你厘清杂念，轻装上阵。 愿你的2027有一个崭新的开始！ 04:18 No.1 写日记、做记录是人生战略：vision board从何而来？ 13:04 如何用AI辅助记日记、做情感和心理疏导？ 24:15 No.2 系统性做决定？给自己制定进入和退出框架 34:00 No.3《极简主义》：你的人生最重要的是什么？ 43:37 告别过去的自己，才能为未来留出可能性，不要刻舟求剑！ 51:51 给朋友圈和社交圈做简化，人际关系也有留白 58:32 No.4 解除隐形限制，把“我不行”换成“什么条件下可以” 60:30]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIMAPBXGGAmwa1wUTiNCK.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1044523272&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/c3e6-audiofreehighqps/63/D6/GKwRIMAPBXGGAmwa1wUTiNCK.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:23:40</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -206,17 +218,6 @@
 <enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/82da302d-3c87-4e95-a776-c65737f3ef9f.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>30:55</itunes:duration>
 <itunes:author>声东击西</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【All Ears English Podcast】AEE 2745: Are You Toast? Six Ways to Describe Disaster</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::0364eac6-eed7-11f1-aa04-336b1d5310a9</guid>
-<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE1039797156.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1148</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -327,17 +328,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>12:08</itunes:duration>
 <itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 316 - 2027，如何过上你想要的生活？ Let’s显化！</title>
-<link>https://www.ximalaya.com/sound/1042390671</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1042390671</guid>
-<pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[年初许下的愿望，你都实现了吗？许愿怎么样才会成功几率大一些呢？“向宇宙下订单”也有科学方法吗？ 新的一年即将到来，又到了回望与畅想的时刻。 这次我们来聊聊最近很热的—— “显化”：2027，如何过上你想要的生活？ 我们也复盘了2026年初那些愿望，有些超预期完成了，有些被默默搁置了。然后我们发现一件事，当你开始认同自己想成为的那个人，所有的代办都会变得轻松，因为你只是在自我实现的路上。 所以不要再写to do list了，写一写你想成为的样子吧。 还有就是推荐大家去读《显化》这本书！里面谈到的七个方法又简洁又清晰，把飘在空中的概念变成了可以指导生活的原则。超实用！ 2027年，尽管大胆许愿吧！也许你会发现，自己比想象中更有能力，让愿望一一成真。 02:30 心愿务实派：四个方向，每个都很具体 07:49 心愿抽象派：不断畅想下一阶段的自己 13:50 代办事项有压力，但“身份认同感”让我轻]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO-9W-AcanTQUP2io7.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1042390671&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/3134-audiofreehighqps/0B/A3/GKwRIJEO-9W-AcanTQUP2io7.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:01:20</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -484,17 +474,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【来都来了 | 听了再走】No. 315 - 不必被迫孤独，我们值得更深度的关系与深层的满足</title>
-<link>https://www.ximalaya.com/sound/1040576288</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1040576288</guid>
-<pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[我们花很多时间练习社会化、效率，而处理关系、表达脆弱，似乎变成了我们越来越回避的事情。 最近纽约的朋友发信息说，“我觉得整个系统、工作都在不停地压榨我”。于是我问她：“那你什么时候会觉得，自己有被照顾到？”几乎同一时间，另一位身处管理层的朋友也说，虽然她抵达了理想位置，但却仍然时常感到沮丧。 这令我不禁开始思考：如果短期无法解决系统性困境，我们要如何照顾自己，才能让自己感觉更好一些？ 那些工作里咽下的话，关系里回避的事，深夜里还留存的情绪，要怎么样才能流走？ 本期节目我们借助斯坦福商学院最受欢迎的课程touchy feely以及《深度关系：建立信任到彼此成就》一书来聊聊日常生活中，我们如何才能把职场、家庭、朋友等关系处理得舒适、自然，更重要地，把自己内心深处的需求照顾好，让自己感觉到被支持、被理解，以及，被爱。 04:20 年末了，朋友们不约而同地开始表达孤独 08:34 黄仁勋：未来的聪]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO8uquAa6i-gUMHSAu.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1040576288&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/72f3-audiofreehighqps/C3/BE/GKwRIDoO8uquAa6i-gUMHSAu.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>58:06</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【不开玩笑 Jokes Aside】275.人生如演戏，我也得客串：聊聊客串</title>
 <link>https://www.ximalaya.com/sound/1040271415</link>
 <guid isPermaLink="false">不开玩笑 Jokes Aside::91e43c42-7f16-4602-9395-e0718c2e036f</guid>
@@ -513,16 +492,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3138</itunes:duration>
 <itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【黑猫侦探社】华人的命也是命！梁杰财案背后的美国残酷真相（S4E28加更）</title>
-<guid isPermaLink="false">黑猫侦探社::3bae99a1-f5ad-4571-a2c2-01fdb2e2d45d</guid>
-<pubDate>Thu, 10 Dec 2026 13:33:02 +0800</pubDate>
-<description><![CDATA[这一集是临时的突然加更，新闻素材截止时间为写稿当日，也就是12月9日。 这个令人心梗的案件本身我们今天不赘述，按照黑猫的惯例，我们来看—— /在美国的华人，作为少数族裔，他们究竟过着什么样的生活？各个阶层的他们都有着怎样的困局？ /美国历史中长久以来对华人的歧视从何而来，而为什么主流社会经常既看不上华人，却又还不断夸华人呢？ /论嚷嚷没黑人声量大，论主流无法跟白人对抗，美国亚裔及华人陷入了一个怪圈：他们既被看到又不被看到。被需要的时候他们算作是白人一类，不被需要的时候变成了隐身的中间夹层。 这一切，都是一笔美国主流社会的利益得失经济账。follow the money，一眼就能看清楚。 美国主流社会的这些人，是不会主动改变的。 这冰山的一角，在那天晚上的纽约地铁站台上，露出了它极其丑陋的一面。 而水面之下，暗流已经涌动了百年。 文稿：咪仔 主播：咪仔 拍摄录制：咪仔 剪辑&后期制作：咪仔 ]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_LssV52RTYyZMma4J.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>2768</itunes:duration>
-<itunes:author>黑猫侦探社</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -566,27 +535,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_uoLG3jsYZXjoyiEc-bcee8ce3ee62.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>2882</itunes:duration>
 <itunes:author>津津乐道</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【文化有限】Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？</title>
-<link>https://www.ximalaya.com/sound/1039142968</link>
-<guid isPermaLink="false">文化有限::6b8e3b6b-bc8e-48e3-9c0b-e68ea9f73e66</guid>
-<pubDate>Tue, 08 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[本期节目我们读科幻小说《黑暗的左手》，作者厄休拉·勒古恩。 《黑暗的左手》出版于1969年，当年即获得 星云奖，次年再获 雨果奖。被认为是作者厄休拉·勒古恩的代表作之一，也是其“海恩系列”小说中具里程碑地位的作品。故事设定于终年严寒的“冬星”，这颗星球上的人类没有固定的性别，在特定时期他们会依据现实环境分化为男性或女性，其余时期则保持“雌雄同体”状态，这导致他们的社会结构、政治制度、道德观念、生存逻辑、家庭关系等与地球人类大相径庭。一名地球男性作为特使，为完成一项秘密任务来到冬星，遭遇了前所未有的性别困惑与文化冲击。在他眼中，冬星人是无法理解的“怪物”；冬星人也将他视为常年性欲旺盛的“性变态”。在误解、偏见、背叛、迫害、逃亡中，他与冬星人必须穿越茫茫冰原，终于卸下性别的包袱，使灵魂间的坚冰融化，触及了彼此内心最深处的爱与孤独。 厄休拉·勒古恩（ 1929-2018），美国作家。 一生获奖无]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_QStsG8LzpvpAkn19.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>6878</itunes:duration>
-<itunes:author>文化有限</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【黑猫侦探社】杀死一个人的心魔：美国纽约州三角网恋谋杀案（S4E27）</title>
-<guid isPermaLink="false">黑猫侦探社::c41718a4-cb29-42da-a2fc-cf127abf12cf</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[你可以扮演任何角色，任何年龄，任何性别，说出任何的故事，因为在互联网上，没有人知道你是谁，在哪里，在做什么。 但你不可以杀人。 哪怕现实再让你无可逃避，哪怕事情的发展如何失去控制，哪怕哪怕，一切。 你都不可以杀人。 文稿：咪仔 主播：咪仔 剪辑：璐璐 后期：咪仔 片尾曲：Lin-Manuel Miranda & Ben Platt - Found/Tonight 🎙️本期播客由「 小雨伞保险经纪」 特别赞助播出 「小雨伞保险经纪」 成立于2013年，是全国性保险经纪平台，以严选+定制的方式为用户提供从家庭风险分析、保险方案配置、协助理赔等一站式的保险服务，已累计完成12.26亿元的理赔。 🌟小雨伞为大家准备了两个 「独家福利」 ： ①原价68元，限时1分钱，即可享受专业保险咨询服务 戳这里 👉 https://www.xiaoyusan.com/shk/wkpage/mid/index.b]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_ixEGipDf3UIpwMKl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>4597</itunes:duration>
-<itunes:author>黑猫侦探社</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -717,17 +665,6 @@
 <enclosure url="https://media.fom.fm/audio/uploads/1d84c8f2-2cc5-4132-a58a-6072fbaa2609.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>2430</itunes:duration>
 <itunes:author>Full of Mind</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【字谈字畅】#295：那些年我们错过的旧闻</title>
-<link>https://www.thetype.com/typechat/ep-295/</link>
-<guid isPermaLink="false">字谈字畅::https://static.thetype.cloud/typechat/typechat295.mp3</guid>
-<pubDate>Tue, 17 Nov 2026 05:38:21 +0000</pubDate>
-<description><![CDATA[听众朋友好，今天是 11 月 17 日又一个星期二，欢迎收听全球字体新闻联播。 本期节目，我们回顾了近期字体排印领域值得关注的变化，涵盖技术规范、书写文化以及字体的设计与应用。下面请听详细报道。 参考链接 字谈字畅 040：全球字体新闻联播之新年新字 字谈字畅 176：茉莉芬芳沁锦华 ⁣ oooooohmygosh 制作的视频 《一件吵了100多年的小事……》 Unicode 18.0⁣ 已于 9 月 16 日 发布 女真文⁣ 网友 feisan 撰文解释 Unicode 收录小篆的原因 篆书⁣ 《说文解字》 ，东汉时期由许慎编纂的字典 马尔代夫拉菲亚（ Maldivian rufiyaa ，U+20C2），马尔代夫货币符号 阿联酋迪拉姆（ Emirati dirham ，U+20C3），阿联酋货币符号 阿曼里亚尔（ Omani rial ，U+20C4），阿曼货币符号 日本「书道」被 提]]></description>
-<enclosure url="https://static.thetype.cloud/typechat/typechat295.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>01:16:53</itunes:duration>
-<itunes:author>字谈字畅</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
