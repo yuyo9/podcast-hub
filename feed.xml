@@ -6,13 +6,23 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 29 Dec 2026 07:54:07 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 20:38:06 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：字谈字畅、All Ears English Podcast、文化有限、声动早咖啡、凹凸电波、肥话连篇、资讯早7点、商业就是这样、疯投圈、津津乐道、没理想编辑部、不开玩笑 Jokes Aside</itunes:summary>
+<itunes:summary>聚合节目：故事FM、字谈字畅、All Ears English Podcast、声动早咖啡、文化有限、凹凸电波、肥话连篇、商业就是这样、疯投圈、津津乐道、来都来了 | 听了再走、没理想编辑部</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【故事FM】E922.为了让孩子留在身边，我攒了八年积分</title>
+<guid isPermaLink="false">故事FM::4653d91d-a4b9-4917-a34c-932c93ef5f3c</guid>
+<pubDate>Tue, 29 Dec 2026 19:55:11 +0800</pubDate>
+<description><![CDATA[故事FM ❜ 第 922 期 爱哲按： 过去这些年，我们聊过不少流动儿童和留守儿童的故事。在很多人的印象里，打工家庭的孩子想在一线城市读公办学校，几乎是不可能完成的任务。要么掏一大笔赞助费，要么读打工子弟学校，或者把孩子送回老家。 但最近几年，随着出生率下降，一些大城市的公办学位开始出现空余，入学门槛也在悄悄松动。 政策松动了，家长们却未必知道。就算知道了，他们也未必相信，自己的孩子真能留下来。 今天，我们请来三位讲述者，聊聊一项跟打工家庭的孩子上学有关的政策——积分入学。 时间轴 01:03 杨澜，一个曾经的留守儿童 05:17 当了妈妈以后，我跟丈夫约定了一件事 07:21 一个可能让更多家庭团聚的窗口期 14:42 好红，四个孩子的妈妈 15:38 如果上不了公办学校，要花多少钱才能把孩子留在身边？ 19:37 好红的攒分之路 25:36 难道每一个打工家庭都得这么拼吗？ 31:23]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_UmGeHo8mO4wISzKz.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>2874</itunes:duration>
+<itunes:author>故事FM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【字谈字畅】#298：「真的很有异域风情」</title>
 <link>https://www.thetype.com/typechat/ep-298/</link>
@@ -36,17 +46,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【文化有限】Vol.367 异类：天才为什么总是扎堆出现？</title>
-<link>https://www.ximalaya.com/sound/1044196991</link>
-<guid isPermaLink="false">文化有限::99f8d6dc-3e71-4b72-9962-e2f9cdeb319c</guid>
-<pubDate>Tue, 29 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[感谢 “ 华夏基金 ” 对本期节目的支持。本期节目我们读 《异类：不一样的成功启示录》 ，作者马尔科姆·格拉德威尔。 《异类：不一样的成功启示录》 于2008年 出版，作者 格拉德威尔 带我们走进成功人士的世界，揭开一连串令人惊异的统计结果： 为什么大多数加拿大冰球 运动员都出生在每年的头几个月？ 比尔•盖茨和史蒂夫•乔布斯都生于1955年，这对他们的成功意味着什么？为什么纽约很多著名律所的开创者都是犹太人后裔，且其祖辈大多在纽约服装行业谋生？The Beat les乐队如何成为人类历史上最成功的音乐团体之一？这些奇才异类除了个人天赋与努力外，也要感谢机遇、文化、环境因素的眷顾，否则即使智商超过爱因斯坦，也只能做一份平庸的工作。 格拉德威尔指出：“人们对成功最大的误解在于，我们仅仅依靠自己的聪明才智、雄心壮志、拼搏精神和辛勤工作就能获得成功。”。他希望表明，影响个人成功的因素远比社会愿意承]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_GZ2Cka8XI3XvQGTl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>7341</itunes:duration>
-<itunes:author>文化有限</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【声动早咖啡】贺岁档票房表现低迷，Booking 调整中国业务重心</title>
 <link>https://www.ximalaya.com/sound/1045101029</link>
 <guid isPermaLink="false">声动早咖啡::xmly_track_1045101029</guid>
@@ -55,6 +54,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJIPCATPAFkz3QUUs4jS.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1045101029&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/20b4-audiofreehighqps/E7/CA/GKwRIJIPCATPAFkz3QUUs4jS.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>12:01</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【文化有限】Vol.367 异类：天才为什么总是扎堆出现？</title>
+<link>https://www.ximalaya.com/sound/1044196991</link>
+<guid isPermaLink="false">文化有限::99f8d6dc-3e71-4b72-9962-e2f9cdeb319c</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[感谢 “ 华夏基金 ” 对本期节目的支持。本期节目我们读 《异类：不一样的成功启示录》 ，作者马尔科姆·格拉德威尔。 《异类：不一样的成功启示录》 于2008年 出版，作者 格拉德威尔 带我们走进成功人士的世界，揭开一连串令人惊异的统计结果： 为什么大多数加拿大冰球 运动员都出生在每年的头几个月？ 比尔•盖茨和史蒂夫•乔布斯都生于1955年，这对他们的成功意味着什么？为什么纽约很多著名律所的开创者都是犹太人后裔，且其祖辈大多在纽约服装行业谋生？The Beat les乐队如何成为人类历史上最成功的音乐团体之一？这些奇才异类除了个人天赋与努力外，也要感谢机遇、文化、环境因素的眷顾，否则即使智商超过爱因斯坦，也只能做一份平庸的工作。 格拉德威尔指出：“人们对成功最大的误解在于，我们仅仅依靠自己的聪明才智、雄心壮志、拼搏精神和辛勤工作就能获得成功。”。他希望表明，影响个人成功的因素远比社会愿意承]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_GZ2Cka8XI3XvQGTl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>7341</itunes:duration>
+<itunes:author>文化有限</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -91,14 +101,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【资讯早7点】1228 北京4小时8分直达上海、家政行业缺人、超九成微短剧AI做、AI办公的效率悖论</title>
-<link>https://www.ximalaya.com/sound/1044806143</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1044806143</guid>
+<title>【声动早咖啡】不产榴莲的山东临沂，怎么做起了全国的榴莲千层生意？</title>
+<link>https://www.ximalaya.com/sound/1044788618</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1044788618</guid>
 <pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月28日 星期一。 00:15 多所高校就校园网络安全风险防范工作发布紧急通知。（澎湃新闻） 01:13 家政行业当前月薪过万，急缺人。（央视财经） 02:14 全国日均词元调用量超1200万亿，全国日均词元调用量3年涨1200倍。（新浪科技） 02:40 前10月微短剧产量同比大涨1600%，超九成是AI做的。（央视新闻） 各地资讯： 03:04 北京4小时8分一站直达上海。（央视网） 04:00 京冀首条跨省地铁22号线开通。（北京日报） 05:00 熊猫主题列车正式投入运营。（人民日报） � 05:45 韩国超六成录取生放弃半导体专业，选医的考生很多。（中新经纬） 07:00 AI办公的效率悖论：干活越来越快，下班却未必更早。（财联社） � 07:47 剧版《哈利·波特》开播，JK罗琳力挺黑人斯内普演员。（观察者网综合） � 08:40 冬季洗澡 洗得太勤是冬季皮]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIPBtGZAGIa3wUUI-mG.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1044806143&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/fd5f-audiofreehighqps/9D/F9/GKwRIJIPBtGZAGIa3wUUI-mG.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>13:14</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
+<description><![CDATA[与辉同行自有品牌的榴莲千层蛋糕，美团旗下小象超市销售的苏丹王榴莲千层，以及河南连锁超市鲜风生活销售的猫山王榴莲千层，都出自山东临沂的工厂。榴莲的主要产地基本都在东南亚，位于山东的临沂为什么会做起了榴莲千层蛋糕的生意？本期轻解读就与之相关 [06:06]。你会在意买到的蛋糕是冷冻之后再解冻的吗？ 购买商超的自有品牌产品时，你会特意翻看一下生产商到底是谁吗？在评论区和我们一起聊聊吧。 本期还有关于麦当劳、拉面说、字节跳动和亚马逊的新动态 [01:45]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPBsHoAHr4iwUUGF98.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1044788618&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/726e-audiofreehighqps/D3/E5/GKwRIaIPBsHoAHr4iwUUGF98.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>16:35</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -110,17 +120,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPBvbHAOKQeQUUO8Zb.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1044836084&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/cba6-audiofreehighqps/C7/71/GKwRIJEPBvbHAOKQeQUUO8Zb.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>30:34</itunes:duration>
 <itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】不产榴莲的山东临沂，怎么做起了全国的榴莲千层生意？</title>
-<link>https://www.ximalaya.com/sound/1044788618</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1044788618</guid>
-<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[与辉同行自有品牌的榴莲千层蛋糕，美团旗下小象超市销售的苏丹王榴莲千层，以及河南连锁超市鲜风生活销售的猫山王榴莲千层，都出自山东临沂的工厂。榴莲的主要产地基本都在东南亚，位于山东的临沂为什么会做起了榴莲千层蛋糕的生意？本期轻解读就与之相关 [06:06]。你会在意买到的蛋糕是冷冻之后再解冻的吗？ 购买商超的自有品牌产品时，你会特意翻看一下生产商到底是谁吗？在评论区和我们一起聊聊吧。 本期还有关于麦当劳、拉面说、字节跳动和亚马逊的新动态 [01:45]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPBsHoAHr4iwUUGF98.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1044788618&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/726e-audiofreehighqps/D3/E5/GKwRIaIPBsHoAHr4iwUUGF98.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>16:35</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -142,6 +141,17 @@
 <enclosure url="https://tk.wavpub.com/WPTK_2vM4NWsIAwWuSbTy.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>6122</itunes:duration>
 <itunes:author>津津乐道</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【来都来了 | 听了再走】No. 317 - 6个改变我们人生的习惯，一定要带去2027！</title>
+<link>https://www.ximalaya.com/sound/1044523272</link>
+<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1044523272</guid>
+<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[2026最后一期节目咯！这期节目我们想和大家聊聊改变人生的几个习惯。 想把生活过得更清醒、更有掌控感，往往始于几个微小但是关键的改变。 这一期，我们从过去一年真正帮助自己成长的习惯聊起，梳理了6个亲测有效的成长心法与生活准则。 新的一年即将到来，希望这些小方法能够给你一些灵感，帮你厘清杂念，轻装上阵。 愿你的2027有一个崭新的开始！ 04:18 No.1 写日记、做记录是人生战略：vision board从何而来？ 13:04 如何用AI辅助记日记、做情感和心理疏导？ 24:15 No.2 系统性做决定？给自己制定进入和退出框架 34:00 No.3《极简主义》：你的人生最重要的是什么？ 43:37 告别过去的自己，才能为未来留出可能性，不要刻舟求剑！ 51:51 给朋友圈和社交圈做简化，人际关系也有留白 58:32 No.4 解除隐形限制，把“我不行”换成“什么条件下可以” 60:30]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIMAPBXGGAmwa1wUTiNCK.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1044523272&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/c3e6-audiofreehighqps/63/D6/GKwRIMAPBXGGAmwa1wUTiNCK.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:23:40</itunes:duration>
+<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -175,17 +185,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_MUBAlUQcliMs7Xtu.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>7236</itunes:duration>
 <itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【资讯早7点】1225 抓娃娃列入博彩规管、“抗癌针”可报销、马尔代夫重启死刑</title>
-<link>https://www.ximalaya.com/sound/1044017752</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1044017752</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月25日 星期五。 00:15 黄金或创13年来最大年度跌幅。（21世纪经济报道） 01:20 腾讯龙虾正式停运。（界面新闻、财闻） 02:00 追觅再获新融资。（每日经济新闻） 02:58 “抗癌针”CAR-T可报销了。（21世纪经济报道） 各地资讯： 05:10 香港把抓娃娃列入博彩规管。（南方日报） 06:18 冰雪雕刻师日薪千元。（央视财经） � 06:57 Anthropic在东亚收书超850吨，扫描后全部销毁。（界面新闻） 08:39 首尔大学拟定向培养半导体人才。（每日经济新闻） 09:48 日本黄瓜价格，比金枪鱼还高了。（财联社） 11:12 巴西里约热内卢首次进入最高级别高温预警。（新华社） 11:50 马尔代夫重启死刑。（红星新闻） � 12:37 华谊兄弟宣布拍《狄仁杰之持械入唐》电影。（每日经济新闻） � 13:55 电池弹跳测试 把电池的负极朝]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoPAwJXAIqebwUSnBH9.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1044017752&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/b6b2-audiofreehighqps/63/DD/GKwRIDoPAwJXAIqebwUSnBH9.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>18:42</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -229,17 +228,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPAcvOAgFMygUSKozL.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1043725519&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/bcd4-audiofreehighqps/11/A1/GKwRIJEPAcvOAgFMygUSKozL.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:09:15</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【资讯早7点】1224 王虹再获奖、全球网安厂商爆单、“懂你意思”、马拉多纳死亡案宣判</title>
-<link>https://www.ximalaya.com/sound/1043683697</link>
-<guid isPermaLink="false">资讯早7点::xmly_track_1043683697</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[今天是2026年12月24日 星期四。 00:15 个税专项附加扣除确认即将截止。 00:32 男性用户线上买金变多了。（第一财经） 02:11 我国微短剧用户规模7.7亿人。（第一财经） 03:04 机票价格“大跳水”。（每日经济新闻） 04:42 中国数学家王虹再获国际大奖。（新华社） 05:53 全球网安厂商爆单了。（财联社） 07:06 B站2026年度弹幕公布。（红星新闻） 各地资讯： 7:54 上海将发放词元补贴。（上海证券报） � 08:57 欧洲多家企业和机构近期接连遭遇网络攻击。（新华社） 09:22 某AI公司推“工作禁令”：原则上禁止不借助AI工作。（中新经纬） ️ 10:35 马拉多纳死亡案宣判。（界面新闻） � 11:28 适量吃豆有助于降低高尿酸风险 越来越多的研究显示：豆制品根本不是“尿酸推手”，豆制品吃对了反而能帮着降低高尿酸风险。 复旦大学研究发现：适量吃]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJIPAadJAHXDMwUSIdhD.m4a?channel=rss&amp;album_id=109369793&amp;track_id=1043683697&amp;uid=130911639&amp;jt=https://podcast.xmcdn.com/storages/eb36-audiofreehighqps/85/78/GKwRIJIPAadJAHXDMwUSIdhD.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>15:53</itunes:duration>
-<itunes:author>资讯早7点</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -328,6 +316,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>12:08</itunes:duration>
 <itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【来都来了 | 听了再走】No. 316 - 2027，如何过上你想要的生活？ Let’s显化！</title>
+<link>https://www.ximalaya.com/sound/1042390671</link>
+<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1042390671</guid>
+<pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[年初许下的愿望，你都实现了吗？许愿怎么样才会成功几率大一些呢？“向宇宙下订单”也有科学方法吗？ 新的一年即将到来，又到了回望与畅想的时刻。 这次我们来聊聊最近很热的—— “显化”：2027，如何过上你想要的生活？ 我们也复盘了2026年初那些愿望，有些超预期完成了，有些被默默搁置了。然后我们发现一件事，当你开始认同自己想成为的那个人，所有的代办都会变得轻松，因为你只是在自我实现的路上。 所以不要再写to do list了，写一写你想成为的样子吧。 还有就是推荐大家去读《显化》这本书！里面谈到的七个方法又简洁又清晰，把飘在空中的概念变成了可以指导生活的原则。超实用！ 2027年，尽管大胆许愿吧！也许你会发现，自己比想象中更有能力，让愿望一一成真。 02:30 心愿务实派：四个方向，每个都很具体 07:49 心愿抽象派：不断畅想下一阶段的自己 13:50 代办事项有压力，但“身份认同感”让我轻]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEO-9W-AcanTQUP2io7.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1042390671&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/3134-audiofreehighqps/0B/A3/GKwRIJEO-9W-AcanTQUP2io7.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:01:20</itunes:duration>
+<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -474,6 +473,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【来都来了 | 听了再走】No. 315 - 不必被迫孤独，我们值得更深度的关系与深层的满足</title>
+<link>https://www.ximalaya.com/sound/1040576288</link>
+<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1040576288</guid>
+<pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[我们花很多时间练习社会化、效率，而处理关系、表达脆弱，似乎变成了我们越来越回避的事情。 最近纽约的朋友发信息说，“我觉得整个系统、工作都在不停地压榨我”。于是我问她：“那你什么时候会觉得，自己有被照顾到？”几乎同一时间，另一位身处管理层的朋友也说，虽然她抵达了理想位置，但却仍然时常感到沮丧。 这令我不禁开始思考：如果短期无法解决系统性困境，我们要如何照顾自己，才能让自己感觉更好一些？ 那些工作里咽下的话，关系里回避的事，深夜里还留存的情绪，要怎么样才能流走？ 本期节目我们借助斯坦福商学院最受欢迎的课程touchy feely以及《深度关系：建立信任到彼此成就》一书来聊聊日常生活中，我们如何才能把职场、家庭、朋友等关系处理得舒适、自然，更重要地，把自己内心深处的需求照顾好，让自己感觉到被支持、被理解，以及，被爱。 04:20 年末了，朋友们不约而同地开始表达孤独 08:34 黄仁勋：未来的聪]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIDoO8uquAa6i-gUMHSAu.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1040576288&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/72f3-audiofreehighqps/C3/BE/GKwRIDoO8uquAa6i-gUMHSAu.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>58:06</itunes:duration>
+<itunes:author>来都来了 | 听了再走</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【不开玩笑 Jokes Aside】275.人生如演戏，我也得客串：聊聊客串</title>
 <link>https://www.ximalaya.com/sound/1040271415</link>
 <guid isPermaLink="false">不开玩笑 Jokes Aside::91e43c42-7f16-4602-9395-e0718c2e036f</guid>
@@ -568,16 +578,6 @@
 <enclosure url="https://static.thetype.cloud/typechat/typechat296.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>01:14:44</itunes:duration>
 <itunes:author>字谈字畅</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【故事FM】E919.原来，那时候你喜欢我</title>
-<guid isPermaLink="false">故事FM::06ef7bf8-b7bf-40cd-be93-8f6c26f5cb68</guid>
-<pubDate>Mon, 30 Nov 2026 22:14:17 +0800</pubDate>
-<description><![CDATA[故事FM ❜ 第 919 期 在岩井俊二电影《情书》的最后一幕，几个初中生敲开成年藤井树的家门，递给她一张泛黄的图书馆借书卡。藤井树把卡片翻过来，发现借书卡的背面，画着一张十几岁少女的素描画像。直到那一刻，已经长大成人的藤井树才突然明白，那个当年总在图书馆窗边看书、看起来有些冷淡的少年，曾用那样安静、笨拙、甚至从没打算被发现的方式，喜欢过她。 很多人的青春里，其实都有这样一张「没来得及翻到背面」的借书卡。 十几岁的年纪里，我们青涩，羞怯，那些忽然靠近的目光、那些欲言又止、模棱两可的示意，我们常常来不及确认，就已经被时间推着往前走了。 但这些发生过的事情——一个眼神、一个瞬间、一句话，却真真切切留在了我们的记忆里。它们在记忆里活着，一直发酵，在我们成年后的日子里，汇成了一曲叫做 青春 的旋律。 今天这期节目，我们便收集了三个关于青春的故事， 它们是别人的故事，但也可能就是你的故事 。在寒冷的]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_e0hVOX9Q1feGvI64.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>5017</itunes:duration>
-<itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
