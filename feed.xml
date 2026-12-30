@@ -6,13 +6,35 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 29 Dec 2026 20:38:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 07:38:07 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：故事FM、字谈字畅、All Ears English Podcast、声动早咖啡、文化有限、凹凸电波、肥话连篇、商业就是这样、疯投圈、津津乐道、来都来了 | 听了再走、没理想编辑部</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、声动早咖啡、故事FM、字谈字畅、文化有限、凹凸电波、肥话连篇、疯投圈、津津乐道、没理想编辑部、不开玩笑 Jokes Aside、声东击西</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2748: Pushy, Handy, Cinnamony: Can You Add "-y" to Any Word?</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::f21361ae-f2cc-11f1-aa7f-ef5173f6fcea</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE3639221966.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1115</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】智能穿戴层出不穷，卡西欧如何从传统手表上赚到更多钱？</title>
+<link>https://www.ximalaya.com/sound/1045490750</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1045490750</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[最近半年，卡西欧的利润率几乎翻了一倍，全年的利润有望恢复到巅峰期的八成以上。现在智能手表越来越流行，这家似乎已经淡出主流视野的公司，为什么现在反而比过去更能赚钱了？本期轻解读就与之相关 [06:13]。你觉得复古电子表能起到穿搭配饰的作用吗？你现在手腕上戴的是智能手表、传统手表，还是早就习惯直接看手机了？在评论区和我们一起聊聊吧。 本期还有关于 M Stand、烘焙行业、溜溜梅和小鹏汽车的新动态 [01:23]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 「Knock Knock 世界｜2027 全年版」开始征订啦！3 月 1 日前订阅可享受早鸟价 333 元/年，之后恢复原价 365 元/年 欢迎点此（https://sourl.co/yBn8Ns）免费试听&订阅「Knock Knock 世界｜2027 全年版」，新一季节目]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIPCYSLAHOQywUVavjP.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1045490750&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/62b8-audiofreehighqps/2D/3F/GKwRIJIPCYSLAHOQywUVavjP.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>15:35</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【故事FM】E922.为了让孩子留在身边，我攒了八年积分</title>
 <guid isPermaLink="false">故事FM::4653d91d-a4b9-4917-a34c-932c93ef5f3c</guid>
@@ -112,17 +134,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【商业就是这样】城市就是这样 23 | 高崎机场搬走之后，厦门还能变多大？</title>
-<link>https://www.ximalaya.com/sound/1044836084</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1044836084</guid>
-<pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[从厦大出发，20分钟就能到航站楼登机，这是属于厦门独特的城市便利。2027年初翔安新机场启用在即，服役40余年的高崎机场也将谢幕。为什么厦门没保留双机场，而是彻底关停它？ 1982年，急于招商的厦门借来外资贷款，22个月建成高崎机场，更凭单跑道创下近3000万人次年客流的纪录。但长期浓缩在岛内的特区红利，造就人均经济奇迹的同时，也让158平方公里的本岛面临土地见顶、高房价与“人不出岛”的困局。 如今鹭岛外已承载厦门全市六成人口，以及新能源、平板显示、半导体等产业。告别高崎，更像是厦门的一次精神“断奶”。本期《城市就是这样》，我们就从一座机场的搬迁聊起，看厦门如何逐渐走出鹭岛。 | 主播 | 肖文杰、约小亚 | 嘉宾 | 沈从乐，第一财经城市研究所主编 | 时间轴 | 03:15 从厦大开车出发，20分钟就能登机的极速体验 08:41 22个月工期，造出一条近3000万客流的机场跑道 14:]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEPBvbHAOKQeQUUO8Zb.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1044836084&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/cba6-audiofreehighqps/C7/71/GKwRIJEPBvbHAOKQeQUUO8Zb.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>30:34</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【疯投圈】155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼</title>
 <link>https://crazy.capital/155</link>
 <guid isPermaLink="false">疯投圈::https://crazy.capital/155</guid>
@@ -144,17 +155,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【来都来了 | 听了再走】No. 317 - 6个改变我们人生的习惯，一定要带去2027！</title>
-<link>https://www.ximalaya.com/sound/1044523272</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1044523272</guid>
-<pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[2026最后一期节目咯！这期节目我们想和大家聊聊改变人生的几个习惯。 想把生活过得更清醒、更有掌控感，往往始于几个微小但是关键的改变。 这一期，我们从过去一年真正帮助自己成长的习惯聊起，梳理了6个亲测有效的成长心法与生活准则。 新的一年即将到来，希望这些小方法能够给你一些灵感，帮你厘清杂念，轻装上阵。 愿你的2027有一个崭新的开始！ 04:18 No.1 写日记、做记录是人生战略：vision board从何而来？ 13:04 如何用AI辅助记日记、做情感和心理疏导？ 24:15 No.2 系统性做决定？给自己制定进入和退出框架 34:00 No.3《极简主义》：你的人生最重要的是什么？ 43:37 告别过去的自己，才能为未来留出可能性，不要刻舟求剑！ 51:51 给朋友圈和社交圈做简化，人际关系也有留白 58:32 No.4 解除隐形限制，把“我不行”换成“什么条件下可以” 60:30]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIMAPBXGGAmwa1wUTiNCK.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1044523272&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/c3e6-audiofreehighqps/63/D6/GKwRIMAPBXGGAmwa1wUTiNCK.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:23:40</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【没理想编辑部】Vol.248 给2027：天宽地阔，没有多少必须要做的事</title>
 <link>https://shop.vistopia.com.cn/article?article_id=1056176</link>
 <guid isPermaLink="false">没理想编辑部::https://shop.vistopia.com.cn/program/116/7c0689addc1d468f22b0925a92b2704f42b94bb0</guid>
@@ -166,17 +166,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE: Let Esther Bruhl Cure Your Pronunciation Woes</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::231bc6c8-eed7-11f1-82ec-aff428b5d2b6</guid>
-<pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE6444794148.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1530</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【不开玩笑 Jokes Aside】277.“您太客气了”“那我不客气了”：聊聊客气</title>
 <link>https://www.ximalaya.com/sound/1044165925</link>
 <guid isPermaLink="false">不开玩笑 Jokes Aside::ede5f146-80b0-4880-b575-b21ac5d2598f</guid>
@@ -185,17 +174,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_MUBAlUQcliMs7Xtu.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>7236</itunes:duration>
 <itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【声动早咖啡】咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？</title>
-<link>https://www.ximalaya.com/sound/1043935560</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1043935560</guid>
-<pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[� 感谢这一年与我们分享好奇的你，也感谢图拉斯对日常创造的支持与鼓励。 在 2026 年的尾声，我们携手图拉斯发起「最小单位的创造」阅读共创活动，邀请 30 位听友共读《超级创造者生活方式图鉴》，为杂志写下属于早咖啡的「听友续页」。� 点击报名问卷（https://sourl.co/5DhEYg），让我们一起为这一年，画上圆满的句号。 感谢图拉斯对本期咖啡豆的支持！图拉斯《超级创造者生活方式图鉴》 （ https://sourl.co/NrMPeX ） 聚焦「记录」，收录了易立竞、姜思达、康堤、张骏等 10 位创造者的深度专访、手机相册里的影像故事，以及真实的日常生活切片。跟随他们的视角，或许能收获将日常记录变为创造的新灵感。 恭喜本期的咖啡豆「 蒙多哟 」获得由图拉斯送出的 《超级创造者生活方式图鉴》杂志 。希望在图拉斯的陪伴下，去发现记录有趣的商业现象。 2020 年，源氏木语在全国还]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPAr-vAICRvQUSeJhA.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1043935560&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/2875-audiofreehighqps/B8/95/GKwRIaIPAr-vAICRvQUSeJhA.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>17:20</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -228,17 +206,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEPAcvOAgFMygUSKozL.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1043725519&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/bcd4-audiofreehighqps/11/A1/GKwRIJEPAcvOAgFMygUSKozL.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:09:15</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【商业就是这样】Vol.287 2026失意大公司·国内篇</title>
-<link>https://www.ximalaya.com/sound/1043689874</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1043689874</guid>
-<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[再次来到《商业就是这样》“2026年终大盘点季”。这是连续三期特别节目中的第一期——2026失意大公司·国内篇。我们选取了五家公司，展开叙述它们过去一年来的失意。 这一年马上就要风驰电掣般地过去了，但打工人们可能并不怀念它。AI让一切都变化都来得很剧烈，总是来不及适应。即使是大公司，也很难从容地应对这样的节奏。 | 主播 | 肖文杰、约小亚 | 时间轴 | 02:00 追觅：“生态化反”的又一次破灭 13:55 珠海华发：城投刚兑信仰差点崩塌 24:20 小米：主业缺芯、汽车失速 34:37 腾讯：刚上AI的船就漏水了，怎么办 44:45 爱奇艺：“中国版奈飞”碰上AI时代 | 延伸资料 | 国务院办公厅 - 国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见（国办函〔2026〕54号） 春光科技 - 关于公司提起诉讼的公告 财新网 - 追觅+天空工场的融资故事 与地方国]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1043689874&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>55:41</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -305,28 +272,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO_YkLAuG5FgUQp5xx.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1042683282&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/727c-audiofreehighqps/38/DB/GKwRIMAO_YkLAuG5FgUQp5xx.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:39:32</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【商业就是这样】商业小样55 | A股为什么有午休？</title>
-<link>https://www.ximalaya.com/sound/1042719036</link>
-<guid isPermaLink="false">商业就是这样::xmly_track_1042719036</guid>
-<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[前段时间，美股部分交易所开始推行23小时交易制的消息，在A股市场也引发了关注。这似乎是真正意义上的“资本永不眠”，那么为什么包括A股在内、亚洲多地的证券交易所依然保留了午休呢？本期节目，我们就介绍一下这个神奇的“交易生物钟”是如何形成的。 | 主播 | 肖文杰、约小亚 | 延伸资料 | Wikipedia-上海证券交易所 沪深两市关于调整交易时间的通知 香港交易所考虑取消午休，引发部分券商质疑得不偿失 The Business Times-The unhurried lunch returns for brokers 23-Hour Stock Market: What Extended Hours Mean for Traders | 后期制作 | 潘鑫 | 声音设计 | 刘三菜 | 收听方式 | 你可以通过小宇宙、苹果播客、Spotify、喜马拉雅、网易云音乐、QQ音乐、荔枝、豆瓣等平]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIMAO_bHoAFn0OgUQwIO3.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1042719036&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/7b64-audiofreehighqps/97/C3/GKwRIMAO_bHoAFn0OgUQwIO3.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>12:08</itunes:duration>
-<itunes:author>商业就是这样</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 316 - 2027，如何过上你想要的生活？ Let’s显化！</title>
-<link>https://www.ximalaya.com/sound/1042390671</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1042390671</guid>
-<pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[年初许下的愿望，你都实现了吗？许愿怎么样才会成功几率大一些呢？“向宇宙下订单”也有科学方法吗？ 新的一年即将到来，又到了回望与畅想的时刻。 这次我们来聊聊最近很热的—— “显化”：2027，如何过上你想要的生活？ 我们也复盘了2026年初那些愿望，有些超预期完成了，有些被默默搁置了。然后我们发现一件事，当你开始认同自己想成为的那个人，所有的代办都会变得轻松，因为你只是在自我实现的路上。 所以不要再写to do list了，写一写你想成为的样子吧。 还有就是推荐大家去读《显化》这本书！里面谈到的七个方法又简洁又清晰，把飘在空中的概念变成了可以指导生活的原则。超实用！ 2027年，尽管大胆许愿吧！也许你会发现，自己比想象中更有能力，让愿望一一成真。 02:30 心愿务实派：四个方向，每个都很具体 07:49 心愿抽象派：不断畅想下一阶段的自己 13:50 代办事项有压力，但“身份认同感”让我轻]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIJEO-9W-AcanTQUP2io7.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1042390671&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/3134-audiofreehighqps/0B/A3/GKwRIJEO-9W-AcanTQUP2io7.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:01:20</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -470,17 +415,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIW4O9FnpAkKtzwUMwBlF.m4a?channel=rss&amp;album_id=56109512&amp;track_id=1040837642&amp;uid=386486545&amp;jt=https://podcast.xmcdn.com/storages/d222-audiofreehighqps/63/CB/GKwRIW4O9FnpAkKtzwUMwBlF.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:18:04</itunes:duration>
 <itunes:author>肥话连篇</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【来都来了 | 听了再走】No. 315 - 不必被迫孤独，我们值得更深度的关系与深层的满足</title>
-<link>https://www.ximalaya.com/sound/1040576288</link>
-<guid isPermaLink="false">来都来了 | 听了再走::xmly_track_1040576288</guid>
-<pubDate>Sat, 12 Dec 2026 16:00:00 +0000</pubDate>
-<description><![CDATA[我们花很多时间练习社会化、效率，而处理关系、表达脆弱，似乎变成了我们越来越回避的事情。 最近纽约的朋友发信息说，“我觉得整个系统、工作都在不停地压榨我”。于是我问她：“那你什么时候会觉得，自己有被照顾到？”几乎同一时间，另一位身处管理层的朋友也说，虽然她抵达了理想位置，但却仍然时常感到沮丧。 这令我不禁开始思考：如果短期无法解决系统性困境，我们要如何照顾自己，才能让自己感觉更好一些？ 那些工作里咽下的话，关系里回避的事，深夜里还留存的情绪，要怎么样才能流走？ 本期节目我们借助斯坦福商学院最受欢迎的课程touchy feely以及《深度关系：建立信任到彼此成就》一书来聊聊日常生活中，我们如何才能把职场、家庭、朋友等关系处理得舒适、自然，更重要地，把自己内心深处的需求照顾好，让自己感觉到被支持、被理解，以及，被爱。 04:20 年末了，朋友们不约而同地开始表达孤独 08:34 黄仁勋：未来的聪]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO8uquAa6i-gUMHSAu.m4a?channel=rss&amp;album_id=31677988&amp;track_id=1040576288&amp;uid=107469500&amp;jt=https://podcast.xmcdn.com/storages/72f3-audiofreehighqps/C3/BE/GKwRIDoO8uquAa6i-gUMHSAu.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>58:06</itunes:duration>
-<itunes:author>来都来了 | 听了再走</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
