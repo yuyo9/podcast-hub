@@ -6,13 +6,35 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 07:38:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:03:59 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、声动早咖啡、故事FM、字谈字畅、文化有限、凹凸电波、肥话连篇、疯投圈、津津乐道、没理想编辑部、不开玩笑 Jokes Aside、声东击西</itunes:summary>
+<itunes:summary>聚合节目：迟早更新、半拿铁 | 商业沉浮录、All Ears English Podcast、声动早咖啡、故事FM、字谈字畅、文化有限、凹凸电波、肥话连篇、疯投圈、津津乐道、没理想编辑部</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【迟早更新】Episode 231: 让一个地方改变你</title>
+<link>http://podcast.weareones.com/episodes/231</link>
+<guid isPermaLink="false">迟早更新::http://podcast.weareones.com/episodes/231</guid>
+<pubDate>Wed, 30 Dec 2026 16:25:56 +0000</pubDate>
+<description><![CDATA[改变从来不是「想好了再出发」。 再次感谢福特汽车环保奖与景东亚热带植物园对本次尝试的大力支持！ Show Notes: TransArtists 网站的页面《What Are Residencies?》 美国国会图书馆的线上展览《A Century of Creativity: The MacDowell Colony 1907–2007》的页面 MacDowell 网站关于使命与历史的页面 MacDowell 网站的 Craig Mod 页面 Craig Mod 的网站 Edwin Arlington Robinson 的文章《The Peterborough Idea》 Nell Painter、Aimee Nezhukumatathil 等人的系列文章《Why MacDowell Now?》 《迟早更新》#199《一起各自玩》 Hiroshi Uchida 和 Takashi Mat]]></description>
+<enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo5MTE4NCwidCI6MX0.x-5FqTAkuQs79Ls7QR2Kxbjj5gA/chizaogengxin/8201352109_121839.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:16:52</itunes:duration>
+<itunes:author>迟早更新</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【半拿铁 | 商业沉浮录】No.233 2026 年终企划「震楼机」新闻盘点 | x半拿铁·周刊</title>
+<link>https://www.ximalaya.com/sound/1045881588</link>
+<guid isPermaLink="false">半拿铁 | 商业沉浮录::cba61238-3119-4a1c-8ac4-d5383ca3f7ff</guid>
+<pubDate>Wed, 30 Dec 2026 21:25:07 +0800</pubDate>
+<description><![CDATA[主播 | 刘飞 潇磊 会车开了远光灯，楼下买了震楼机！ 欢迎大家收听半拿铁 2026 年终企划，「震楼机」新闻盘点！ 今年是半拿铁做「震楼机」年终企划的第四年，和过去一样，我们依然非常主观和任性地选取了今年震撼我们一整年的新闻话题跟各位分享。希望各位能以坏为鉴、以好为镜，乐呵为主、学习为辅，携手努力、共同进步！ 废话不多说，来杯半拿铁，我们边喝边唠！ — 弱智吧日历购买，淘宝店：小羊商店Sheepedia —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁·故事篇 �听友投稿邮箱：bannatie@163.com ️杭州特调「芝麻·半拿铁」的品尝地：西湖区华星路 【01coffee】 ️上海特调「米乳·半拿铁」的品尝地：前滩公园]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_73RUoulN5CR2xqhZ.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>9964</itunes:duration>
+<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2748: Pushy, Handy, Cinnamony: Can You Add "-y" to Any Word?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -40,7 +62,7 @@
 <guid isPermaLink="false">故事FM::4653d91d-a4b9-4917-a34c-932c93ef5f3c</guid>
 <pubDate>Tue, 29 Dec 2026 19:55:11 +0800</pubDate>
 <description><![CDATA[故事FM ❜ 第 922 期 爱哲按： 过去这些年，我们聊过不少流动儿童和留守儿童的故事。在很多人的印象里，打工家庭的孩子想在一线城市读公办学校，几乎是不可能完成的任务。要么掏一大笔赞助费，要么读打工子弟学校，或者把孩子送回老家。 但最近几年，随着出生率下降，一些大城市的公办学位开始出现空余，入学门槛也在悄悄松动。 政策松动了，家长们却未必知道。就算知道了，他们也未必相信，自己的孩子真能留下来。 今天，我们请来三位讲述者，聊聊一项跟打工家庭的孩子上学有关的政策——积分入学。 时间轴 01:03 杨澜，一个曾经的留守儿童 05:17 当了妈妈以后，我跟丈夫约定了一件事 07:21 一个可能让更多家庭团聚的窗口期 14:42 好红，四个孩子的妈妈 15:38 如果上不了公办学校，要花多少钱才能把孩子留在身边？ 19:37 好红的攒分之路 25:36 难道每一个打工家庭都得这么拼吗？ 31:23]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_UmGeHo8mO4wISzKz.m4a" type="audio/mpeg" length="0"/>
+<enclosure url="https://tk.wavpub.com/WPTK_UmGeHo8mO4wISzKz-4a4712c44f12.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>2874</itunes:duration>
 <itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
@@ -450,17 +472,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【半拿铁 | 商业沉浮录】No.230 安利一个安利：纽崔莱、直销、成功学与财富梦的百年往事</title>
-<link>https://www.ximalaya.com/sound/1038837099</link>
-<guid isPermaLink="false">半拿铁 | 商业沉浮录::dcd22749-9fa7-404a-aeec-99e840238caf</guid>
-<pubDate>Wed, 09 Dec 2026 20:00:00 +0800</pubDate>
-<description><![CDATA[主播 | 刘飞 潇磊 现在我们说「安利」，一般就是强烈推荐某个东西。但很多年轻朋友可能不知道，这个词原本是一家公司的名字，而且是一家曾经在中国一年卖出近 300 亿元产品的公司。 它的故事，要从两个美国少年搭乘一辆福特汽车说起。他们一起开飞机、做餐厅、驾帆船出海，创业失败了好多次，最后却靠着卖维生素和清洁剂，建立起了全球最大的直销帝国。 而另一条故事线，居然要追溯到一百年前的上海。一位在中国卖牛奶、卖牙膏的美国商人，因为一场时代动荡失去几乎全部家产，回国后却创造了改变营养品行业的纽崔莱。 一个营养品品牌，为什么会发展出庞大的销售网络？合法直销与金字塔骗局之间，究竟差在哪里？一家以熟人推荐为核心的公司，又是怎么让自己的名字变成了互联网流行语？ 这一期，我们来安利一个安利。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_lQVBdfqkgn1vaYfl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>9216</itunes:duration>
-<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【Steve说】史蒂夫说481期 - 咨询师回信：传统家庭为什么会限制天赋发挥</title>
 <link>https://steveshuo.com/483</link>
 <guid isPermaLink="false">Steve说::f93b1012-e78f-4421-8cc5-fe6a798d7cc2</guid>
@@ -698,17 +709,6 @@
 <enclosure url="https://r.typlog.com/eyJzIjoxMDg4LCJlIjo4OTcxMSwidCI6MX0.wnTVPsS_N-1uxKJ7aC5rdcF1LyQ/avocadotoast/8210387901_063831.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:01:19</itunes:duration>
 <itunes:author>牛油果烤面包</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【迟早更新】Episode 228: 所以，奥德赛</title>
-<link>http://podcast.weareones.com/episodes/228</link>
-<guid isPermaLink="false">迟早更新::http://podcast.weareones.com/episodes/228</guid>
-<pubDate>Mon, 07 Sep 2026 08:35:03 +0000</pubDate>
-<description><![CDATA[所以，所以，所以。 新书《希望是那长着羽毛的小东西》已经上市，请各位多多支持！ Show Notes: 任宁的书《希望是那长着羽毛的小东西》 克里斯托弗·诺兰的电影《奥德赛》 Blow 吹音樂的报道《羅大佑推出新歌〈所以〉回應AI時代》 The Beatles 官方网站的《Because》页面 《游荡集》#89《因为，所以，罗大佑与 AI》 荷马《奥德赛》英文全文（MIT Internet Classics Archive） 荷马《奥德赛》第 24 卷（Perseus Digital Library） Scott Levine 的文章《Constellations and Asterisms: What's the Difference?》 NASA 的视频《The Story Behind Apollo 8's Famous Earthrise Photo》 Nadia Drake 的文]]></description>
-<enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo4OTU3NCwidCI6MX0.nxN-bzRf8VR1NAnVu7IwQfo3nUo/chizaogengxin/8211241331_711602.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>32:57</itunes:duration>
-<itunes:author>迟早更新</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
