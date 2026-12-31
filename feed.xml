@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 07:42:22 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:25:23 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：All Ears English Podcast、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西、迟早更新、故事FM、字谈字畅、文化有限、凹凸电波、肥话连篇</itunes:summary>
+<itunes:summary>聚合节目：Steve说、All Ears English Podcast、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西、迟早更新、半拿铁 | 商业沉浮录、字谈字畅、文化有限、凹凸电波</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
 <image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【Steve说】史蒂夫说483期 - 其实我们没那么需要心理学 | 一日制作人系列</title>
+<link>https://steveshuo.com/485</link>
+<guid isPermaLink="false">Steve说::6f88fb4a-9c88-462b-adf0-df807e1bc13f</guid>
+<pubDate>Thu, 31 Dec 2026 18:00:00 +0800</pubDate>
+<description><![CDATA[本期节目是听友Alice以一日制作人的身份为我策划的访谈对话，围绕当前心理学内容在社媒上过度泛滥的现象展开，具体话题包括： 02:33 心理学成为流行话题的当下，其实我们没那么需要它？ 06:35 两个从业中的羞耻时刻，定义了我作为心理学工作者的职业态度 13:59 心理学学到什么程度算是走火入魔了？边界在哪里？ 19:17 心理学在社媒上爆炸式增长，谁从中获利了？ 24:30 社媒把综艺嘉宾的创伤无情分析，如何看待？ 30:01 我们对心理学的需要是真实的，还是被创造的？ 32:19 贴标签从来不是为了看清自己，都是为了社交互动 35:22 看着别人流量爆火的时候，自己做科普的尺度在哪里？ 38:15 咨询师和科普创作者的双重身份违背伦理吗？ 47:16 放下对心理学的过度依赖，普通人如何慢慢过好生活？ 一日制作人本节目向广大听友发起的内容策划征集，邀请听友们以一日制作人身份，来设计一份]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/6f88fb4a-9c88-462b-adf0-df807e1bc13f.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>55:51</itunes:duration>
+<itunes:author>Steve说</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【All Ears English Podcast】AEE 2749: That's So Fun! 3 Ways to Share Excitement in English</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
@@ -91,6 +102,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【半拿铁 | 商业沉浮录】No.233 2026 年终企划「震楼机」新闻盘点 | x半拿铁·周刊</title>
+<link>https://www.ximalaya.com/sound/1045881588</link>
+<guid isPermaLink="false">半拿铁 | 商业沉浮录::cba61238-3119-4a1c-8ac4-d5383ca3f7ff</guid>
+<pubDate>Wed, 30 Dec 2026 21:25:07 +0800</pubDate>
+<description><![CDATA[主播 | 刘飞 潇磊 会车开了远光灯，楼下买了震楼机！ 欢迎大家收听半拿铁 2026 年终企划，「震楼机」新闻盘点！ 今年是半拿铁做「震楼机」年终企划的第四年，和过去一样，我们依然非常主观和任性地选取了今年震撼我们一整年的新闻话题跟各位分享。希望各位能以坏为鉴、以好为镜，乐呵为主、学习为辅，携手努力、共同进步！ 废话不多说，来杯半拿铁，我们边喝边唠！ — 弱智吧日历购买，淘宝店：小羊商店Sheepedia —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁·故事篇 �听友投稿邮箱：bannatie@163.com ️杭州特调「芝麻·半拿铁」的品尝地：西湖区华星路 【01coffee】 ️上海特调「米乳·半拿铁」的品尝地：前滩公园]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_73RUoulN5CR2xqhZ.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>9964</itunes:duration>
+<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【All Ears English Podcast】AEE 2748: Pushy, Handy, Cinnamony: Can You Add "-y" to Any Word?</title>
 <link>https://www.allearsenglish.com/fluencyscore</link>
 <guid isPermaLink="false">All Ears English Podcast::f21361ae-f2cc-11f1-aa7f-ef5173f6fcea</guid>
@@ -110,16 +132,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJIPCYSLAHOQywUVavjP.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1045490750&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/62b8-audiofreehighqps/2D/3F/GKwRIJIPCYSLAHOQywUVavjP.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>15:35</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【故事FM】E922.为了让孩子留在身边，我攒了八年积分</title>
-<guid isPermaLink="false">故事FM::4653d91d-a4b9-4917-a34c-932c93ef5f3c</guid>
-<pubDate>Tue, 29 Dec 2026 19:55:11 +0800</pubDate>
-<description><![CDATA[故事FM ❜ 第 922 期 爱哲按： 过去这些年，我们聊过不少流动儿童和留守儿童的故事。在很多人的印象里，打工家庭的孩子想在一线城市读公办学校，几乎是不可能完成的任务。要么掏一大笔赞助费，要么读打工子弟学校，或者把孩子送回老家。 但最近几年，随着出生率下降，一些大城市的公办学位开始出现空余，入学门槛也在悄悄松动。 政策松动了，家长们却未必知道。就算知道了，他们也未必相信，自己的孩子真能留下来。 今天，我们请来三位讲述者，聊聊一项跟打工家庭的孩子上学有关的政策——积分入学。 时间轴 01:03 杨澜，一个曾经的留守儿童 05:17 当了妈妈以后，我跟丈夫约定了一件事 07:21 一个可能让更多家庭团聚的窗口期 14:42 好红，四个孩子的妈妈 15:38 如果上不了公办学校，要花多少钱才能把孩子留在身边？ 19:37 好红的攒分之路 25:36 难道每一个打工家庭都得这么拼吗？ 31:23]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_UmGeHo8mO4wISzKz-4a4712c44f12.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>2874</itunes:duration>
-<itunes:author>故事FM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -243,16 +255,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【故事FM】E921.那时候，你有喜欢过我吗？</title>
-<guid isPermaLink="false">故事FM::87a82889-3c0f-43d7-aaf1-34be57494592</guid>
-<pubDate>Thu, 24 Dec 2026 23:19:59 +0800</pubDate>
-<description><![CDATA[爱哲按： 前不久播出的青春往事节目《 原来，那时候你喜欢我 》，非常受大家的喜爱，所以我们加急做出了今天这期青春往事的续集。在上一期节目里，我提到了岩井俊二的电影《情书》。在《情书》里，还有一个同样让人难以忘记的画面。 清晨的雪山上，女主角渡边博子面向白色山谷，用尽全身力气反复大喊：「 你好吗？我很好 ！」 山谷很静，雪光很亮，没有人回答她。 直到很多年以后我们才明白，博子其实并不是在等山谷里的回音，她只是在用这句话，给那段再也回不去的过去，画上一个体面的句号。 如果说上一集，我们翻开的是那张「没来得及看清的借书卡」，那么在很多人的青春里，其实还藏着这样一句「没能等来回音的追问」。 十几岁的年纪里，我们自卑、小心翼翼，总是习惯把 喜欢 藏得很深，把 对方 放得很高。我们攒了满肚子的委屈、试探和疑问——「你有没有喜欢过我？」「当年你为什么不说话？」——可那些话在喉咙里绕了一圈又一圈，最终还是]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_DEv4leXTRrjwkQon-284099616537.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>5055</itunes:duration>
-<itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【声东击西】#415 我们正在告别和迎接一个怎样的世界？｜2026 声音时光胶囊</title>
 <link>https://etw.fm/2236</link>
 <guid isPermaLink="false">声东击西::82da302d-3c87-4e95-a776-c65737f3ef9f</guid>
@@ -283,6 +285,17 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1043689874&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>55:41</itunes:duration>
 <itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
+<link>https://www.ximalaya.com/sound/1043563452</link>
+<guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
+<pubDate>Wed, 23 Dec 2026 20:00:00 +0800</pubDate>
+<description><![CDATA[主播 | 刘飞 潇磊 前段时间去纽约，我在曼哈顿南部溜达，走到了可能是全世界最有名的一条街，华尔街。 街的一头是纽约证券交易所，斜对面站着美国第一任总统华盛顿的铜像。再往西走几步，有一座三一教堂，教堂旁边的墓地里，埋着一个跟这三处地方都有莫大关系的人。 这个人出生在加勒比海的一个小岛上，是个私生子，十几岁就成了孤儿，在一家杂货店里给人打工。如果没有一场突如其来的飓风，他可能一辈子都不会来到纽约。 而纽约乃至美国的历史，可能也会因此改写。 他叫亚历山大·汉密尔顿。 如果你之前没听说过这个名字，恭喜你。建议先别搜他是谁，也先别往下看 shownotes。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_SFh72pm8qzNF4rG8.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>11499</itunes:duration>
+<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -396,6 +409,17 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
+<title>【半拿铁 | 商业沉浮录】No.231 中国翡翠往事：一刀天堂，一刀地狱</title>
+<link>https://www.ximalaya.com/sound/1040851817</link>
+<guid isPermaLink="false">半拿铁 | 商业沉浮录::75955a44-a043-46f6-8f96-4e6169b91ede</guid>
+<pubDate>Wed, 16 Dec 2026 20:00:00 +0800</pubDate>
+<description><![CDATA[主播 | 潇磊 刘飞 纪晓岚小时候，云南来的翡翠还算不上什么好玉。到他晚年，翡翠的价钱已经超过了他所谓的“真玉”。再往后两百多年，云南边境的直播间里，一块还没切开的石头可以骗的人倾家荡产。 你在云南买到的一只翡翠手镯，料子来自缅甸，镯子可能是在广东做的，做好了又运回云南。为什么要绕这么大一圈？这期节目我们就来聊聊这些问题，从清代腾冲的玉器作坊讲到今天的瑞丽直播间，看看几代商人是怎么把翡翠生意做到大江南北的。也聊聊一块石头为什么切开前后能差那么多钱，以及到了直播间，主播又有些什么手段能骗得人裤衩都不剩。 坐吧，来杯半拿铁，我们边喝边唠。 ———— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 ———— 半拿铁宇宙之： 半拿铁·周刊 ，欢迎酌情收听 半拿铁宇宙之： 半拿铁·故事篇 ，欢迎酌情收听及购买 �]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq-faa66c4123a8.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>6900</itunes:duration>
+<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>【疲惫娇娃 CyberPink】094｜可能的爱：我们看的是同一个月亮吗？Possible Love: Under the Same Moon</title>
 <link>https://cyberpinkfm.xyz/episodes/094-possible-love</link>
 <guid isPermaLink="false">疲惫娇娃 CyberPink::https://cyberpinkfm.xyz/episodes/094-possible-love</guid>
@@ -473,16 +497,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【故事FM】E920.为了给儿子找工作，我跑遍了整个县城的工厂</title>
-<guid isPermaLink="false">故事FM::56b140c6-0497-4c61-b9f3-8ce2cac83ea4</guid>
-<pubDate>Thu, 10 Dec 2026 20:51:13 +0800</pubDate>
-<description><![CDATA[故事FM ❜ 第 920 期 爱哲按： 前阵子，故事 FM 发起了一个故事征集，主题是 我被喜悦暴击的时刻 。 老听众都知道，我们之前做过几期这个主题，非常受大家的喜欢，所以我们打算重启。结果在这一次的来稿当中，有一个故事立刻抓住了我的注意力。 投稿人是一位妈妈，她给我们投稿的标题是。残疾的儿子终于找到了热爱的工作。 其实被喜悦暴击的时刻这个节目一般是一组故事，很多位讲述者，每一位讲述的朋友只要讲一个瞬间就可以了。但看到这个投稿之后，我们决定先联系这位妈妈，单独为她和她的儿子制作一期节目。以下就是她的讲述。 时间轴： 03:05 生完孩子没多久，报名参加了非典抗疫 04:42 医院确诊，孩子脑部发育不足 07:41 独自开车，闯雾送儿子上学 10:03 初中儿子被霸凌，妈妈陪孩子上学 13:33 毕业典礼，成了妈妈永远的痛 17:19 从儿子24岁，妈妈开始帮他找工作 19:56 保安真不]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>3138</itunes:duration>
-<itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【Steve说】史蒂夫说481期 - 咨询师回信：传统家庭为什么会限制天赋发挥</title>
 <link>https://steveshuo.com/483</link>
 <guid isPermaLink="false">Steve说::f93b1012-e78f-4421-8cc5-fe6a798d7cc2</guid>
@@ -555,17 +569,6 @@
 <enclosure url="http://cdn5.vistopia.com.cn/cd4693ee-cabb-46ce-b20c-6bd088a1b701.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>57:02</itunes:duration>
 <itunes:author>没理想编辑部</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【Steve说】史蒂夫说480期 - 咨询师回信：怎样才算是和原生家庭和解了？</title>
-<link>https://steveshuo.com/482</link>
-<guid isPermaLink="false">Steve说::ce21d9e6-4f56-432b-b31f-ba37cb538e25</guid>
-<pubDate>Sat, 28 Nov 2026 10:00:00 +0800</pubDate>
-<description><![CDATA[本期节目是心理咨询师回听众来信节目，话题包括： 0:23 达到什么样的状态才算是和原生家庭和解了？ 10:58 有心理问题的人可以去做心理咨询师帮助别人吗？ 21:06 自卑和依赖玄学是继承了父母的认知局限 32:23 什么样的生活经历，会让人对渴望亲密的欲望感到羞耻？ 43:22 遭受创伤后，人为什么会怀疑自己的现实感知？ 听众来信请发送到： asksteve@126.com 来信字数请勿超800字，另外由于来信较多，回复无法保证时效性。 “史蒂夫说”是创办于2015年的知名泛心理学播客，曾被评为2019苹果最佳播客，2022年CPA中文播客奖年度成长类播客。这是一个通过深度交流理解人与世界复杂性，拓展意识边界，提炼个人成长之道的节目，节目形式包括对谈、听众来信和独白。主播Steve是一位资深心理咨询师和心理科普作家。微博/小红书/即刻：@史蒂夫说，B站/Youtube：@播客史蒂夫说，]]></description>
-<enclosure url="https://aphid.fireside.fm/d/1437767933/b25803c6-0112-476c-9dbf-3e0f961a0e9d/ce21d9e6-4f56-432b-b31f-ba37cb538e25.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>54:29</itunes:duration>
-<itunes:author>Steve说</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
