@@ -6,13 +6,79 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:03:59 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:42:22 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：迟早更新、半拿铁 | 商业沉浮录、All Ears English Podcast、声动早咖啡、故事FM、字谈字畅、文化有限、凹凸电波、肥话连篇、疯投圈、津津乐道、没理想编辑部</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西、迟早更新、故事FM、字谈字畅、文化有限、凹凸电波、肥话连篇</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/95/33/4d/95334de1-1492-1ab0-aa7b-8f246bf89bde/mza_10728614257690800956.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE 2749: That's So Fun! 3 Ways to Share Excitement in English</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::0e42c586-f2cd-11f1-8597-87515deacbe1</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE1003506883.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1068</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【搞钱女孩】AI 时代的搞钱密码，就是你的 “经验不动产” | 成都听友会</title>
+<link>https://www.ximalaya.com/sound/1046020965</link>
+<guid isPermaLink="false">搞钱女孩::xmly_track_1046020965</guid>
+<pubDate>Wed, 30 Dec 2026 23:30:00 +0000</pubDate>
+<description><![CDATA[AI让我们的效率更高了，但有让我们离钱更近吗？ 今天教你如何把你的来时路，变成触手可及的第一桶金，往前可能茫然无措，但回头是金！ 你将依次听到： 1、“知识资产 AI 架构师”派赛克激情返场，在经历了一场病、瘦了近20斤后，她发现自己真正的成就感不是拿大结果，而是“授之以渔”，于是把自己和学员的实战经验封装成了六大绝招，教你如何把人生经验变成搞钱技能包； 2、高校老师Sabrina，在经历自己的网红店连锁倒闭、负债 50W后，转做本地生活方式媒体，在AI浪潮的推动下，顺势长出GEO业务，帮助更多企业把流量直接变成生意； 3、小辉对谈两位嘉宾，并且三人一起回答了观众代表性的问题：自媒体博主怎么更好地运用AI？怎么找到合适的合伙人？AI时代怎么更好地帮小品牌做推广？ *本期内容是10月25日成都听友会的现场实录，由于设备状况，第二位嘉宾Sabrina音质受损严重，已最大程度修复，敬请谅解。 【]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEPCyFZAd2KWwUWJt04.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1046020965&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/d3bc-audiofreehighqps/9A/BA/GKwRIJEPCyFZAd2KWwUWJt04.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:04:25</itunes:duration>
+<itunes:author>搞钱女孩</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声动早咖啡】手机将退出 2027 年「国补」，古驰母公司 CEO 将大客户比作奶牛</title>
+<link>https://www.ximalaya.com/sound/1045859482</link>
+<guid isPermaLink="false">声动早咖啡::xmly_track_1045859482</guid>
+<pubDate>Wed, 30 Dec 2026 23:08:18 +0000</pubDate>
+<description><![CDATA[冰箱、电视、手机等家电、数码和智能产品，将不再享受以旧换新补贴。 开云 CEO 将每年能够花费几十万人民币的客户称为「疯狂的人」，他还提到，要像挤牛奶一样榨取他们。 此外，你会听到更多与日常生活息息相关的商业科技动态： 拓竹回应员工牵涉大疆竞业纠纷 京沪高铁一站直达冲击航司 北面推出超短款羽绒服 还有追觅、谷歌、字节跳动和娃哈哈的最新变化，欢迎收听！ 每到年底，我们都会邀请咖啡豆们，和我们一起制作一期早咖啡年末特调。今年也准备了 《早咖啡 2026 商业体感小问卷》 ，想听听你对这一年商业与科技变化的感受。 除了填写问卷，也欢迎随手录几句音频或视频，聊聊你这一年的生活，或对新一年的期待。你的分享将有机会出现在 2027 年 1 月 29 日上线的年末特调 中，还有机会收到节目组特别准备的一份年末小礼物。期待听到你的声音！ 问卷链接 ：https://sourl.co/stNJga 声动活泼]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIPCrKlAGNsnAUV7Qjq.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1045859482&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/8b16-audiofreehighqps/F7/23/GKwRIJIPCrKlAGNsnAUV7Qjq.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>13:24</itunes:duration>
+<itunes:author>声动早咖啡</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【商业就是这样】Vol.288 2026失意大公司·全球篇</title>
+<link>https://www.ximalaya.com/sound/1045901499</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1045901499</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[这是我们“2026年终大盘点季”的第二期——2026失意大公司·全球篇。我们照例选取了五家公司，展开叙述它们过去一年来的失意。 做商业人物访谈时，有一个经典问题：有什么是你过去深信不疑，现在开始怀疑的？对这个问题，本期的五家公司都有各自清晰而苦涩的答案。 | 主播 | 肖文杰、约小亚 | 时间轴 | 01:56 Lululemon：创始人是它多年未解决的问题 12:41 币安：加密货币本身还安全吗？ 23:13 LVMH：大船搁浅 32:55 保时捷：为激进转型失败而买单 42:27 英伟达：“在商言商”行不通了 | 延伸资料 | Bloomberg-Lululemon Is At War With Itself WSJ-Lululemon’s New CEO Is Already in the Hot Seat—and She Hasn’t Even Started 币安 - 2026年]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEPC1nFAafDygUWMfGB.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1045901499&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/ed30-audiofreehighqps/2D/D2/GKwRIJEPC1nFAafDygUWMfGB.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>57:10</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【看理想电台】464.2026年度情绪回顾：全面进入“幼稚化”的世界</title>
+<link>https://shop.vistopia.com.cn/article?article_id=1057476</link>
+<guid isPermaLink="false">看理想电台::https://shop.vistopia.com.cn/program/13/3d67d4e561b6c2bcd9ed15c7e7bd90a36c6fb5cb</guid>
+<pubDate>Thu, 31 Dec 2026 06:59:10 +0800</pubDate>
+<description><![CDATA[整个2026年像是按下了加速键。 年初媒体还在庆祝短剧演员破圈，没过几个月，AI漫剧就霸占了每个人的时间。2025年的数学家把AI称作“学术小偷”，到了年底，数学家莱文特·阿尔波格就宣布，自己和AI合作证明黎曼猜想，攻克困扰人类167年的难题。 我们过上了一种很割裂的生活。一边是远在云端的科技跃迁，以秒为单位突飞猛进；一边是现实停滞不前，共识稀缺，纷争不断。我们过得比曾经更好吗？拥有更多属于自己的时间了吗？人与人的交流更顺畅了吗？或者再具体一点：从综艺到现实，大家为什么执着于找“坏人”？我们寻找真相的过程，是离真实更近还是更远了？围绕新闻事件的讨论为何频频偏题，变成吵架和站队？ 这一期，我们和传播学者刘海龙一起，回顾2026年的传播大事件。近3个小时的对谈浓缩成这期播客，其中或许有些观点不算绝对正确，但这确实是我们对于2026年的切身感受。 收听指南 一、大家还在乎“真实”吗？ 01:41]]></description>
+<enclosure url="http://cdn5.vistopia.com.cn/007d9d8d-6c6e-4c98-84ec-d836df832b15.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>01:32:30</itunes:duration>
+<itunes:author>看理想电台</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【声东击西】#416 在加速的世界里，重新理解稀缺、连接与「纯过日子」丨2026 年度观察</title>
+<link>https://etw.fm/2237</link>
+<guid isPermaLink="false">声东击西::cce02344-3f9a-4d01-80c4-c1d3829e9122</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0800</pubDate>
+<description><![CDATA[观察、研究、制作了一整年节目，「声动活泼」编辑部不同节目组的制作人对2026年会有什么洞察，对世界的判断发生了哪些变化，又想将什么样的判断带入到 2027 年？ 本期节目延续了去年年末的传统：「声动活泼」旗下不同节目的制作人聚在一起，盘点过去一年在各自内容现场看到的洞察，也聊聊到底哪些东西值得我们带进 2027 年：从 AI 带来的生产力变革与人的价值焦虑，到消费市场里「纯过日子」的心态、食品工业化与新鲜感的生意，再到青少年对具体世界的好奇，以及越来越多人对线下空间和真实社群的渴望。 当 AI 让世界变化得越来越快，我们是否需要重新思考，什么才是值得投入时间和精力的事情？希望这些来自内容现场的观察与思考，能为你理解 2027 年提供一些新的线索。 「声东击西」年终总结上线！点此查看图文版本。 本期人物 Yaxian，「科技早知道」主播、节目监制 Mengyi，「声动早咖啡」主播 骞文，「K]]></description>
+<enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/cce02344-3f9a-4d01-80c4-c1d3829e9122.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:05:21</itunes:duration>
+<itunes:author>声东击西</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【迟早更新】Episode 231: 让一个地方改变你</title>
 <link>http://podcast.weareones.com/episodes/231</link>
@@ -22,17 +88,6 @@
 <enclosure url="https://r.typlog.com/eyJzIjoyMjg3LCJlIjo5MTE4NCwidCI6MX0.x-5FqTAkuQs79Ls7QR2Kxbjj5gA/chizaogengxin/8201352109_121839.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:16:52</itunes:duration>
 <itunes:author>迟早更新</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【半拿铁 | 商业沉浮录】No.233 2026 年终企划「震楼机」新闻盘点 | x半拿铁·周刊</title>
-<link>https://www.ximalaya.com/sound/1045881588</link>
-<guid isPermaLink="false">半拿铁 | 商业沉浮录::cba61238-3119-4a1c-8ac4-d5383ca3f7ff</guid>
-<pubDate>Wed, 30 Dec 2026 21:25:07 +0800</pubDate>
-<description><![CDATA[主播 | 刘飞 潇磊 会车开了远光灯，楼下买了震楼机！ 欢迎大家收听半拿铁 2026 年终企划，「震楼机」新闻盘点！ 今年是半拿铁做「震楼机」年终企划的第四年，和过去一样，我们依然非常主观和任性地选取了今年震撼我们一整年的新闻话题跟各位分享。希望各位能以坏为鉴、以好为镜，乐呵为主、学习为辅，携手努力、共同进步！ 废话不多说，来杯半拿铁，我们边喝边唠！ — 弱智吧日历购买，淘宝店：小羊商店Sheepedia —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁·故事篇 �听友投稿邮箱：bannatie@163.com ️杭州特调「芝麻·半拿铁」的品尝地：西湖区华星路 【01coffee】 ️上海特调「米乳·半拿铁」的品尝地：前滩公园]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_73RUoulN5CR2xqhZ.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>9964</itunes:duration>
-<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -123,17 +178,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE 2746: How Much Should You Tip in the U.S.?</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::c760186c-f2cc-11f1-a833-0f6f3e8d7996</guid>
-<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE4711426289.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1435</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【肥话连篇】管他呢，大喊一声“明年会比今年好”！｜VOL.254</title>
 <link>https://www.ximalaya.com/sound/1044822706</link>
 <guid isPermaLink="false">肥话连篇::xmly_track_1044822706</guid>
@@ -145,14 +189,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声动早咖啡】不产榴莲的山东临沂，怎么做起了全国的榴莲千层生意？</title>
-<link>https://www.ximalaya.com/sound/1044788618</link>
-<guid isPermaLink="false">声动早咖啡::xmly_track_1044788618</guid>
+<title>【商业就是这样】城市就是这样 23 | 高崎机场搬走之后，厦门还能变多大？</title>
+<link>https://www.ximalaya.com/sound/1044836084</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1044836084</guid>
 <pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[与辉同行自有品牌的榴莲千层蛋糕，美团旗下小象超市销售的苏丹王榴莲千层，以及河南连锁超市鲜风生活销售的猫山王榴莲千层，都出自山东临沂的工厂。榴莲的主要产地基本都在东南亚，位于山东的临沂为什么会做起了榴莲千层蛋糕的生意？本期轻解读就与之相关 [06:06]。你会在意买到的蛋糕是冷冻之后再解冻的吗？ 购买商超的自有品牌产品时，你会特意翻看一下生产商到底是谁吗？在评论区和我们一起聊聊吧。 本期还有关于麦当劳、拉面说、字节跳动和亚马逊的新动态 [01:45]，欢迎收听！ 你也可以关注早咖啡的小红书、抖音以及微信视频号，解锁更多视频内容，搜索「声动早咖啡」即可找到。 主播 Mengyi 幕后制作 监制：Zelin、Stella、榛子 声音设计：沁茗、明圣 运营：George 封面设计：饭团 营销内容策划：beibei 商业内容策划：茹雪 声动活泼商业化小队：新新、秋杰、琳琳、迪卡、Emma 商务合作：]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIaIPBsHoAHr4iwUUGF98.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1044788618&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/726e-audiofreehighqps/D3/E5/GKwRIaIPBsHoAHr4iwUUGF98.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>16:35</itunes:duration>
-<itunes:author>声动早咖啡</itunes:author>
+<description><![CDATA[从厦大出发，20分钟就能到航站楼登机，这是属于厦门独特的城市便利。2027年初翔安新机场启用在即，服役40余年的高崎机场也将谢幕。为什么厦门没保留双机场，而是彻底关停它？ 1982年，急于招商的厦门借来外资贷款，22个月建成高崎机场，更凭单跑道创下近3000万人次年客流的纪录。但长期浓缩在岛内的特区红利，造就人均经济奇迹的同时，也让158平方公里的本岛面临土地见顶、高房价与“人不出岛”的困局。 如今鹭岛外已承载厦门全市六成人口，以及新能源、平板显示、半导体等产业。告别高崎，更像是厦门的一次精神“断奶”。本期《城市就是这样》，我们就从一座机场的搬迁聊起，看厦门如何逐渐走出鹭岛。 | 主播 | 肖文杰、约小亚 | 嘉宾 | 沈从乐，第一财经城市研究所主编 | 时间轴 | 03:15 从厦大开车出发，20分钟就能登机的极速体验 08:41 22个月工期，造出一条近3000万客流的机场跑道 14:]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEPBvbHAOKQeQUUO8Zb.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1044836084&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/cba6-audiofreehighqps/C7/71/GKwRIJEPBvbHAOKQeQUUO8Zb.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>30:34</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -231,14 +275,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【半拿铁 | 商业沉浮录】No.232 纽约往事：亚历山大·汉密尔顿传</title>
-<link>https://www.ximalaya.com/sound/1043563452</link>
-<guid isPermaLink="false">半拿铁 | 商业沉浮录::93d20a70-b701-47b6-a1d4-1ddaf60d6697</guid>
-<pubDate>Wed, 23 Dec 2026 20:00:00 +0800</pubDate>
-<description><![CDATA[主播 | 刘飞 潇磊 前段时间去纽约，我在曼哈顿南部溜达，走到了可能是全世界最有名的一条街，华尔街。 街的一头是纽约证券交易所，斜对面站着美国第一任总统华盛顿的铜像。再往西走几步，有一座三一教堂，教堂旁边的墓地里，埋着一个跟这三处地方都有莫大关系的人。 这个人出生在加勒比海的一个小岛上，是个私生子，十几岁就成了孤儿，在一家杂货店里给人打工。如果没有一场突如其来的飓风，他可能一辈子都不会来到纽约。 而纽约乃至美国的历史，可能也会因此改写。 他叫亚历山大·汉密尔顿。 如果你之前没听说过这个名字，恭喜你。建议先别搜他是谁，也先别往下看 shownotes。 来杯半拿铁，咱们边喝边唠。 —— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 — 半拿铁也开始讲时事了： 半拿铁·周刊 半拿铁也开始讲故事了： 半拿铁]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_SFh72pm8qzNF4rG8.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>11499</itunes:duration>
-<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
+<title>【商业就是这样】Vol.287 2026失意大公司·国内篇</title>
+<link>https://www.ximalaya.com/sound/1043689874</link>
+<guid isPermaLink="false">商业就是这样::xmly_track_1043689874</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[再次来到《商业就是这样》“2026年终大盘点季”。这是连续三期特别节目中的第一期——2026失意大公司·国内篇。我们选取了五家公司，展开叙述它们过去一年来的失意。 这一年马上就要风驰电掣般地过去了，但打工人们可能并不怀念它。AI让一切都变化都来得很剧烈，总是来不及适应。即使是大公司，也很难从容地应对这样的节奏。 | 主播 | 肖文杰、约小亚 | 时间轴 | 02:00 追觅：“生态化反”的又一次破灭 13:55 珠海华发：城投刚兑信仰差点崩塌 24:20 小米：主业缺芯、汽车失速 34:37 腾讯：刚上AI的船就漏水了，怎么办 44:45 爱奇艺：“中国版奈飞”碰上AI时代 | 延伸资料 | 国务院办公厅 - 国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见（国办函〔2026〕54号） 春光科技 - 关于公司提起诉讼的公告 财新网 - 追觅+天空工场的融资故事 与地方国]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEPAbJgAZyzLQUSJPpL.m4a?channel=rss&amp;album_id=46587439&amp;track_id=1043689874&amp;uid=296309989&amp;jt=https://podcast.xmcdn.com/storages/e951-audiofreehighqps/88/9D/GKwRIUEPAbJgAZyzLQUSJPpL.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>55:41</itunes:duration>
+<itunes:author>商业就是这样</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -341,17 +385,6 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【声东击西】#413 线下特别现场：那些被毙掉的选题，异想天开的实验和我们没有想明白的问题丨十周年特别节目</title>
-<link>https://etw.fm/2234</link>
-<guid isPermaLink="false">声东击西::82e61eb6-ac98-4763-92ac-89d785f34e4f</guid>
-<pubDate>Thu, 17 Dec 2026 19:00:00 +0800</pubDate>
-<description><![CDATA[这是一期关于声东击西的幕后故事，也是一次关于内容创作的十年回望。 本期节目是声东击西「十周年」特别系列的最后一期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 2026 年 12 月 5 日，在声动活泼新落成的线下空间，我们邀请了声东击西最早的监制达达、第一位后期制作人迪卡，以及现在的后期制作人赛德，与徐涛和现场听众一起，聊了聊这些年的台前幕后。 而当话题从过去转向今天，一个新的问题也浮现出来：当 AI 越来越擅长提供答案、甚至能够替我们完成许多创作时，内容创作者的价值究竟在哪里？那些曾经驱动我们探索世界的好奇心，是否正在发生变化？面对媒介、技术和注意力分配方式的剧烈变化，我们又该如何重新理解创作？ 十年过去了，有些问题似乎终于有了答案，另一些问题却才刚刚开始。 接下来，就]]></description>
-<enclosure url="https://aphid.fireside.fm/d/1437767933/8dd8a56f-9636-415a-8c00-f9ca6778e511/82e61eb6-ac98-4763-92ac-89d785f34e4f.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1:13:24</itunes:duration>
-<itunes:author>声东击西</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【搞钱女孩】软柿子社会化必修课！如何做一个不讨好、不吃亏、能成事的大人</title>
 <link>https://www.ximalaya.com/sound/1041639513</link>
 <guid isPermaLink="false">搞钱女孩::xmly_track_1041639513</guid>
@@ -360,17 +393,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJEO-CT1AqZAWgUOTUW1.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1041639513&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/e3df-audiofreehighqps/C1/0E/GKwRIJEO-CT1AqZAWgUOTUW1.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>1:31:30</itunes:duration>
 <itunes:author>搞钱女孩</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【半拿铁 | 商业沉浮录】No.231 中国翡翠往事：一刀天堂，一刀地狱</title>
-<link>https://www.ximalaya.com/sound/1040851817</link>
-<guid isPermaLink="false">半拿铁 | 商业沉浮录::75955a44-a043-46f6-8f96-4e6169b91ede</guid>
-<pubDate>Wed, 16 Dec 2026 20:00:00 +0800</pubDate>
-<description><![CDATA[主播 | 潇磊 刘飞 纪晓岚小时候，云南来的翡翠还算不上什么好玉。到他晚年，翡翠的价钱已经超过了他所谓的“真玉”。再往后两百多年，云南边境的直播间里，一块还没切开的石头可以骗的人倾家荡产。 你在云南买到的一只翡翠手镯，料子来自缅甸，镯子可能是在广东做的，做好了又运回云南。为什么要绕这么大一圈？这期节目我们就来聊聊这些问题，从清代腾冲的玉器作坊讲到今天的瑞丽直播间，看看几代商人是怎么把翡翠生意做到大江南北的。也聊聊一块石头为什么切开前后能差那么多钱，以及到了直播间，主播又有些什么手段能骗得人裤衩都不剩。 坐吧，来杯半拿铁，我们边喝边唠。 ———— 潇磊、刘飞的声音已授权给豆包、剪映等字节系产品使用若干年。 在视频平台看到的无真人出镜、用我们的音色生成的 AI 内容，均非我们制作。 ———— 半拿铁宇宙之： 半拿铁·周刊 ，欢迎酌情收听 半拿铁宇宙之： 半拿铁·故事篇 ，欢迎酌情收听及购买 �]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_pxHvtmRUQWIqUNPq-faa66c4123a8.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>6900</itunes:duration>
-<itunes:author>半拿铁 | 商业沉浮录</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -458,17 +480,6 @@
 <enclosure url="https://tk.wavpub.com/WPTK_Pd2U3hPRnaNFWOo8.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3138</itunes:duration>
 <itunes:author>故事FM</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【搞钱女孩】不靠玄学也能显显显化！如何养成敢想、敢说、敢做的大佬特质？</title>
-<link>https://www.ximalaya.com/sound/1039808813</link>
-<guid isPermaLink="false">搞钱女孩::xmly_track_1039808813</guid>
-<pubDate>Wed, 09 Dec 2026 23:30:00 +0000</pubDate>
-<description><![CDATA[这几年社交媒体上刮起了“显化”风潮，年轻人最爱发的评论之一就是：接！ 即将迈入2027，新的一年里如何显化你的所愿所求？本期节目请到了我身边两位特别会“显化”的小红书百万博主，教大家如何不靠玄学，也能养成敢想、敢说、敢做的大佬特质： 1、大漂亮爱吃肉：15岁英国留学期间家里破产，22岁投资赚到千万，后又因加杠杆亏掉，28岁成为小红书150W粉博主，还有自己的水晶品牌和文创品牌； 2、团圆姐姐：从领低保的穷人家小孩到小红书百万粉博主，靠2000块在淘宝卖泰国海苔白手起家，做过女装、美妆代理、画廊，30岁实现财务自由。 她们虽起点不同，却异口同声说：“我小时候想要的所有东西都实现了”，她们到底作对了什么？赶紧收听起来，新一年把愿望都变成真金白银！ �本期福利： 如果你想梳理并讲好自己的人生故事，欢迎购买我的《故事钞能力》课程，全宇宙首发！课程详情请关注公众号：搞钱女孩播客（关注后就能加到小助手]]></description>
-<enclosure url="https://jt.ximalaya.com//GKwRIDoO7168Ad6XFwUKWvVz.m4a?channel=rss&amp;album_id=74797134&amp;track_id=1039808813&amp;uid=153664525&amp;jt=https://podcast.xmcdn.com/storages/2f48-audiofreehighqps/D2/AC/GKwRIDoO7168Ad6XFwUKWvVz.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>1:04:34</itunes:duration>
-<itunes:author>搞钱女孩</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -621,17 +632,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIMAO0u5aBYV76AT9If7-.m4a?channel=rss&amp;album_id=67531569&amp;track_id=1033283651&amp;uid=403479618&amp;jt=https://podcast.xmcdn.com/storages/5009-audiofreehighqps/28/CE/GKwRIMAO0u5aBYV76AT9If7-.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>3:10:43</itunes:duration>
 <itunes:author>纵横四海</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【看理想电台】459. 周思成×张向荣：历史与现实的相似，不一定是真的相似</title>
-<link>https://shop.vistopia.com.cn/article?article_id=1042375</link>
-<guid isPermaLink="false">看理想电台::https://shop.vistopia.com.cn/program/13/ce2ebbdb89812ea1ba3bf175f44f37c74a1dac0f</guid>
-<pubDate>Tue, 10 Nov 2026 19:59:15 +0800</pubDate>
-<description><![CDATA[✏️编辑按 今天这期圆桌，是“十年书单”系列节目第四季《历史的新知与批判》的一期衍生对谈，继续以十年为尺度，去回看不同领域里的书籍、观念和变化，反思我们当下的困惑与迷茫。 从《万历十五年》到《明朝那些事儿》，从《长安的荔枝》到《漫长的余生》，过去十年间，越来越多的历史写作者在尝试走出专业学术著作与历史小说之间的地带，以新的叙事方式讲述过去。与此同时，历史这门学科本身也在发生变化：新的研究视角不断出现，曾经被忽略的人物、群体与经验，个体的恐惧、野心与弱点，开始获得更多关注，被看见，被讨论。 本次对谈邀请历史写作者张向荣与历史学者周思成，从各自过去十年的工作转变、阅读经验与写作实践出发，回望中国历史写作的发展，以及历史与当下之间复杂的关系。为什么过去十年，历史非虚构逐渐受到关注？当我们试图从历史中寻找现实的启示时，又该如何避免简单地将古今相类比？从王莽到金朝，从被忽视的战争史到被遮蔽的边缘经验]]></description>
-<enclosure url="http://cdn5.vistopia.com.cn/e7d18510-8308-41e5-9a97-a8b5c2ce06cc.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>01:40:05</itunes:duration>
-<itunes:author>看理想电台</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
