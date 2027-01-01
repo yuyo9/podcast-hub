@@ -6,13 +6,24 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 07:52:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 20:40:56 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：疲惫娇娃 CyberPink、Steve说、All Ears English Podcast、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西、迟早更新、半拿铁 | 商业沉浮录、故事FM、字谈字畅</itunes:summary>
+<itunes:summary>聚合节目：文化土豆、疲惫娇娃 CyberPink、自习室 STUDY ROOM、TSP怪奇档案、Steve说、All Ears English Podcast、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西、迟早更新</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7d/8a/26/7d8a2640-8533-9fe5-04d8-fdba05c1f3aa/mza_12407061289093295446.jpeg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7d/8a/26/7d8a2640-8533-9fe5-04d8-fdba05c1f3aa/mza_12407061289093295446.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【文化土豆】让我们一起误读帕特里克·怀特的「人树」</title>
+<link>https://shows.acast.com/culturepotato/episodes/6b376b041a1c1e3e2646baab</link>
+<guid isPermaLink="false">文化土豆::6b376b041a1c1e3e2646baab</guid>
+<pubDate>Fri, 01 Jan 2027 08:59:48 +0000</pubDate>
+<description><![CDATA[两个人在一片荒地上安家，盖房子，养牛，生儿育女，经历洪水、山火、战争和婚姻中的背叛，然后慢慢老去。一个人的一生，好像用这么几句话也就可以讲完了。 这期读书会我们第一次聊到澳大利亚文学，选的是1973年诺贝尔文学奖得主帕特里克·怀特（Patrick White）发表于1955年的长篇小说《人树》（The Tree of Man）。 小说开头颇有一点《创世纪》的意思，斯坦和艾米像是伊甸园里的亚当和夏娃，在一片尚未被开垦的土地上创造自己的世界。但随着两个人步入中年，这个看起来多少有些励志的拓荒故事，逐渐显露出古希腊悲剧般的深沉和复杂。 一个和你朝夕相处了几十年的人，你究竟对他了解多少？婚姻是不是恰好给了我们一个漫长而细致地体验人与人之间隔阂的机会？那些在日复一日的劳作中无处安放的欲望，最终都去了哪里？而我们又为什么会对自己亲手养大的孩子的人生走向如此无能为力？ 嘉宾是张宇凌，主播是益康糯米。 节]]></description>
+<enclosure url="https://sphinx.acast.com/p/open/s/5e0b6ece81be870a61107c66/e/6b376b041a1c1e3e2646baab/media.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1:00:46</itunes:duration>
+<itunes:author>文化土豆</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【疲惫娇娃 CyberPink】095｜冬季氛围检查：2026年度盘点之这他坤说的什么好厉害 2026 Annual Review</title>
 <link>https://cyberpinkfm.xyz/episodes/2026-annual-review</link>
@@ -22,6 +33,28 @@
 <enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo5MTIzMCwidCI6MX0.94zDLhVI6h5gyIbBGB1qAJ-Z348/cyberpinkfm/8201230169_471067.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:15:30</itunes:duration>
 <itunes:author>疲惫娇娃 CyberPink</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【自习室 STUDY ROOM】117 自习室年度观察｜2026，我们一边害怕掉队，一边开始怀疑终点</title>
+<link>https://www.ximalaya.com/sound/1046263394</link>
+<guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1046263394</guid>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<description><![CDATA[又到了一年一度的“卷王年终总结”！这次总结分为两期：这一期聊「时代情绪」，分享我们总结出的六个关于2026年的关键词；下一期聊我们自己的成功与失意。 过去的2026，我们渴望确定，却在AI面前感到失重；学着建立主体性，又用预防性失望保护自己。关系越来越轻，生活也越来越像一场「二手人生」。面对这些变化，我们想问：如何保有自己的思考，认真地爱人，亲自去生活？ 十年前的一个夏夜，20岁的Guxi顶着通宵蹦迪的黑眼圈，给一群刚认识的外国朋友讲了五个多小时的中国。十年过去了，见过了更大的世界，读了更多的书，却开始羡慕当年那个一知半解的自己。也因此，新的一年，她要重拾对人的好奇，也迫不及待地想把自己的世界讲给别人听。 如今事事都要力争上游的Weiya，30岁以前最怕的是被人看出来自己很想赢。只要没有全力以赴，就永远有一句“我还没认真呢”可以给自己打圆场。直到后来才发现，那些年侥幸躲过的失望，换来的是余]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJEPC-DLAmo2QgUWadC_.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1046263394&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/7cd5-audiofreehighqps/47/18/GKwRIJEPC-DLAmo2QgUWadC_.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:23:24</itunes:duration>
+<itunes:author>自习室 STUDY ROOM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】心理小测试：你穿越到宫斗剧中，收到一张小纸条……</title>
+<link>https://www.ximalaya.com/sound/1046261538</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1046261538</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘总 心理小测试继续～ 最近芭比老师在英国旅行ing 特请来刘刘子参与进来！ 说来也巧，刘刘子作为S人 刚好和KO瓜的N人性格撞出大对比！ 一张纸条、一只乌鸦、一顿聚餐、一场吵架…… 你在社交里容易踩什么坑？ 在关系里是哪种身份？ 你的安全感来自哪里？ 当下最缺的又是什么？ 你会怎么选捏～ BGM： 特別な一日 - コーコーヤ]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPC94JAc_DLgUWaHOK.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1046261538&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/38f2-audiofreehighqps/E8/FA/GKwRIaIPC94JAc_DLgUWaHOK.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:02:34</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -147,6 +180,7 @@
 </item>
 <item>
 <title>【故事FM】E922.为了让孩子留在身边，我攒了八年积分</title>
+<link>https://wav.pub/e/WPTK_UmGeHo8mO4wISzKz</link>
 <guid isPermaLink="false">故事FM::4653d91d-a4b9-4917-a34c-932c93ef5f3c</guid>
 <pubDate>Tue, 29 Dec 2026 19:55:11 +0800</pubDate>
 <description><![CDATA[故事FM ❜ 第 922 期 爱哲按： 过去这些年，我们聊过不少流动儿童和留守儿童的故事。在很多人的印象里，打工家庭的孩子想在一线城市读公办学校，几乎是不可能完成的任务。要么掏一大笔赞助费，要么读打工子弟学校，或者把孩子送回老家。 但最近几年，随着出生率下降，一些大城市的公办学位开始出现空余，入学门槛也在悄悄松动。 政策松动了，家长们却未必知道。就算知道了，他们也未必相信，自己的孩子真能留下来。 今天，我们请来三位讲述者，聊聊一项跟打工家庭的孩子上学有关的政策——积分入学。 时间轴 01:03 杨澜，一个曾经的留守儿童 05:17 当了妈妈以后，我跟丈夫约定了一件事 07:21 一个可能让更多家庭团聚的窗口期 14:42 好红，四个孩子的妈妈 15:38 如果上不了公办学校，要花多少钱才能把孩子留在身边？ 19:37 好红的攒分之路 25:36 难道每一个打工家庭都得这么拼吗？ 31:23]]></description>
@@ -245,6 +279,7 @@
 </item>
 <item>
 <title>【津津乐道】从全民养虾到 AI 短剧，2026 年的 AI 圈到底发生了什么？</title>
+<link>https://wav.pub/e/WPTK_2vM4NWsIAwWuSbTy</link>
 <guid isPermaLink="false">津津乐道::bb525822-c73f-4e66-badb-5b1a5cc4fdf9</guid>
 <pubDate>Sun, 27 Dec 2026 23:09:37 +0800</pubDate>
 <description><![CDATA[一转眼来到 2026 年底，按照惯例，我们来做一期年终盘点。 如果今年只是把发了什么新模型、出了什么新功能按时间线念一遍，直接问 AI 可能总结得比我们还好。 但 2026 年最大的变化，是很多东西真真切切地走进了我们的工作和生活，把过去十几年的习惯与认知反复打碎。 本期节目，我们携手 知乎 2026 年度盘点「2026，重新认识一下？」 ，试着回答那个年度之问：“2026 的哪个瞬间，让你重新认识了世界，也重新认识了自己？” 这一期，我们从年初全民抢购 Mac mini “养虾”破圈聊起，盘点了 AI 短剧冲击横店、Vibe Coding 与“一人公司”的商业真相、企业落地的现实骨感、国产开源模型与算力账本，还有老黄的“十一天”——最终，又回到了 AI 时代下“人”的价值。 “这一年，需要重置的或许不只是 AI 的额度，还有身处 AI 时代的我们自己。” 【本期互动】 欢迎在评论区或前往]]></description>
@@ -265,24 +300,25 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【不开玩笑 Jokes Aside】277.“您太客气了”“那我不客气了”：聊聊客气</title>
-<link>https://www.ximalaya.com/sound/1044165925</link>
-<guid isPermaLink="false">不开玩笑 Jokes Aside::ede5f146-80b0-4880-b575-b21ac5d2598f</guid>
-<pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[本期主播：Roxy猫姐、关颜、卡卡、万冰冰、大雄、史炎 Roxy猫姐（小红书：@roxycat猫姐（内敛优雅版）） 关颜（小红书：@195关颜_Grace Kwan） 卡卡（小红书：@卡卡脱口秀）（「局外客厅」主播） 万冰冰（小红书：@万冰冰） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「客气」，朋友买单、称呼习惯、职场客套、相亲串门……那些客气与不客气的行为。冰冰要给史老师送人参酒？大雄被前同事邀请去家庭聚餐？客气是为了让彼此舒服，希望大家都能从客气走向自在~ 时间轴： 00:05:07 日常生活中的客气 00:17:17 东北人的客气 00:20:23 逢年过节亲戚间的客气 00:30:24 对智能机器也很客气 00:35:11 第一次见面的客气 00:40:40 那些因为客气而导致的尴尬 01:22:40 那些寒暄的客气话 01:34:30 给朋友带伴手礼 0]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_MUBAlUQcliMs7Xtu.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>7236</itunes:duration>
-<itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【故事FM】E921.那时候，你有喜欢过我吗？</title>
+<link>https://wav.pub/e/WPTK_DEv4leXTRrjwkQon</link>
 <guid isPermaLink="false">故事FM::87a82889-3c0f-43d7-aaf1-34be57494592</guid>
 <pubDate>Thu, 24 Dec 2026 23:19:59 +0800</pubDate>
 <description><![CDATA[爱哲按： 前不久播出的青春往事节目《 原来，那时候你喜欢我 》，非常受大家的喜爱，所以我们加急做出了今天这期青春往事的续集。在上一期节目里，我提到了岩井俊二的电影《情书》。在《情书》里，还有一个同样让人难以忘记的画面。 清晨的雪山上，女主角渡边博子面向白色山谷，用尽全身力气反复大喊：「 你好吗？我很好 ！」 山谷很静，雪光很亮，没有人回答她。 直到很多年以后我们才明白，博子其实并不是在等山谷里的回音，她只是在用这句话，给那段再也回不去的过去，画上一个体面的句号。 如果说上一集，我们翻开的是那张「没来得及看清的借书卡」，那么在很多人的青春里，其实还藏着这样一句「没能等来回音的追问」。 十几岁的年纪里，我们自卑、小心翼翼，总是习惯把 喜欢 藏得很深，把 对方 放得很高。我们攒了满肚子的委屈、试探和疑问——「你有没有喜欢过我？」「当年你为什么不说话？」——可那些话在喉咙里绕了一圈又一圈，最终还是]]></description>
 <enclosure url="https://tk.wavpub.com/WPTK_DEv4leXTRrjwkQon-284099616537.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>5055</itunes:duration>
 <itunes:author>故事FM</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：半人高的酒坛，和枕下的剔骨刀，一家团聚了</title>
+<link>https://www.ximalaya.com/sound/1043912163</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1043912163</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 《找爸爸》的结局篇来了！ 所有伏笔即将揭开 幕后真凶浮出水面 打开反锁的主卧房门 你究竟看到了什么？ 枕头下为何埋着剔骨尖刀？ 阳台上的酒缸藏着什么秘密？ 轮番登门的熟人又有何目的？ “屋里酒味太冲 盖不住里头的腥气 还有，家里的烂肉 记得丢” 回忆正在一点点复苏 门外突然响起最后的敲门声 这一次 ——你，要开门吗？ BGM：MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIaIPAqigAveoZAUSbYcw.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1043912163&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/f174-audiofreehighqps/D6/A3/GKwRIaIPAqigAveoZAUSbYcw.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:42:30</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -407,14 +443,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【不开玩笑 Jokes Aside】276.真是离了个大谱：聊聊离谱</title>
-<link>https://www.ximalaya.com/sound/1042160292</link>
-<guid isPermaLink="false">不开玩笑 Jokes Aside::d7fea9e6-515b-4bc5-b1bd-d37806708255</guid>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[本期节目由【西单大悦城】赞助播出！ 本期主播：江梓浩、沈清、猛哥、刘仁铖、大雄、史炎 江梓浩（小红书：@江梓浩） 沈清（小红书：@沈清脱口秀）（「沈清的播客」主播） 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 刘仁铖（小红书：@刘仁铖真不错） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「离谱」，离谱的梦、离谱的事、离谱的缘分……这也太离谱了！大雄开场就没有话筒？史老师两日两次往返沪杭，还一脚踩进站台？！沈清与江梓浩对簿公堂！生活中偶尔离谱一下也挺有趣的~ 时间轴： 00:11:36 史老师一脚踩进高铁缝隙？ 00:32:54 梓浩曾在公司被“打到流血”？ 00:35:16 沈清梓浩对簿公堂 00:47:19 阿铖在福州演出遇到的离谱事 00:51:49 离谱的梦境 00:58:18 花过最离谱的钱 01:12:58 离谱的租房经历 01:41:44 纹身]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_3jB5xNtCvx5Hx4xx.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>7623</itunes:duration>
-<itunes:author>不开玩笑 Jokes Aside</itunes:author>
+<title>【TSP怪奇档案】原创闯关游戏《找爸爸》：冰箱里的生肉，和消失的爸妈</title>
+<link>https://www.ximalaya.com/sound/1041854550</link>
+<guid isPermaLink="false">TSP怪奇档案::xmly_track_1041854550</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[主播：TAKO / 黄瓜 嘉宾：刘刘子 / 貘貘 新的文字闯关游戏来啦 本次的故事《找爸爸》 主打的是家庭悬疑探案风格 一张字迹发抖的纸条 一觉醒来无人的家 满屋挥之不去的酒味 还有从外面锁死的主卧房门 爸妈为何在一夜之间不见踪影？ “肉在冰箱，别乱翻” “今天不上学…记得吃药” 看似平淡的日常下 却充满着诡异与违和 那个完全空白的“昨天” 究竟发生了什么？ BGM： MARIA KURENAI’S THEME - 羽毛田丈史]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIJIO-TaNAkRzigUOrYBk.m4a?channel=rss&amp;album_id=19206387&amp;track_id=1041854550&amp;uid=96384113&amp;jt=https://podcast.xmcdn.com/storages/4e4c-audiofreehighqps/FE/A3/GKwRIJIO-TaNAkRzigUOrYBk.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:18:19</itunes:duration>
+<itunes:author>TSP怪奇档案</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -448,6 +484,17 @@
 <enclosure url="https://r.typlog.com/eyJzIjozMjkzLCJlIjo5MTAzMiwidCI6MX0.g3UN3I8b3D0TPzxqY4byumRMsW0/cyberpinkfm/8202601965_446434.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:05:02</itunes:duration>
 <itunes:author>疲惫娇娃 CyberPink</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【自习室 STUDY ROOM】116 高性价比人生指南｜如何用最少的钱、时间、精力，换最多的寿命、金钱和自由？</title>
+<link>https://www.ximalaya.com/sound/1041399643</link>
+<guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1041399643</guid>
+<pubDate>Tue, 15 Dec 2026 12:49:07 +0000</pubDate>
+<description><![CDATA[最近我们读了一本“互联网神书”《高性价比人生指南》（How to Live Better）。这份在GitHub上持续更新的人生手册，有一个让人非常心动的主题：用最少的钱、时间、精力和意志力，换回最多的寿命、金钱和人生自由。 书里还给出了很多可执行的巧妙策略。比如培养几乎零成本的习惯来延长寿命，减少非必要精力消耗的方法，合理地分配时间和金钱的方案，甚至还有高性价比谈恋爱的技巧。看完只想感慨，关于过日子，我们还有太多相见恨晚的常识。 当然，人生也值得保留一些低性价比的时刻。和旅途中遇到的陌生人闲聊，在亲情和友谊中花费一些看似没有收益的时间，享受那些无法被技术和互联网压缩的经历。年末将至，大家一起给过日子的知识做次以旧换新的大扫除吧！ �Highlights（*为引用） 用最少的钱、时间、精力和意志力，换回最多的寿命、金钱、时间和人生自由。* 不要把自己的注意力和响应速度变成别人可以随时调用的资]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIW4O9vrwAmbSagUN3fmw.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1041399643&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/786e-audiofreehighqps/11/DA/GKwRIW4O9vrwAmbSagUN3fmw.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:22:57</itunes:duration>
+<itunes:author>自习室 STUDY ROOM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -506,18 +553,8 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【不开玩笑 Jokes Aside】275.人生如演戏，我也得客串：聊聊客串</title>
-<link>https://www.ximalaya.com/sound/1040271415</link>
-<guid isPermaLink="false">不开玩笑 Jokes Aside::91e43c42-7f16-4602-9395-e0718c2e036f</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-<description><![CDATA[本期主播：豆豆、赵丽娜、啊鑫、万冰冰、刘仁铖、史炎 豆豆（小红书：@胡豆豆）（「Funtastalk」主播） 赵丽娜（小红书：@叫我赵赵赵丽娜）（「上下半场」主播） 啊鑫（小红书：@啊鑫BuglsFuture） 刘仁铖（小红书：@刘仁铖真不错） 万冰冰（小红书：@万冰冰） 史炎（@史炎nacl） 本期节目聊聊「客串」，影视剧、比赛、活动现场……在不同地方客串不同角色，豆豆曾经采访过库里？阿铖小时候一直客串花童？现场组乐队唱生日快乐歌？希望大家都可以尝试客串新身份，感受不一样的人生体验~ 时间轴： 00:03:48 客串一日店长 00:07:26 在影视剧里客串 00:12:49 在说唱比赛中客串选手 00:16:31 客串主持人 00:22:16 生活中的客串 00:44:05 作为嘉宾客串 01:01:20 那些影视作品中的客串演员 01:06:13 临时客串的角色 01:14:29 一]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_IYX7A0tAYaqTMS28.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>5458</itunes:duration>
-<itunes:author>不开玩笑 Jokes Aside</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
 <title>【故事FM】E920.为了给儿子找工作，我跑遍了整个县城的工厂</title>
+<link>https://wav.pub/e/WPTK_Pd2U3hPRnaNFWOo8</link>
 <guid isPermaLink="false">故事FM::56b140c6-0497-4c61-b9f3-8ce2cac83ea4</guid>
 <pubDate>Thu, 10 Dec 2026 20:51:13 +0800</pubDate>
 <description><![CDATA[故事FM ❜ 第 920 期 爱哲按： 前阵子，故事 FM 发起了一个故事征集，主题是 我被喜悦暴击的时刻 。 老听众都知道，我们之前做过几期这个主题，非常受大家的喜欢，所以我们打算重启。结果在这一次的来稿当中，有一个故事立刻抓住了我的注意力。 投稿人是一位妈妈，她给我们投稿的标题是。残疾的儿子终于找到了热爱的工作。 其实被喜悦暴击的时刻这个节目一般是一组故事，很多位讲述者，每一位讲述的朋友只要讲一个瞬间就可以了。但看到这个投稿之后，我们决定先联系这位妈妈，单独为她和她的儿子制作一期节目。以下就是她的讲述。 时间轴： 03:05 生完孩子没多久，报名参加了非典抗疫 04:42 医院确诊，孩子脑部发育不足 07:41 独自开车，闯雾送儿子上学 10:03 初中儿子被霸凌，妈妈陪孩子上学 13:33 毕业典礼，成了妈妈永远的痛 17:19 从儿子24岁，妈妈开始帮他找工作 19:56 保安真不]]></description>
@@ -539,12 +576,24 @@
 </item>
 <item>
 <title>【津津乐道】算力真的不够用吗？那些闲置的 GPU 里藏着怎样的生意？</title>
+<link>https://wav.pub/e/WPTK_uoLG3jsYZXjoyiEc</link>
 <guid isPermaLink="false">津津乐道::ccc9273b-c0cf-493f-bd61-07e4a5bed865</guid>
 <pubDate>Tue, 08 Dec 2026 18:48:42 +0800</pubDate>
 <description><![CDATA[一边是大模型厂商疯狂抢购 GPU，算力价格居高不下；另一边，却有大量已经投入使用的 GPU，在一天中的某些时段处于闲置状态。 算力真的不够用，还是我们没有用好已有的算力？ 在2026可持续社会价值创新大会（简称"S大会”）现场，我们邀请到共绩科技联合创始人兼 CTO 许钟子珩，聊聊他们正在做的一门有趣的生意——给算力做一个「滴滴」。 从数据中心闲置的 GPU，到普通玩家的游戏电脑，再到工厂、写字楼和新能源汽车充电站富余的电力容量，这些看似毫不相关的资源，能否通过一套分布式调度系统，成为 AI 时代的算力基础设施？ 我们也试图在这期节目中讨论一个更长远的问题：算力能否像电力一样，形成一张互联互通的网络？不同的算力生产者、运营商和消费者之间，能否建立统一的计量、交易与结算机制？ 或许，AI 时代真正值得关注的基础设施创业机会，不仅在于生产更多的算力，更在于如何组织、调度和交易这些算力。 本期节]]></description>
 <enclosure url="https://tk.wavpub.com/WPTK_uoLG3jsYZXjoyiEc-bcee8ce3ee62.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>2882</itunes:duration>
 <itunes:author>津津乐道</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【自习室 STUDY ROOM】115 当你觉得自己快输了，其实可能正在赢｜关于逆境的12个感悟</title>
+<link>https://www.ximalaya.com/sound/1039396723</link>
+<guid isPermaLink="false">自习室 STUDY ROOM::xmly_track_1039396723</guid>
+<pubDate>Tue, 08 Dec 2026 09:36:07 +0000</pubDate>
+<description><![CDATA[当看不到自己有任何优势，甚至觉得大势已去的时候，还有可能逆风翻盘吗？ 一个打球平平无奇的运动员，如何赢下世界顶尖高手？ 又或者是郑钦文在所有人都觉得她快要输掉比赛的时候，是如何保持赢球的心态，一分一分打回来的？ 还有那些看似糟糕的外部环境，能不能成为我们独特的竞争优势？ 这次Guxi和Weiya在《Winning Ugly》和《弦理论》两本书里，收获了许多关于进步的领悟。我们从网球出发，分析了5种可以用在工作和生活中的顶级心态：逆风翻盘、借势、投资劣势、边修车边开车，以及苟到最后。 我们常常对自己如何努力、如何进步有着很多美好的预设，也习惯于欣赏别人的制胜时刻。但当我们设身处地的置身于成长的过程里，难免会有退步、失误、狼狈和滑稽。那不妨可以这么想，我们可以允许自己赢得不那么漂亮，也对做不好的事多点耐心。因为只要还在场上，你就有机会打出下一拍。 � 挥拍，为的是更好的自己。 � Highli]]></description>
+<enclosure url="https://jt.ximalaya.com//GKwRIUEO7ZM9AgmmngUJKV_h.m4a?channel=rss&amp;album_id=80074602&amp;track_id=1039396723&amp;uid=192862229&amp;jt=https://podcast.xmcdn.com/storages/6cb4-audiofreehighqps/89/D4/GKwRIUEO7ZM9AgmmngUJKV_h.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>1:10:23</itunes:duration>
+<itunes:author>自习室 STUDY ROOM</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -593,6 +642,7 @@
 </item>
 <item>
 <title>【津津乐道】从限制投资到封堵算力，美国正在如何重构中国 AI 的发展边界？ | 在野 feat. 晚点聊LateTalk</title>
+<link>https://wav.pub/e/WPTK_8TC5lRCoHBDpm6bl</link>
 <guid isPermaLink="false">津津乐道::77c3a592-77ff-4889-b47a-dde204fa85f4</guid>
 <pubDate>Mon, 30 Nov 2026 14:15:47 +0800</pubDate>
 <description><![CDATA[在英伟达和黄仁勋的一系列风波之外，过去一个月，美国在法律和政策层面对中国科技产业的限制也发生了值得关注的变化。 从美国《综合对外投资国家安全法》（COINS Act）实施细则征求意见稿，到美国商务部针对远程算力和芯片代工出台的新规，美国对中国科技发展的限制，正在从资本、技术、算力等多个维度进一步收紧。监管范围也不再局限于大模型和高端芯片，AI Agent、具身智能、自动驾驶等领域的创业公司，都可能受到影响。 本期节目，我们邀请了汉坤律师事务所合伙人刘夏义，以及 Argo Venture Partners 联合创始人、华创资本创始合伙人、津津乐道《在野》主播 Wayne，分别从法律合规和风险投资的视角，拆解这些新规的具体变化，以及美国在国家安全、商业利益与全球科技竞争之间的复杂博弈。 我们也把视角拉回中国。从曾经的美元基金、VIE 架构和赴美上市，到如今的拆红筹、国资入场与国产替代，中国科技]]></description>
@@ -774,17 +824,6 @@
 <description><![CDATA[这期三刷栏目我们分享两部不一样的谍战片，东方的是韩国导演尹钟彬执导，黄正民主演的 2018 年上映的「特工」（The Spy Gone North），他是根据真实故事改编的韩国间谍打入北朝鲜的动人故事，还有很大篇幅都发生在北京。西方电影是 1965 年 Martin Ritt 导演，Richard Burton 领衔的，根据 John le Carré 同名小说改编的 The Spy Who Came In From The Cold，可能是最有名的间谍故事了。两部电影都是心思缜密，内心写实的佳作，主角都是经过了特别包装的冷战卧底。 编辑推荐三本书，包括我们主播晏礼中的新作： 《王羲之：神采为上》——方建勋 《王安石"强辩"考：十一世纪中国政治的常识与诡辩》——周思成 《道士上山：最当代的道士采访实录》——晏礼中 Hosted on Acast. See acast.com/privacy]]></description>
 <enclosure url="https://sphinx.acast.com/p/open/s/5e0b6ece81be870a61107c66/e/6a78e9eab5c73bab7cacb4b6/media.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>1:06:08</itunes:duration>
-<itunes:author>文化土豆</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【文化土豆】🔂 让我们一起误读「荷马史诗：奥德赛」</title>
-<link>https://shows.acast.com/culturepotato/episodes/6a64d2a7614bacdace950cfb</link>
-<guid isPermaLink="false">文化土豆::6a64d2a7614bacdace950cfb</guid>
-<pubDate>Sat, 25 Jul 2026 15:13:43 +0000</pubDate>
-<description><![CDATA[值此诺兰的《奥德赛》正在影院上映之际，上周我们重播了 2018 年 10 月的《让我们一起误读荷马史诗：伊利亚特》，重温了阿基琉斯那场愤怒；而这一周，就让我们跟着奥德修斯真正启程回家。今天重播 2019 年 3 月的《让我们一起误读荷马史诗：奥德赛》——在你走进影院之前，先来听听这个故事最古老的版本。 Hosted on Acast. See acast.com/privacy for more information.]]></description>
-<enclosure url="https://sphinx.acast.com/p/open/s/5e0b6ece81be870a61107c66/e/6a64d2a7614bacdace950cfb/media.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1:19:23</itunes:duration>
 <itunes:author>文化土豆</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
