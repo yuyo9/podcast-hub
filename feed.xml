@@ -6,13 +6,35 @@
 <atom:link href="https://yuyo9.github.io/podcast-hub/feed.xml" rel="self" type="application/rss+xml"/>
 <description>抓取公开榜单，把多档播客的最新单集合并成一个订阅源，定时自动重建。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 20:40:56 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 07:30:53 +0000</lastBuildDate>
 <generator>podcast-hub</generator>
 <itunes:author>podcast-hub</itunes:author>
-<itunes:summary>聚合节目：文化土豆、疲惫娇娃 CyberPink、自习室 STUDY ROOM、TSP怪奇档案、Steve说、All Ears English Podcast、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西、迟早更新</itunes:summary>
+<itunes:summary>聚合节目：All Ears English Podcast、不开玩笑 Jokes Aside、文化土豆、疲惫娇娃 CyberPink、自习室 STUDY ROOM、TSP怪奇档案、Steve说、搞钱女孩、声动早咖啡、商业就是这样、看理想电台、声东击西</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
-<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7d/8a/26/7d8a2640-8533-9fe5-04d8-fdba05c1f3aa/mza_12407061289093295446.jpeg/600x600bb.jpg"/>
-<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7d/8a/26/7d8a2640-8533-9fe5-04d8-fdba05c1f3aa/mza_12407061289093295446.jpeg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<itunes:image href="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg"/>
+<image><url>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/600x600bb.jpg</url><title>中文播客总榜 · 总订阅</title><link>https://yuyo9.github.io/podcast-hub/</link></image>
+<item>
+<title>【All Ears English Podcast】AEE: Don't Be THAT Person! How Native Speakers Use This Phrase</title>
+<link>https://www.allearsenglish.com/fluencyscore</link>
+<guid isPermaLink="false">All Ears English Podcast::2ee5e4ee-f2cd-11f1-8dde-df3ba09e7098</guid>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
+<enclosure url="https://traffic.megaphone.fm/ALLE6349667236.mp3" type="audio/mpeg" length="0"/>
+<itunes:duration>1171</itunes:duration>
+<itunes:author>All Ears English Podcast</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【不开玩笑 Jokes Aside】278.我的热情好像一把火：聊聊热情</title>
+<link>https://www.ximalaya.com/sound/1046638670</link>
+<guid isPermaLink="false">不开玩笑 Jokes Aside::bd06ea98-7254-4ba0-95bb-fa73b3fc421f</guid>
+<pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+<description><![CDATA[本期主播：猛哥、梁彦增、万冰冰、马军、大雄、史炎 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 梁彦增（小红书：@梁彦增） 万冰冰（小红书：@万冰冰） 马军（小红书：@脱口秀演员马军） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「热情」，在餐厅、出租车和洗浴中心感受到扑面而来的热情，学习攀岩、美甲、吉他…三分钟热度的热情。无论是生活还是爱好，希望大家都能依旧拥有热情！ 时间轴： 00:04:49 表达热情的方式 00:11:03 生活中特别热情的人 00:50:52 表达热情的不同方式 00:52:09 热情安利的事物 01:09:26 被热情的气氛感染 01:19:32 一些“三分钟热度”的热情 01:34:18 依旧拥有热情的事物 不开玩笑周边上新： 除了收听播客，也欢迎支持我们的最新周边哦！微信搜索猫头鹰喜剧小程序→周边，购买即刻拥有主播同款周边哦！]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_p9fj5WpnNkMRtSjm.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>5841</itunes:duration>
+<itunes:author>不开玩笑 Jokes Aside</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>【文化土豆】让我们一起误读帕特里克·怀特的「人树」</title>
 <link>https://shows.acast.com/culturepotato/episodes/6b376b041a1c1e3e2646baab</link>
@@ -201,14 +223,14 @@
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
-<title>【All Ears English Podcast】AEE 2747: Get Fired Up About Your English</title>
-<link>https://www.allearsenglish.com/fluencyscore</link>
-<guid isPermaLink="false">All Ears English Podcast::da9b9550-f2cc-11f1-a6ef-4f74789959f6</guid>
-<pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Want to know your English level? Take our free English-level quiz here to find out what your current English level is. Do you love All Ears English? Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featurin]]></description>
-<enclosure url="https://traffic.megaphone.fm/ALLE9507670375.mp3" type="audio/mpeg" length="0"/>
-<itunes:duration>1011</itunes:duration>
-<itunes:author>All Ears English Podcast</itunes:author>
+<title>【文化有限】Vol.367 异类：天才为什么总是扎堆出现？</title>
+<link>https://www.ximalaya.com/sound/1044196991</link>
+<guid isPermaLink="false">文化有限::99f8d6dc-3e71-4b72-9962-e2f9cdeb319c</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0800</pubDate>
+<description><![CDATA[感谢 “ 华夏基金 ” 对本期节目的支持。本期节目我们读 《异类：不一样的成功启示录》 ，作者马尔科姆·格拉德威尔。 《异类：不一样的成功启示录》 于2008年 出版，作者 格拉德威尔 带我们走进成功人士的世界，揭开一连串令人惊异的统计结果： 为什么大多数加拿大冰球 运动员都出生在每年的头几个月？ 比尔•盖茨和史蒂夫•乔布斯都生于1955年，这对他们的成功意味着什么？为什么纽约很多著名律所的开创者都是犹太人后裔，且其祖辈大多在纽约服装行业谋生？The Beat les乐队如何成为人类历史上最成功的音乐团体之一？这些奇才异类除了个人天赋与努力外，也要感谢机遇、文化、环境因素的眷顾，否则即使智商超过爱因斯坦，也只能做一份平庸的工作。 格拉德威尔指出：“人们对成功最大的误解在于，我们仅仅依靠自己的聪明才智、雄心壮志、拼搏精神和辛勤工作就能获得成功。”。他希望表明，影响个人成功的因素远比社会愿意承]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_GZ2Cka8XI3XvQGTl.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>7341</itunes:duration>
+<itunes:author>文化有限</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -220,17 +242,6 @@
 <enclosure url="https://jt.ximalaya.com//GKwRIJIPCATPAFkz3QUUs4jS.m4a?channel=rss&amp;album_id=51076156&amp;track_id=1045101029&amp;uid=168606226&amp;jt=https://podcast.xmcdn.com/storages/20b4-audiofreehighqps/E7/CA/GKwRIJIPCATPAFkz3QUUs4jS.m4a" type="audio/mpeg" length="0"/>
 <itunes:duration>12:01</itunes:duration>
 <itunes:author>声动早咖啡</itunes:author>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>【文化有限】Vol.367 异类：天才为什么总是扎堆出现？</title>
-<link>https://www.ximalaya.com/sound/1044196991</link>
-<guid isPermaLink="false">文化有限::99f8d6dc-3e71-4b72-9962-e2f9cdeb319c</guid>
-<pubDate>Tue, 29 Dec 2026 07:00:00 +0800</pubDate>
-<description><![CDATA[感谢 “ 华夏基金 ” 对本期节目的支持。本期节目我们读 《异类：不一样的成功启示录》 ，作者马尔科姆·格拉德威尔。 《异类：不一样的成功启示录》 于2008年 出版，作者 格拉德威尔 带我们走进成功人士的世界，揭开一连串令人惊异的统计结果： 为什么大多数加拿大冰球 运动员都出生在每年的头几个月？ 比尔•盖茨和史蒂夫•乔布斯都生于1955年，这对他们的成功意味着什么？为什么纽约很多著名律所的开创者都是犹太人后裔，且其祖辈大多在纽约服装行业谋生？The Beat les乐队如何成为人类历史上最成功的音乐团体之一？这些奇才异类除了个人天赋与努力外，也要感谢机遇、文化、环境因素的眷顾，否则即使智商超过爱因斯坦，也只能做一份平庸的工作。 格拉德威尔指出：“人们对成功最大的误解在于，我们仅仅依靠自己的聪明才智、雄心壮志、拼搏精神和辛勤工作就能获得成功。”。他希望表明，影响个人成功的因素远比社会愿意承]]></description>
-<enclosure url="https://tk.wavpub.com/WPTK_GZ2Cka8XI3XvQGTl.m4a" type="audio/mpeg" length="0"/>
-<itunes:duration>7341</itunes:duration>
-<itunes:author>文化有限</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -297,6 +308,17 @@
 <enclosure url="http://cdn5.vistopia.com.cn/5bad5ff6-c16a-442c-85bf-d48db1dbb604.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>01:01:36</itunes:duration>
 <itunes:author>没理想编辑部</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【不开玩笑 Jokes Aside】277.“您太客气了”“那我不客气了”：聊聊客气</title>
+<link>https://www.ximalaya.com/sound/1044165925</link>
+<guid isPermaLink="false">不开玩笑 Jokes Aside::ede5f146-80b0-4880-b575-b21ac5d2598f</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[本期主播：Roxy猫姐、关颜、卡卡、万冰冰、大雄、史炎 Roxy猫姐（小红书：@roxycat猫姐（内敛优雅版）） 关颜（小红书：@195关颜_Grace Kwan） 卡卡（小红书：@卡卡脱口秀）（「局外客厅」主播） 万冰冰（小红书：@万冰冰） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「客气」，朋友买单、称呼习惯、职场客套、相亲串门……那些客气与不客气的行为。冰冰要给史老师送人参酒？大雄被前同事邀请去家庭聚餐？客气是为了让彼此舒服，希望大家都能从客气走向自在~ 时间轴： 00:05:07 日常生活中的客气 00:17:17 东北人的客气 00:20:23 逢年过节亲戚间的客气 00:30:24 对智能机器也很客气 00:35:11 第一次见面的客气 00:40:40 那些因为客气而导致的尴尬 01:22:40 那些寒暄的客气话 01:34:30 给朋友带伴手礼 0]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_MUBAlUQcliMs7Xtu.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>7236</itunes:duration>
+<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
@@ -440,6 +462,17 @@
 <enclosure url="https://r.typlog.com/eyJzIjo5OTAsImUiOjkxMDQ1LCJ0IjoxfQ.vkwJLkLbai77x4UB8xthiK9nB5o/uxcoffee/8202442858_688679.mp3" type="audio/mpeg" length="0"/>
 <itunes:duration>51:30</itunes:duration>
 <itunes:author>UX Coffee 设计咖</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>【不开玩笑 Jokes Aside】276.真是离了个大谱：聊聊离谱</title>
+<link>https://www.ximalaya.com/sound/1042160292</link>
+<guid isPermaLink="false">不开玩笑 Jokes Aside::d7fea9e6-515b-4bc5-b1bd-d37806708255</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+<description><![CDATA[本期节目由【西单大悦城】赞助播出！ 本期主播：江梓浩、沈清、猛哥、刘仁铖、大雄、史炎 江梓浩（小红书：@江梓浩） 沈清（小红书：@沈清脱口秀）（「沈清的播客」主播） 猛哥（小红书：@猛哥天才捕手）（「天才捕手FM」主播） 刘仁铖（小红书：@刘仁铖真不错） 大雄（小红书：@大雄稳不稳） 史炎（@史炎nacl） 本期节目聊聊「离谱」，离谱的梦、离谱的事、离谱的缘分……这也太离谱了！大雄开场就没有话筒？史老师两日两次往返沪杭，还一脚踩进站台？！沈清与江梓浩对簿公堂！生活中偶尔离谱一下也挺有趣的~ 时间轴： 00:11:36 史老师一脚踩进高铁缝隙？ 00:32:54 梓浩曾在公司被“打到流血”？ 00:35:16 沈清梓浩对簿公堂 00:47:19 阿铖在福州演出遇到的离谱事 00:51:49 离谱的梦境 00:58:18 花过最离谱的钱 01:12:58 离谱的租房经历 01:41:44 纹身]]></description>
+<enclosure url="https://tk.wavpub.com/WPTK_3jB5xNtCvx5Hx4xx.m4a" type="audio/mpeg" length="0"/>
+<itunes:duration>7623</itunes:duration>
+<itunes:author>不开玩笑 Jokes Aside</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 </item>
 <item>
